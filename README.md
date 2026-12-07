@@ -1,7 +1,7 @@
-# 🐼 DeepPanda AI Next (`v2.0.0`)
+# 🐼 DeepPanda AI Next (`v2.0.1`)
 
 **Yerel-Öncelikli (*Local-First*) Otonom Yapay Zekâ, Yazılım Mühendisliği ve Endüstriyel Otomasyon Stüdyosu**  
-*506.01M Sıfırdan Sovereign Cortex · 70 Kilitli Çekirdek Eklenti (`533` Eylem) · PID Dijital İkiz & SCADA NAMUR NE43 · Biçimsel Doğrulama · CycloneDX SBOM & KVKK DLP*
+*506.01M Sıfırdan Sovereign Cortex · 22.72M 2-Deneme Rüya Alt-Beyni (`12/12` `%100`) · 70 Kilitli Çekirdek Eklenti (`534` Eylem) · PID Dijital İkiz & SCADA · Biçimsel Doğrulama · CycloneDX SBOM & KVKK DLP*
 
 ---
 
@@ -14,16 +14,16 @@
 > - **Özel Depo / İş Birliği / Kurumsal Demo Talebi:** Kaynak depo erişimi, özel bağlantı daveti veya teknik değerlendirme talepleriniz için bu depoda bir **Issue** açabilir ya da doğrudan **[`@deeppandaa`](https://github.com/deeppandaa)** GitHub profili üzerinden iletişime geçebilirsiniz.
 > - **Son Kullanıcı Dağıtımı:** Uygulama **Microsoft Store (`Store ID: 9ND83RZ2W84R`)**, **Windows Paket Yöneticisi (`WinGet`)** ve aşağıdaki **30 Günlük Ücretsiz Deneme Kurucusu (`DeepPanda-Trial-Setup.exe`)** üzerinden sunulmaktadır.
 >
-> *English Summary: Core source code, proprietary `506.01M` Sovereign Cortex weights, and `VANA1` cryptographic licensing tools are hosted in a private repository to protect intellectual property. This public repository serves as the official architectural overview and 30-day free trial showcase for **DeepPanda AI Next v2.0.0** (70 Locked Core Plugins · 533 Actions). For authorized repository access, partnership, or enterprise demo inquiries, please open an Issue here or reach out via [`@deeppandaa`](https://github.com/deeppandaa).*
+> *English Summary: Core source code, proprietary `506.01M` Sovereign Cortex weights, and `VANA1` cryptographic licensing tools are hosted in a private repository to protect intellectual property. This public repository serves as the official architectural overview and 30-day free trial showcase for **DeepPanda AI Next v2.0.1** (70 Locked Core Plugins · 534 Actions · 22.72M 2-Strike DreamSubcortex). For authorized repository access, partnership, or enterprise demo inquiries, please open an Issue here or reach out via [`@deeppandaa`](https://github.com/deeppandaa).*
 
 ---
 
 > [!TIP]
-> ### ⬇️ 30 Günlük Ücretsiz Deneme Sürümünü İndir (Windows 10/11 x64 · `v2.0.0`)
-> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.0.0`** masaüstü, Mühendislik Hub ve Web Studio ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz:
+> ### ⬇️ 30 Günlük Ücretsiz Deneme Sürümünü İndir (Windows 10/11 x64 · `v2.0.1`)
+> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.0.1`** masaüstü, Mühendislik Hub ve Web Studio ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz:
 >
-> - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`17,9 MB` · Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.0/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.0/DeepPanda-Trial-Setup.sha256)** · **[`Sürüm Sayfası (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.0.0)**
-> - **SHA-256 Özeti:** `7479795774368eaaf0b6152ded82eb4d32ccb745435d62b697c885807a1a2501`
+> - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`17,9 MB` · Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.1/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.1/DeepPanda-Trial-Setup.sha256)** · **[`Sürüm Sayfası (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.0.1)**
+> - **SHA-256 Özeti:** `9317a4fdb51dc40b383d1444042baa54584b4b211e5742637ff0105c6f7a9026`
 > - **Nasıl Çalışır?** Kurucu `%LOCALAPPDATA%\Programs\DeepPanda` altına kullanıcı modunda kurulur; ilk açılışta **Qt İlk Kurulum Sihirbazı** ve **30 günlük çevrimdışı deneme** otomatik başlar, süre sonunda uygulama içindeki **Lisans Merkezi** üzerinden `VANA1` anahtarınızla tam sürüme geçebilirsiniz *(derlenmiş müşteri bayt kodu içerir; kaynak kodları özel depodadır)*.
 
 ---
@@ -43,9 +43,9 @@
 | Katman | Doğrulanmış Teknik Durum |
 | :--- | :--- |
 | **Yönetici Yerel Sinir Ağı (`sovereign_500m`)** | **506.010.880 parametre** · ByteLevel BPE (`vocab=8192`) · `28` katman · `d_model=1280` · `20Q:4KV` (5:1 GQA) · `RoPE` · `SwiGLU` · `BF16` (~`985 MB` VRAM) |
-| **İzole Rüya Alt-Beyni & Otonom Mühendis** | **13,77M parametre** `DreamSubcortex` + `unittest` Traceback tabanlı kendi kendini onaran çok dosyalı mühendis (`SyntaxError` / `ZeroDivisionError` / `NameError` / `ImportError`) |
-| **Kilitli Eklenti & Eylem Envanteri** | **70 kilitli çekirdek eklenti (`_protected_ids`) · 533 eylem** (`PluginGateway` RBAC + kiracı izolasyonu) |
-| **Masaüstü (Qt) & Web Mühendislik Hub** | **54 araç grubu · 403 etkileşimli form** · **28 Katalog kartı** · Web **`/engineering-hub.html` (8 Stüdyo)** + **`/pe-lab.html`** · **256 grup sayfalı** `ChatAgent` |
+| **İzole Rüya Alt-Beyni & Otonom Mühendis** | **`22,72M` `sovereign_pro` (`8` katmanlı) `DreamSubcortex`** (2-deneme hata eskalasyonuyla eksiklere özel GPU eğitimi, **`12/12` `%100` insan sınavı**) + `unittest` Traceback tabanlı otonom mühendis |
+| **Kilitli Eklenti & Eylem Envanteri** | **70 kilitli çekirdek eklenti (`_protected_ids`) · 534 eylem** (`PluginGateway` RBAC + kiracı izolasyonu) |
+| **Masaüstü (Qt) & Web Mühendislik Hub** | **54 araç grubu · 404 etkileşimli form** · **28 Katalog kartı** · Web **`/engineering-hub.html` (8 Stüdyo)** + **`/pe-lab.html`** · **256 grup sayfalı** `ChatAgent` |
 | **Endüstriyel Otomasyon & Biçimsel İspat** | Canlı **NAMUR NE43 SVG** SCADA, IEC 61131-3 PLC, **SIMC PID Dijital İkiz**, **ISO 10816-3 + RUL**, **Kripke BFS & Tarjan SCC** durum makinesi ispatı |
 | **DevSecOps, Tedarik Zinciri & KVKK DLP** | **CycloneDX 1.5 SBOM**, **AB CRA**, **CIS/SLSA IaC Kalkanı**, **OpenAPI 3.1 + OWASP SDK Forge**, sağlama toplamlı **TCKN/IBAN/Luhn KVKK DLP** ve **$k$-Anonimlik** |
 | **Otomatik Kalite & Güvenlik Kapıları** | **910+ Python/Qt testi** (`0` hata) · `diagnostics.scan` **0 hata / 0 uyarı** · Bandit **0 HIGH** · `pip-audit` **0 açık** · GitHub Actions CI **3/3 ✓** |
@@ -103,7 +103,7 @@ flowchart TD
 
 | Kanal | Bilgi |
 | :--- | :--- |
-| **30 Günlük Ücretsiz Deneme (`.exe`)** | **[`DeepPanda-Trial-Setup.exe` İndir (`v2.0.0` · `17,9 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.0/DeepPanda-Trial-Setup.exe)** · [`SHA-256`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.0/DeepPanda-Trial-Setup.sha256) |
+| **30 Günlük Ücretsiz Deneme (`.exe`)** | **[`DeepPanda-Trial-Setup.exe` İndir (`v2.0.1` · `17,9 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.1/DeepPanda-Trial-Setup.exe)** · [`SHA-256`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.0.1/DeepPanda-Trial-Setup.sha256) |
 | **Microsoft Store** | `DeepPanda AI` (`Store ID: 9ND83RZ2W84R`) |
 | **WinGet Kurulumu** | `winget install DeepPanda.DeepPandaAI` |
 | **Özel Kaynak Depo Erişimi** | İş birliği, teknik denetim veya özel bağlantı yetkisi için bu depoda **Issue** açabilir ya da **[`@deeppandaa`](https://github.com/deeppandaa)** üzerinden iletişime geçebilirsiniz. |

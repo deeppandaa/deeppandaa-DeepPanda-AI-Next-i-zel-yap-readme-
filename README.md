@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.2`)
+# 🐼 DeepPanda AI Next (`v2.1.3`)
 
 <p align="center">
   <strong>🇬🇧 English (Current)</strong> · <a href="README.tr.md"><strong>🇹🇷 Türkçe Dokümantasyon</strong></a>
@@ -8,7 +8,7 @@
 *First-Run `506M → 500B+` AI Model Auto-Installer · 506.01M From-Scratch Sovereign Cortex · `System-One` 0-Token Probabilistic Decision Gate & 64-Expert Atlas · Heterogeneous Dual-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Pool) · 70 Locked Core Plugins (`542` Actions) · Live `EN / TR` Qt & Web Studio*
 
 [![Download on Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Published_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
-[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.2_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.2)
+[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.3_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.3)
 [![Buy Official VANA1 License](https://img.shields.io/badge/Gumroad-Buy_VANA1_License-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 
 ---
@@ -20,7 +20,7 @@
 > **This public repository** serves as the official **bilingual (`EN / TR`) architecture & documentation hub, early-access Beta channel, 30-day free trial center, and SHA-256 verified `506M` Sovereign BrainPack distribution mirror** for Microsoft Store customers, developers, and enterprise teams.
 >
 > - 🛍️ **Microsoft Store (Certified Stable Channel):** **[`DeepPanda AI — Microsoft Store (9ND83RZ2W84R)`](https://apps.microsoft.com/detail/9ND83RZ2W84R)**
-> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.2`)** below — no cloud account or Administrator (`UAC`) elevation required, with built-in **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard**.
+> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.3`)** below — no cloud account or Administrator (`UAC`) elevation required, with built-in **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard**.
 > - 🔑 **Official `VANA1` Offline Licenses (Instant Delivery on Gumroad):**
 >   - **[Monthly License (30 Days · 2 PCs · $15)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** · **[1-Year License (365 Days · 5 PCs · $79)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **[2-Year License (730 Days · 10 PCs · $139)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** · **[3-Year License (1095 Days · 10 PCs · $189)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)**
 > - 🇹🇷 **Türkçe Kılavuz:** Ayrıntılı Türkçe teknik rehber için **[`README.tr.md`](README.tr.md)** sayfasına geçebilirsiniz.
@@ -28,11 +28,11 @@
 ---
 
 > [!TIP]
-> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.2` · `EN / TR`)
+> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.3` · `EN / TR`)
 > Experience the full PySide6 Qt Desktop Control Center, **First-Run `506M → 500B+` AI Model Auto-Installer**, 10-Studio Web Engineering Hub, `System-One` Decision Gate, and Heterogeneous Dual-GPU (`RTX + Intel iGPU`) co-processor locally for **30 days free** (one-click **`🌐 EN | TR`** live interface switcher built in):
 >
-> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.0 MB` · Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Trial Setup SHA-256:** `6bd7829c62987ef28b6f3bf4cf39fe70ed31d42001f19254375bf58e85d17c33`
+> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.0 MB` · Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
+>   - **Trial Setup SHA-256:** `3ec2c62dbe0ee4a68348d9b776a5e2c1529f2f8a5aa9ef2ba033427538c01dda`
 > - 🧠 **[Download `DeepPanda-Sovereign-500M-BrainPack.zip` (`958.3 MB` · 506M Cortex + 22.72M Subcortex)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(automatically downloaded, SHA-256 verified, and extracted by the built-in **`📥 Models`** wizard on first launch!)*
 >   - **BrainPack SHA-256:** `c8f0e0144c85f87d37196fadae4d1be77f86d00d529fa1b86f5d712734192fbc`
 > - **How It Works:** Installs in user mode under `%LOCALAPPDATA%\Programs\DeepPanda` with zero UAC prompt. On a clean PC, the **AI Model Selection Wizard** opens automatically so you can 1-click install **Sovereign Cortex `506M`**, user-mode **Ollama**, and any model from **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** up to **`480B` (`Qwen3-Coder 480B`) & `671B` (`DeepSeek-V3.1 671B` / `500B+` class)**.
@@ -52,9 +52,9 @@ Every Gumroad slot delivers a **unique, single-stock (`Quantity: 1`) Ed25519-sig
 
 ---
 
-## ⚡ What's New in `v2.1.2`, `v2.1.1` & `v2.1.0`
+## ⚡ What's New in `v2.1.3`, `v2.1.1` & `v2.1.0`
 
-1. **First-Run `506M → 500B+` AI Model Selection & Auto-Installer Wizard (`v2.1.2`):** Automatically detects RAM, free disk, GPU, and local runtimes on clean Windows 10/11 PCs and VirtualBox VMs; offers 1-click presets and multi-select installation of **`DeepPanda Sovereign Cortex 506M + 22.72M Subcortex`**, silent zero-UAC **Ollama** runtime bootstrap, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`**, and **`500B+` Frontier (`Qwen3-Coder 480B` & `DeepSeek-V3.1 671B`)**, plus single-instance Microsoft Store bootstrap splash protection and automatic `Sovereign Cortex` fallback when `Auto` mode runs without external providers.
+1. **First-Run `506M → 500B+` AI Model Selection & Auto-Installer Wizard (`v2.1.3`):** Automatically detects RAM, free disk, GPU, and local runtimes on clean Windows 10/11 PCs and VirtualBox VMs; offers 1-click presets and multi-select installation of **`DeepPanda Sovereign Cortex 506M + 22.72M Subcortex`**, silent zero-UAC **Ollama** runtime bootstrap, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`**, and **`500B+` Frontier (`Qwen3-Coder 480B` & `DeepSeek-V3.1 671B`)**, plus single-instance Microsoft Store bootstrap splash protection and automatic `Sovereign Cortex` fallback when `Auto` mode runs without external providers.
 2. **Live Bidirectional `🌐 EN | TR` Localization (`v2.1.1`):** Instant one-click English ↔ Turkish UI switching across the **PySide6 Qt Desktop Control Center**, **First-Run Setup & Model Wizards**, **Web Studio Chat**, **10-Studio Engineering Hub**, **Customer & License Portal**, and **PE & Clean-Room Lab**.
 3. **`System-One` Zero-Generation Probabilistic Decision Gate & 64-Expert Firing Atlas (`v2.1.0`):** Evaluates closed-world engineering decisions (`choice`, `boolean`/`noul`, `score`) over PR diffs, SCADA telemetry, security findings, and release gates via `POST /v1/systemone` in **one batched forward pass (`0` generated tokens)** on `openvino:GPU.0` with Contextual PMI Calibration, exact Boltzmann posteriors ($\sum p_i = 1.0$), normalized Shannon entropy, and calibrated confidence. Simultaneously learns an **`8 Layers × 8 Experts` (`64`-cell) firing atlas** across a 3-tier memory hierarchy (`16 Hot VRAM` → `32 Warm 47.7 GB iGPU` → `16 Cold NVMe`) with 1-step Markov **Router-Lookahead Prefetch** and live SVG visualization.
 4. **Heterogeneous Dual-GPU Co-Processor (`NVIDIA RTX + Intel iGPU 47.7 GB Shared Pool`) & 70 Locked Core Plugins (`542` Actions):**
@@ -65,7 +65,7 @@ Every Gumroad slot delivers a **unique, single-stock (`Quantity: 1`) Ed25519-sig
 
 ---
 
-## 📊 Verified System Benchmarks (`v2.1.2`)
+## 📊 Verified System Benchmarks (`v2.1.3`)
 
 | Layer | Verified Technical Status |
 | :--- | :--- |
@@ -79,12 +79,12 @@ Every Gumroad slot delivers a **unique, single-stock (`Quantity: 1`) Ed25519-sig
 
 ---
 
-## 🏗️ High-Level System Architecture (`v2.1.2`)
+## 🏗️ High-Level System Architecture (`v2.1.3`)
 
 ```mermaid
 flowchart TD
     User["Developer / Engineer (Windows 10/11 · EN / TR)"] --> Qt["PySide6 Qt Control Center (506M–500B+ Model Wizard · 404 Forms · EN/TR)"]
-    User --> Web["Web Studio, Engineering Hub v2.1.2 (10 Studios) & PE Lab (127.0.0.1 · EN/TR)"]
+    User --> Web["Web Studio, Engineering Hub v2.1.3 (10 Studios) & PE Lab (127.0.0.1 · EN/TR)"]
 
     Qt --> API["FastAPI Core, /v1 OpenAI Bridge & /v1/systemone (CSRF · RBAC · Tenant Isolation)"]
     Web --> API

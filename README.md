@@ -10,6 +10,20 @@
 [![Download on Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Published_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
 [![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.3_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.3)
 [![Buy Official VANA1 License](https://img.shields.io/badge/Gumroad-Buy_VANA1_License-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
+[![Watch Full 1080p Demo on YouTube](https://img.shields.io/badge/YouTube-Watch_5m09s_1080p_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rZileBZoklU)
+
+---
+
+## 🎬 Live Working Product & Architecture Demo (`5:09` · `1080p` English Voiceover & Subtitles)
+
+<p align="center">
+  <a href="https://youtu.be/rZileBZoklU">
+    <img src="assets/demo_video_poster_v213.png" alt="Watch DeepPanda AI Next v2.1.3 Full 5:09 Live Working Demo on YouTube (1080p English)" width="960" />
+  </a>
+</p>
+
+- ▶️ **[Watch Full `5:09` Walkthrough on YouTube (`1080p` + Chapters)](https://youtu.be/rZileBZoklU)**
+- 📥 **[Direct `.mp4` Download — Full Demo (`19.4 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Full-Demo-EN.mp4)** · **[`1:23` Social Highlight Trailer (`6.3 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Social-Highlight-EN.mp4)**
 
 ---
 

@@ -10,6 +10,20 @@
 [![Microsoft Store'dan İndir](https://img.shields.io/badge/Microsoft_Store-Yayında_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
 [![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.3_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.3)
 [![Resmi VANA1 Lisans Satın Al](https://img.shields.io/badge/Gumroad-VANA1_Lisans_Satın_Al-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
+[![YouTube 1080p Canlı Çalışma Demosu](https://img.shields.io/badge/YouTube-5:09_1080p_Canlı_Demo_İzle-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rZileBZoklU)
+
+---
+
+## 🎬 Canlı Çalışma & Mimari Tanıtım Videosu (`5:09` · `1080p` İngilizce Seslendirme & Altyazı)
+
+<p align="center">
+  <a href="https://youtu.be/rZileBZoklU">
+    <img src="assets/demo_video_poster_v213.png" alt="DeepPanda AI Next v2.1.3 — YouTube 1080p Canlı Çalışma Demosu" width="960" />
+  </a>
+</p>
+
+- ▶️ **[YouTube Üzerinde Tam `5:09` Canlı Çalışma Demosunu İzle (`1080p` + Bölümler)](https://youtu.be/rZileBZoklU)**
+- 📥 **[Doğrudan `.mp4` İndir — Tam Demo (`19,4 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Full-Demo-EN.mp4)** · **[`1:23` Kısa Fragman (`6,3 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Social-Highlight-EN.mp4)**
 
 ---
 

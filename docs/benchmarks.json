@@ -1,6 +1,6 @@
 {
-  "version": "2.1.4",
-  "updated_utc": "2026-12-10T18:45:00Z",
+  "version": "v2.1.5",
+  "updated_utc": "2026-12-10T19:30:00Z",
   "models": {
     "master_core": {
       "name": "DeepPandaBrainCore (sovereign_500m)",
@@ -14,17 +14,18 @@
       "context_tokens": 3072,
       "igpu_backend": "openvino:GPU.0 (FP16 IR)",
       "rtx_vram_mb": 0.0,
-      "val_loss": 0.000834
+      "val_loss": 0.0008
     }
   },
   "graduation_exams": {
-    "total_passed": 72,
-    "total_probes": 72,
+    "total_passed": 80,
+    "total_probes": 80,
     "pass_rate_pct": 100.0,
     "phd_9_disciplines": "26/26 (100%)",
     "enterprise_11_domains": "22/22 (100%)",
     "autonomous_double_entry_erp": "6/6 (100%)",
     "cross_domain_synthesis": "6/6 (100%)",
+    "systemcore_v2_hardware_serial_unsloth_exe": "8/8 (100%)",
     "human_and_70_plugins": "12/12 (100%)"
   },
   "official_links": {

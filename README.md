@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.3`)
+# 🐼 DeepPanda AI Next (`v2.1.5`)
 
 <p align="center">
   <strong>🇬🇧 English (Current)</strong> · <a href="README.tr.md"><strong>🇹🇷 Türkçe Dokümantasyon</strong></a>
@@ -8,7 +8,7 @@
 *First-Run `506M → 500B+` AI Model Auto-Installer · 506.01M From-Scratch Sovereign Cortex · `System-One` 0-Token Probabilistic Decision Gate & 64-Expert Atlas · Heterogeneous Dual-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Pool) · 70 Locked Core Plugins (`542` Actions) · Live `EN / TR` Qt & Web Studio*
 
 [![Download on Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Published_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
-[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.3_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.3)
+[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.5_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.5)
 [![Buy Official VANA1 License](https://img.shields.io/badge/Gumroad-Buy_VANA1_License-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![Watch Full 1080p Demo on YouTube](https://img.shields.io/badge/YouTube-Watch_5m09s_1080p_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pIX2Qmj40WY)
 [![Live AI Benchmark & Capabilities Portal](https://img.shields.io/badge/Live_Web_Portal-AI_Benchmarks_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
@@ -18,7 +18,7 @@
 ## 📊 Live Interactive AI Benchmark Comparison & Capabilities Showcase (`0-Server` · Yandex Disk & HTTPS)
 
 - 🌐 **[Open Live Interactive AI Comparison & Capabilities Web Portal (`EN / TR`)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/?lang=en)** — Compare DeepPanda Sovereign AI against **GPT-4o, Claude Sonnet, Gemini Pro, and Raw Local 7B LLMs** across an interactive 6-axis **SVG Radar Chart**, filterable metric bars, **Team Cloud-vs-Local ROI Calculator**, 11-card **Capabilities Atlas**, and **Live Yandex Disk Public Cloud API (`?ydisk=`)** connector.
-- ☁️ **[Official Yandex Disk Public Share Folder (`DeepPanda-AI-Portal`)](https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg)** · **[Download Serverless Yandex Disk Portal Bundle (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Single-file zero-server interactive portal + automated Yandex Disk Cloud REST API publisher script.
+- ☁️ **[Official Yandex Disk Public Share Folder (`DeepPanda-AI-Portal`)](https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg)** · **[Download Serverless Yandex Disk Portal Bundle (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Single-file zero-server interactive portal + automated Yandex Disk Cloud REST API publisher script.
 
 ---
 
@@ -42,7 +42,7 @@
 > **This public repository** serves as the official **bilingual (`EN / TR`) architecture & documentation hub, early-access Beta channel, 30-day free trial center, and SHA-256 verified `506M` Sovereign BrainPack distribution mirror** for Microsoft Store customers, developers, and enterprise teams.
 >
 > - 🛍️ **Microsoft Store (Certified Stable Channel):** **[`DeepPanda AI — Microsoft Store (9ND83RZ2W84R)`](https://apps.microsoft.com/detail/9ND83RZ2W84R)**
-> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.3`)** below — no cloud account or Administrator (`UAC`) elevation required, with built-in **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard**.
+> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.5`)** below — no cloud account or Administrator (`UAC`) elevation required, with built-in **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard** and **`80/80` Synthesis Brain**.
 > - 🔑 **Official `VANA1` Offline Licenses (Instant Delivery on Gumroad):**
 >   - **[Monthly License (30 Days · 2 PCs · $15)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** · **[1-Year License (365 Days · 5 PCs · $79)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **[2-Year License (730 Days · 10 PCs · $139)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** · **[3-Year License (1095 Days · 10 PCs · $189)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)**
 > - 🇹🇷 **Türkçe Kılavuz:** Ayrıntılı Türkçe teknik rehber için **[`README.tr.md`](README.tr.md)** sayfasına geçebilirsiniz.
@@ -50,11 +50,11 @@
 ---
 
 > [!TIP]
-> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.3` · `EN / TR`)
+> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.5` · `EN / TR`)
 > Experience the full PySide6 Qt Desktop Control Center, **First-Run `506M → 500B+` AI Model Auto-Installer**, 10-Studio Web Engineering Hub, `System-One` Decision Gate, and Heterogeneous Dual-GPU (`RTX + Intel iGPU`) co-processor locally for **30 days free** (one-click **`🌐 EN | TR`** live interface switcher built in):
 >
-> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.0 MB` · Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Trial Setup SHA-256:** `3ec2c62dbe0ee4a68348d9b776a5e2c1529f2f8a5aa9ef2ba033427538c01dda`
+> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.2 MB` · Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
+>   - **Trial Setup SHA-256:** `4507ec6e771e33e5d0e44955c47be2e12a49819a1972eed7007eb40d30b9479a`
 > - 🧠 **[Download `DeepPanda-Sovereign-500M-BrainPack.zip` (`959.8 MB` · 80/80 PhD + 11-Domain + Auto-ERP + Cross-Synthesis + SystemCore v2 Trained 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(automatically downloaded, SHA-256 verified, and extracted by the built-in **`📥 Models`** wizard on first launch!)*
 >   - **BrainPack SHA-256:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
 > - **How It Works:** Installs in user mode under `%LOCALAPPDATA%\Programs\DeepPanda` with zero UAC prompt. On a clean PC, the **AI Model Selection Wizard** opens automatically so you can 1-click install **Sovereign Cortex `506M`**, user-mode **Ollama**, and any model from **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** up to **`480B` (`Qwen3-Coder 480B`) & `671B` (`DeepSeek-V3.1 671B` / `500B+` class)**.

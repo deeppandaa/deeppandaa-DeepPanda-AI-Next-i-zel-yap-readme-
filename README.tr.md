@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.3`)
+# 🐼 DeepPanda AI Next (`v2.1.5`)
 
 <p align="center">
   <a href="README.md"><strong>🇬🇧 English Documentation</strong></a> · <strong>🇹🇷 Türkçe (Geçerli)</strong>
@@ -8,7 +8,7 @@
 *İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Sihirbazı · 506.01M Sıfırdan Sovereign Cortex · `System-One` 0-Token Olasılık Kapısı & 64-Uzman Haritası · Heterojen Çift-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Havuz) · 70 Kilitli Çekirdek Eklenti (`542` Eylem) · Canlı `TR / EN` Çift Dilli Masaüstü Qt & Web Studio*
 
 [![Microsoft Store'dan İndir](https://img.shields.io/badge/Microsoft_Store-Yayında_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
-[![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.3_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.3)
+[![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.5_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.5)
 [![Resmi VANA1 Lisans Satın Al](https://img.shields.io/badge/Gumroad-VANA1_Lisans_Satın_Al-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![YouTube 1080p Canlı Çalışma Demosu](https://img.shields.io/badge/YouTube-5:09_1080p_Canlı_Demo_İzle-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pIX2Qmj40WY)
 [![Canlı İnteraktif AI Kıyaslama & Yetenek Portalı](https://img.shields.io/badge/Canlı_Web_Portalı-AI_Karşılaştırma_Grafikleri_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
@@ -18,7 +18,7 @@
 ## 📊 Canlı İnteraktif Yapay Zekâ Karşılaştırma & Yetenek Portalı (`0-Sunucu` · Yandex Disk & HTTPS)
 
 - 🌐 **[Canlı İnteraktif Karşılaştırma & Yetenek Web Sayfasını Aç (`TR / EN`)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)** — DeepPanda Sovereign AI mimarisini **GPT-4o, Claude Sonnet, Gemini Pro ve Ham Yerel 7B LLM'lerle** 6 eksenli interaktif **SVG Radar Grafiği**, sekmeli başarı çubukları, **Bulut Maliyet/Tasarruf Hesaplayıcısı**, 11 kartlı **Yetenek Atlası** ve **Yandex Disk Canlı Cloud API (`?ydisk=`)** bağlayıcısıyla kıyaslayın.
-- ☁️ **[Resmî Yandex Disk Canlı Paylaşım Klasörü (`DeepPanda-AI-Portal`)](https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg)** · **[Sunucusuz Yandex Disk Web Paketi İndir (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Yandex Disk klasörünüzden hiçbir sunucuya ihtiyaç duymadan doğrudan açılan tek dosyalı interaktif portal + otomatik Yandex Disk Cloud API yayın betiği.
+- ☁️ **[Resmî Yandex Disk Canlı Paylaşım Klasörü (`DeepPanda-AI-Portal`)](https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg)** · **[Sunucusuz Yandex Disk Web Paketi İndir (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Yandex Disk klasörünüzden hiçbir sunucuya ihtiyaç duymadan doğrudan açılan tek dosyalı interaktif portal + otomatik Yandex Disk Cloud API yayın betiği.
 
 ---
 
@@ -42,7 +42,7 @@
 > **Bu herkese açık (`Public`) depo;** Microsoft Store kullanıcıları, geliştiriciler ve kurumlar için **çift dilli (`TR / EN`) ayrıntılı teknik mimari kılavuzu, erken erişim / Beta derlemeleri, 30 günlük ücretsiz deneme merkezi ve SHA-256 doğrulamalı `506M` Sovereign BrainPack indirme yansısı** olarak sunulmaktadır.
 >
 > - 🛍️ **Resmî Microsoft Store Sayfası (Kararlı Sürüm):** **[`DeepPanda AI — Microsoft Store (9ND83RZ2W84R)`](https://apps.microsoft.com/detail/9ND83RZ2W84R)**
-> - 🧪 **Erken Erişim Beta & 30 Günlük Deneme:** Mağaza sertifikasyon sürecini beklemeden **İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Seçim Sihirbazı** dahil en yeni özellikleri denemek için aşağıdaki **`v2.1.3` Kurulum Paketini (`DeepPanda-Trial-Setup.exe`)** indirebilirsiniz.
+> - 🧪 **Erken Erişim Beta & 30 Günlük Deneme:** Mağaza sertifikasyon sürecini beklemeden **İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Seçim Sihirbazı** ve **`80/80` Sentez Beyni** dahil en yeni özellikleri denemek için aşağıdaki **`v2.1.5` Kurulum Paketini (`DeepPanda-Trial-Setup.exe`)** indirebilirsiniz.
 > - 🔑 **Resmî Çevrimdışı `VANA1` Lisans Paketleri (Gumroad Anında Teslimat):**
 >   - **[Aylık Lisans (30 Gün · 2 Cihaz · $15)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** · **[1 Yıllık Lisans (365 Gün · 5 Cihaz · $79)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **[2 Yıllık Lisans (730 Gün · 10 Cihaz · $139)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** · **[3 Yıllık Lisans (1095 Gün · 10 Cihaz · $189)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)**
 > - 🇬🇧 **English Guide:** Switch to **[`README.md`](README.md)** for full English documentation.
@@ -50,11 +50,11 @@
 ---
 
 > [!TIP]
-> ### ⬇️ Beta, 30 Günlük Deneme Sürümü & Sovereign `506M` BrainPack İndir (Windows 10/11 x64 · `v2.1.3` · `TR / EN`)
-> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.3`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 10 stüdyolu Mühendislik Hub, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN`** canlı dil değiştirici dahildir):
+> ### ⬇️ Beta, 30 Günlük Deneme Sürümü & Sovereign `506M` BrainPack İndir (Windows 10/11 x64 · `v2.1.5` · `TR / EN`)
+> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.5`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 10 stüdyolu Mühendislik Hub, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN`** canlı dil değiştirici dahildir):
 >
-> - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`18,0 MB` · Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.sha256)** · **[`Tüm Sürümler (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Kurulum SHA-256 Özeti:** `3ec2c62dbe0ee4a68348d9b776a5e2c1529f2f8a5aa9ef2ba033427538c01dda`
+> - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`18,2 MB` · Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.sha256)** · **[`Tüm Sürümler (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
+>   - **Kurulum SHA-256 Özeti:** `4507ec6e771e33e5d0e44955c47be2e12a49819a1972eed7007eb40d30b9479a`
 > - 🧠 **[`DeepPanda-Sovereign-500M-BrainPack.zip` İndir (`959,8 MB` · 80/80 Doktora + 11-Alan + Otonom ERP + Sentez + SystemCore v2 Eğitilmiş 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(uygulama içindeki **`📥 Modeller`** sihirbazı tarafından ilk açılışta otomatik indirilir, SHA-256 ile doğrulanır ve kurulur!)*
 >   - **BrainPack SHA-256 Özeti:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
 

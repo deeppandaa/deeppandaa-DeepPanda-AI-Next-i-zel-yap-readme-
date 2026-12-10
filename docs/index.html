@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepPanda Sovereign AI — Karşılaştırmalı Yapay Zekâ Kıyaslama & Yetenek Portalı</title>
+  <meta name="description" content="DeepPanda Sovereign AI (506M Core + 22.72M Subcortex + 500B+ Hybrid): Doktora Mühendisliği, Otonom Çift-Kayıt ERP, SCADA/Saha ve Kurumsal AI Karşılaştırma Portalı." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-card: rgba(15, 23, 42, 0.82);
+      --bg-card-hover: rgba(22, 34, 62, 0.94);
+      --border: rgba(56, 189, 248, 0.22);
+      --accent: #38bdf8;
+      --accent-2: #10b981;
+      --accent-3: #a855f7;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 15% 10%, rgba(56,189,248,0.13), transparent 38%),
+                  radial-gradient(circle at 85% 18%, rgba(16,185,129,0.11), transparent 36%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .container { max-width: 1260px; margin: 0 auto; padding: 0 22px; }
+    header {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(16px);
+      background: rgba(7, 11, 20, 0.84);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0; gap: 14px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.18rem; }
+    .brand-badge {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #04101d; padding: 3px 10px; border-radius: 999px; font-size: 0.76rem; font-weight: 800;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 8px 15px; border-radius: 10px; font-weight: 600; font-size: 0.88rem;
+      border: 1px solid var(--border); background: rgba(30, 41, 59, 0.7); color: var(--text);
+      cursor: pointer; transition: all 0.18s ease;
+    }
+    .btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #10b981);
+      color: #03111c; border: none; font-weight: 800;
+    }
+    .hero { padding: 54px 0 34px; text-align: center; }
+    .eyebrow {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.13); border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.2vw, 3.35rem);
+      line-height: 1.15; font-weight: 900; letter-spacing: -0.02em;
+      background: linear-gradient(95deg, #ffffff 10%, #7dd3fc 55%, #34d399 95%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 16px;
+    }
+    .hero p { max-width: 860px; margin: 0 auto 26px; color: var(--muted); font-size: 1.07rem; }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 34px; }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px; margin-bottom: 42px;
+    }
+    .kpi {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 18px; text-align: left;
+    }
+    .kpi-val { font-size: 1.75rem; font-weight: 900; color: var(--accent); }
+    .kpi-val.green { color: var(--accent-2); }
+    .kpi-lbl { font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+    section { margin-bottom: 50px; }
+    .sec-head { margin-bottom: 20px; }
+    .sec-head h2 { font-size: 1.65rem; font-weight: 800; margin-bottom: 6px; }
+    .sec-head p { color: var(--muted); font-size: 0.96rem; }
+    .grid-2 { display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; }
+    @media (max-width: 940px) { .grid-2 { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 22px;
+    }
+    .legend-toggles { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .toggle-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 11px; border-radius: 999px; font-size: 0.81rem; font-weight: 700;
+      background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(148,163,184,0.28); cursor: pointer;
+    }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .radar-wrap { display: flex; justify-content: center; align-items: center; min-height: 370px; }
+    .tab-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab-btn {
+      padding: 7px 13px; border-radius: 9px; font-size: 0.83rem; font-weight: 700;
+      border: 1px solid var(--border); background: rgba(15,23,42,0.7); color: var(--muted); cursor: pointer;
+    }
+    .tab-btn.active { background: rgba(56, 189, 248, 0.18); color: #fff; border-color: var(--accent); }
+    .bar-group { margin-bottom: 15px; }
+    .bar-title { display: flex; justify-content: space-between; font-size: 0.86rem; font-weight: 700; margin-bottom: 5px; }
+    .bar-track {
+      height: 11px; background: rgba(148,163,184,0.13); border-radius: 999px; overflow: hidden; margin-bottom: 5px;
+    }
+    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.55s cubic-bezier(.22,1,.36,1); }
+    .bar-sub { display: flex; justify-content: space-between; font-size: 0.76rem; color: var(--muted); }
+    .comp-table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 12px 13px; text-align: left; border-bottom: 1px solid rgba(148,163,184,0.14); }
+    th { color: #7dd3fc; font-weight: 800; background: rgba(15, 23, 42, 0.95); }
+    tr:hover td { background: rgba(56, 189, 248, 0.05); }
+    .tag-ok { color: #34d399; font-weight: 800; }
+    .tag-no { color: #f87171; font-weight: 600; }
+    .tag-mid { color: #fbbf24; font-weight: 600; }
+    .cap-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .cap-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(285px, 1fr)); gap: 16px; }
+    .cap-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 18px; transition: all 0.2s ease;
+    }
+    .cap-card:hover { background: var(--bg-card-hover); border-color: var(--accent); transform: translateY(-2px); }
+    .cap-cat {
+      font-size: 0.73rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--accent-2); margin-bottom: 6px;
+    }
+    .cap-card h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .cap-card p { font-size: 0.86rem; color: var(--muted); margin-bottom: 10px; }
+    .proof-chip {
+      display: inline-block; font-family: Consolas, monospace; font-size: 0.75rem;
+      padding: 4px 8px; border-radius: 7px; background: rgba(16,185,129,0.13);
+      color: #6ee7b7; border: 1px solid rgba(16,185,129,0.32);
+    }
+    .roi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; }
+    @media (max-width: 820px) { .roi-grid { grid-template-columns: 1fr; } }
+    input[type="range"] { width: 100%; accent-color: var(--accent-2); margin: 8px 0 16px; }
+    .ydisk-box {
+      display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px;
+    }
+    .ydisk-input {
+      flex: 1; min-width: 240px; padding: 10px 13px; border-radius: 10px;
+      border: 1px solid var(--border); background: rgba(7, 11, 20, 0.9); color: var(--text);
+    }
+    footer {
+      border-top: 1px solid var(--border); padding: 28px 0 44px;
+      color: var(--muted); font-size: 0.85rem; text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span>🐼 DeepPanda Sovereign AI</span>
+        <span class="brand-badge">v2.1.4 · Serverless</span>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="https://apps.microsoft.com/detail/9ND83RZ2W84R" target="_blank" rel="noopener">🛍️ Microsoft Store</a>
+        <a class="btn" href="https://youtu.be/pIX2Qmj40WY" target="_blank" rel="noopener">🎬 1080p Demo</a>
+        <a class="btn" href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases" target="_blank" rel="noopener">📦 GitHub & BrainPack</a>
+        <button class="btn btn-primary" id="langBtn" onclick="toggleLang()">🌐 EN / TR</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow" data-tr="SUNUCUSUZ · YANDEX DİSK & ÇEVRİMDIŞI UYUMLU · %100 DOĞRULANMIŞ SİNİR AĞI"
+           data-en="ZERO-SERVER · YANDEX DISK & OFFLINE READY · 100% VERIFIED SOVEREIGN NEURAL CORE">
+        SUNUCUSUZ · YANDEX DİSK & ÇEVRİMDIŞI UYUMLU · %100 DOĞRULANMIŞ SİNİR AĞI
+      </div>
+      <h1 data-tr="Kendi Bilgisayarında Çalışan Doktora Seviyesi Mühendislik, Otonom ERP ve Saha Yapay Zekâsı"
+          data-en="Doctoral Engineering, Autonomous Double-Entry ERP & Field AI Running 100% on Your PC">
+        Kendi Bilgisayarında Çalışan Doktora Seviyesi Mühendislik, Otonom ERP ve Saha Yapay Zekâsı
+      </h1>
+      <p data-tr="Sıfırdan eğitilmiş 506.01M Ana Çekirdek + Intel iGPU üzerinde 0 MB RTX VRAM tüketen 22.72M DreamSubcortex + System-One 0-Token Karar Kapısı + 1.5B'den 671B'ye Hibrit Orkestrasyon. Buluta tek bayt veri sızdırmadan matematiksel kanıtlı (_dp_selftest) kod, Çift-Kayıt ERP ve SCADA/PLC çözümleri üretir."
+         data-en="From-scratch 506.01M Master Core + 22.72M DreamSubcortex running at 0 MB RTX VRAM on Intel iGPU + System-One 0-Token Gate + 1.5B to 671B Hybrid Orchestration. Generates mathematically verified (_dp_selftest) code, Double-Entry ERP, and SCADA/PLC solutions with zero cloud data leakage.">
+        Sıfırdan eğitilmiş 506.01M Ana Çekirdek + Intel iGPU üzerinde 0 MB RTX VRAM tüketen 22.72M DreamSubcortex + System-One 0-Token Karar Kapısı + 1.5B'den 671B'ye Hibrit Orkestrasyon. Buluta tek bayt veri sızdırmadan matematiksel kanıtlı (_dp_selftest) kod, Çift-Kayıt ERP ve SCADA/PLC çözümleri üretir.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9ND83RZ2W84R" target="_blank" rel="noopener"
+           data-tr="🚀 Microsoft Store'dan İndir (30 Gün Tam Deneme)" data-en="🚀 Get on Microsoft Store (30-Day Full Trial)">
+          🚀 Microsoft Store'dan İndir (30 Gün Tam Deneme)
+        </a>
+        <a class="btn" href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/latest" target="_blank" rel="noopener"
+           data-tr="⬇️ Doğrudan Windows Kurulum & 506M BrainPack" data-en="⬇️ Direct Windows Installer & 506M BrainPack">
+          ⬇️ Doğrudan Windows Kurulum & 506M BrainPack
+        </a>
+        <a class="btn" href="https://youtu.be/pIX2Qmj40WY" target="_blank" rel="noopener"
+           data-tr="▶️ Çalışma Mantığı Videosu (5:09)" data-en="▶️ Watch Full Walkthrough (5:09)">
+          ▶️ Çalışma Mantığı Videosu (5:09)
+        </a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-val green">72 / 72 (%100)</div>
+          <div class="kpi-lbl" data-tr="5 Mezuniyet Sınavı (9 Doktora + 11 Kurumsal + Otonom ERP + Çapraz Sentez + 70 Eklenti)"
+               data-en="5 Graduation Exams (9 PhD + 11 Enterprise + Auto-ERP + Cross-Synthesis + 70 Plugins)">
+            5 Mezuniyet Sınavı (9 Doktora + 11 Kurumsal + Otonom ERP + Çapraz Sentez + 70 Eklenti)
+          </div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">0.0 MB VRAM</div>
+          <div class="kpi-lbl" data-tr="Intel iGPU OpenVINO FP16 Yardımcı Beyin + 8 GB RTX 4060 KahanBF16 Eğitimi"
+               data-en="Intel iGPU OpenVINO FP16 Co-Processor + 8 GB RTX 4060 KahanBF16 Training">
+            Intel iGPU OpenVINO FP16 Yardımcı Beyin + 8 GB RTX 4060 KahanBF16 Eğitimi
+          </div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val green">$0 Token</div>
+          <div class="kpi-lbl" data-tr="System-One Olasılıksal Karar Kapısı · Çevrimdışı Tam Gizlilik (KVKK / GDPR)"
+               data-en="System-One 0-Token Probabilistic Gate · 100% Offline Privacy (GDPR / KVKK)">
+            System-One Olasılıksal Karar Kapısı · Çevrimdışı Tam Gizlilik (KVKK / GDPR)
+          </div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">70 Eklenti</div>
+          <div class="kpi-lbl" data-tr="550+ Doğrulanmış Yerel Eylem: Masaüstü .EXE, SCADA/PLC, SBOM/CRA, Qdrant RAG, ERP"
+               data-en="550+ Verified Local Actions: Desktop .EXE, SCADA/PLC, SBOM/CRA, Qdrant RAG, ERP">
+            550+ Doğrulanmış Yerel Eylem: Masaüstü .EXE, SCADA/PLC, SBOM/CRA, Qdrant RAG, ERP
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CHARTS -->
+    <section>
+      <div class="sec-head">
+        <h2 data-tr="📊 Yapay Zekâ Modelleri Karşılaştırma Grafikleri (Canlı İnteraktif)"
+            data-en="📊 Interactive AI Benchmark Comparison Charts">
+          📊 Yapay Zekâ Modelleri Karşılaştırma Grafikleri (Canlı İnteraktif)
+        </h2>
+        <p data-tr="Modelleri açıp kapatarak DeepPanda Sovereign AI mimarisini Bulut LLM'ler (GPT-4o, Claude Sonnet, Gemini Pro) ve standart tekil yerel modellerle 6 kritik eksende kıyaslayın."
+           data-en="Toggle models below to compare DeepPanda Sovereign AI against Cloud LLMs (GPT-4o, Claude Sonnet, Gemini Pro) and standard single-model local setups across 6 engineering axes.">
+          Modelleri açıp kapatarak DeepPanda Sovereign AI mimarisini Bulut LLM'ler (GPT-4o, Claude Sonnet, Gemini Pro) ve standart tekil yerel modellerle 6 kritik eksende kıyaslayın.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <!-- SVG RADAR CHART -->
+        <div class="card">
+          <div class="legend-toggles" id="radarToggles"></div>
+          <div class="radar-wrap">
+            <svg id="radarSvg" viewBox="0 0 460 400" width="100%" height="370" aria-label="AI Benchmark Radar Chart"></svg>
+          </div>
+        </div>
+
+        <!-- GROUPED METRIC BARS -->
+        <div class="card">
+          <div class="tab-row">
+            <button class="tab-btn active" onclick="setBarCategory('accuracy', this)" data-tr="🎯 Kanıtlı Mühendislik & ERP" data-en="🎯 Verified Engineering & ERP">🎯 Kanıtlı Mühendislik & ERP</button>
+            <button class="tab-btn" onclick="setBarCategory('privacy', this)" data-tr="🔒 Gizlilik & Saha Hakimiyeti" data-en="🔒 Privacy & Field Control">🔒 Gizlilik & Saha Hakimiyeti</button>
+            <button class="tab-btn" onclick="setBarCategory('efficiency', this)" data-tr="⚡ Hız, VRAM & Maliyet" data-en="⚡ Speed, VRAM & Cost">⚡ Hız, VRAM & Maliyet</button>
+          </div>
+          <div id="barsContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED HEAD-TO-HEAD MATRIX -->
+    <section>
+      <div class="sec-head">
+        <h2 data-tr="⚔️ Detaylı Mimari Karşılaştırma Matrisi" data-en="⚔️ Detailed Architectural Head-to-Head Matrix">
+          ⚔️ Detaylı Mimari Karşılaştırma Matrisi
+        </h2>
+      </div>
+      <div class="card comp-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-tr="Yetenek & Kriter" data-en="Capability & Criterion">Yetenek & Kriter</th>
+              <th>🐼 DeepPanda Sovereign AI</th>
+              <th>☁️ GPT-4o / Claude / Gemini</th>
+              <th data-tr="💻 Standart Yerel LLM (Ham Ollama)" data-en="💻 Generic Local LLM (Raw Ollama)">💻 Standart Yerel LLM (Ham Ollama)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-tr="Çevrimdışı Çalışma & Veri Gizliliği" data-en="100% Offline & Zero Cloud Leakage">Çevrimdışı Çalışma & Veri Gizliliği</td>
+              <td class="tag-ok" data-tr="✓ %100 Yerel + Çevrimdışı KVKK Mod-10/97 DLP" data-en="✓ 100% Local + Offline GDPR/KVKK Checksum DLP">✓ %100 Yerel + Çevrimdışı KVKK Mod-10/97 DLP</td>
+              <td class="tag-no" data-tr="✗ Bulut Sunucuya Veri Gönderimi Zorunlu" data-en="✗ Requires Sending Prompts/Code to Cloud">✗ Bulut Sunucuya Veri Gönderimi Zorunlu</td>
+              <td class="tag-mid" data-tr="◐ Yerel ama DLP/RBAC/Denetim Zinciri Yok" data-en="◐ Local, but Zero Built-in DLP/RBAC/Audit">◐ Yerel ama DLP/RBAC/Denetim Zinciri Yok</td>
+            </tr>
+            <tr>
+              <td data-tr="Canlı Matematiksel Kod İspatı (_dp_selftest)" data-en="Live Mathematical Sandbox Proof (_dp_selftest)">Canlı Matematiksel Kod İspatı (_dp_selftest)</td>
+              <td class="tag-ok" data-tr="✓ Her Çözücüde ||r|| < 1e-10 Yalıtılmış İspat" data-en="✓ Isolated python -I -B Proof (||r|| < 1e-10)">✓ Her Çözücüde ||r|| &lt; 1e-10 Yalıtılmış İspat</td>
+              <td class="tag-mid" data-tr="◐ Metin Üretir; Yerel Donanımda Doğrulamaz" data-en="◐ Text-Only; Cannot Verify on Local Host">◐ Metin Üretir; Yerel Donanımda Doğrulamaz</td>
+              <td class="tag-no" data-tr="✗ Doğrulamasız Ham Çıktı (Yüksek Halüsinasyon)" data-en="✗ Unverified Raw Output">✗ Doğrulamasız Ham Çıktı (Yüksek Halüsinasyon)</td>
+            </tr>
+            <tr>
+              <td data-tr="9 Anabilim Dalı Doktora Mühendisliği" data-en="9-Discipline PhD Engineering Solvers">9 Anabilim Dalı Doktora Mühendisliği</td>
+              <td class="tag-ok">✓ 26/26 (%100: SUPG FEM, Peng-Robinson, SPICE2 MNA, LQR, AC LoadFlow)</td>
+              <td class="tag-mid" data-tr="◐ Güçlü Teori; Bazen Birim/Stiffness Hatası" data-en="◐ Strong Theory; Occasional Stiffness Drift">◐ Güçlü Teori; Bazen Birim/Stiffness Hatası</td>
+              <td class="tag-no" data-tr="✗ Küçük Modellerde Ağır Formül Çökmesi" data-en="✗ Severe Formula Breakdown in Small Models">✗ Küçük Modellerde Ağır Formül Çökmesi</td>
+            </tr>
+            <tr>
+              <td data-tr="4 Katmanlı Otonom Çift-Kayıt ERP & Qdrant Hasadı" data-en="4-Layer Double-Entry ERP & Auto Doc->Qdrant">4 Katmanlı Otonom Çift-Kayıt ERP & Qdrant Hasadı</td>
+              <td class="tag-ok" data-tr="✓ Doküman->MD->Qdrant + Borç==Alacak SQLite WAL + Canlı Migrasyon" data-en="✓ Doc->MD->Qdrant + Debit==Credit WAL + Live Migration">✓ Doküman-&gt;MD-&gt;Qdrant + Borç==Alacak SQLite WAL + Canlı Migrasyon</td>
+              <td class="tag-no" data-tr="✗ Kalıcı Yerel Veritabanı & Qdrant İndeksi Kuramaz" data-en="✗ Cannot Provision Local WAL DB & Qdrant">✗ Kalıcı Yerel Veritabanı & Qdrant İndeksi Kuramaz</td>
+              <td class="tag-no" data-tr="✗ Yok" data-en="✗ None">✗ Yok</td>
+            </tr>
+            <tr>
+              <td data-tr="Endüstriyel Saha (SCADA/PLC/TIG Kaynağı/ATM)" data-en="Industrial Field (SCADA/PLC/TIG Welding/ATM)">Endüstriyel Saha (SCADA/PLC/TIG Kaynağı/ATM)</td>
+              <td class="tag-ok" data-tr="✓ Modbus CRC16, IEC 61131-3, SIMC PID, EN 1011-1 TIG, ATM Mutabakat" data-en="✓ Modbus CRC16, IEC 61131-3, SIMC PID, EN 1011-1 TIG, ATM Audit">✓ Modbus CRC16, IEC 61131-3, SIMC PID, EN 1011-1 TIG, ATM Mutabakat</td>
+              <td class="tag-no" data-tr="✗ Fiziksel COM/Modbus/Renode Bağlantısı Yok" data-en="✗ No Direct COM/Modbus/Renode Execution">✗ Fiziksel COM/Modbus/Renode Bağlantısı Yok</td>
+              <td class="tag-no" data-tr="✗ Yok" data-en="✗ None">✗ Yok</td>
+            </tr>
+            <tr>
+              <td data-tr="Çift-GPU (RTX + Intel iGPU) & System-One 0-Token" data-en="Dual-GPU (RTX + Intel iGPU) & System-One 0-Token">Çift-GPU (RTX + Intel iGPU) & System-One 0-Token</td>
+              <td class="tag-ok" data-tr="✓ Intel iGPU 0 MB RTX VRAM + 1.5B..671B Orkestrasyon" data-en="✓ Intel iGPU 0 MB RTX VRAM + 1.5B..671B Orchestration">✓ Intel iGPU 0 MB RTX VRAM + 1.5B..671B Orkestrasyon</td>
+              <td class="tag-no" data-tr="✗ Her İstek Ücretli Token Tüketir" data-en="✗ Every Turn Consumes Paid Cloud Tokens">✗ Her İstek Ücretli Token Tüketir</td>
+              <td class="tag-mid" data-tr="◐ Tek GPU; WDDM Taşmasında 6x Yavaşlama" data-en="◐ Single GPU; 6x Slowdown on WDDM Spill">◐ Tek GPU; WDDM Taşmasında 6x Yavaşlama</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ROI & CLOUD SAVINGS CALCULATOR -->
+    <section>
+      <div class="card roi-grid">
+        <div>
+          <h2 data-tr="💰 Bulut API vs DeepPanda Maliyet & Gizlilik Kazanç Hesaplayıcısı"
+              data-en="💰 Cloud API vs. DeepPanda Annual Cost & Privacy Calculator">
+            💰 Bulut API vs DeepPanda Maliyet & Gizlilik Kazanç Hesaplayıcısı
+          </h2>
+          <p style="color:var(--muted);font-size:0.9rem;margin:8px 0 16px;"
+             data-tr="Mühendis/analist sayısını ve günlük ortalama yapay zekâ sorgusunu seçerek yıllık tasarrufu hesaplayın."
+             data-en="Adjust team size and daily engineering queries to compute annual savings.">
+            Mühendis/analist sayısını ve günlük ortalama yapay zekâ sorgusunu seçerek yıllık tasarrufu hesaplayın.
+          </p>
+          <label><strong data-tr="Ekip Büyüklüğü (Mühendis / Analist):" data-en="Team Size (Engineers / Analysts):">Ekip Büyüklüğü (Mühendis / Analist):</strong> <span id="teamVal">5</span></label>
+          <input type="range" id="teamSlider" min="1" max="50" value="5" oninput="calcRoi()" />
+          <label><strong data-tr="Kişi Başı Günlük Ajan / Kod Sorgusu:" data-en="Daily Agent / Code Queries per User:">Kişi Başı Günlük Ajan / Kod Sorgusu:</strong> <span id="queryVal">120</span></label>
+          <input type="range" id="querySlider" min="20" max="600" step="10" value="120" oninput="calcRoi()" />
+        </div>
+        <div class="kpi-grid" style="margin-bottom:0;">
+          <div class="kpi">
+            <div class="kpi-val" style="color:var(--danger);" id="cloudCostOut">$3,960</div>
+            <div class="kpi-lbl" data-tr="Tahmini Yıllık Bulut Abonelik + Token API Maliyeti" data-en="Est. Annual Cloud Seat + Token API Cost">Tahmini Yıllık Bulut Abonelik + Token API Maliyeti</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-val green" id="dpSavingsOut">$3,565</div>
+            <div class="kpi-lbl" data-tr="DeepPanda ile Yıllık Net Tasarruf (%100 Yerel Veri)" data-en="Net Annual Savings with DeepPanda (100% Local Data)">DeepPanda ile Yıllık Net Tasarruf (%100 Yerel Veri)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILED CAPABILITIES EXPLORER -->
+    <section>
+      <div class="sec-head">
+        <h2 data-tr="🧠 DeepPanda Neler Yapabiliyor? (Detaylı Yetenek Atlası)"
+            data-en="🧠 What Can DeepPanda Do? (Full Capability Atlas)">
+          🧠 DeepPanda Neler Yapabiliyor? (Detaylı Yetenek Atlası)
+        </h2>
+        <p data-tr="Kategoriye tıklayarak kanıtlanmış modülleri ve canlı _dp_selftest() doğrulama çıktısını inceleyin."
+           data-en="Filter by pillar to inspect verified modules and their live _dp_selftest() mathematical proofs.">
+          Kategoriye tıklayarak kanıtlanmış modülleri ve canlı _dp_selftest() doğrulama çıktısını inceleyin.
+        </p>
+      </div>
+      <div class="cap-filters" id="capFilters"></div>
+      <div class="cap-grid" id="capGrid"></div>
+    </section>
+
+    <!-- YANDEX DISK ZERO-SERVER LIVE CONNECTOR -->
+    <section>
+      <div class="card">
+        <h2 data-tr="☁️ Yandex Disk Sunucusuz Canlı Veri & Paket Bağlayıcısı"
+            data-en="☁️ Yandex Disk Zero-Server Live Data & Asset Connector">
+          ☁️ Yandex Disk Sunucusuz Canlı Veri & Paket Bağlayıcısı
+        </h2>
+        <p style="color:var(--muted);font-size:0.9rem;margin-top:6px;"
+           data-tr="Bu sayfa herhangi bir backend sunucusuna ihtiyaç duymadan doğrudan Yandex Disk klasörünüzden çift tıkla açılır veya Yandex Disk genel paylaşım bağlantısından (https://disk.yandex.com.tr/d/...) canlı benchmarks.json / kurulum paketi meta verisini doğrudan tarayıcıda çeker."
+           data-en="This portal runs with zero backend servers directly from your Yandex Disk folder or fetches live benchmarks.json / release metadata straight from any public Yandex Disk share link (https://disk.yandex.com/d/...) via Yandex Cloud Public REST API.">
+          Bu sayfa herhangi bir backend sunucusuna ihtiyaç duymadan doğrudan Yandex Disk klasörünüzden çift tıkla açılır veya Yandex Disk genel paylaşım bağlantısından (https://disk.yandex.com.tr/d/...) canlı benchmarks.json / kurulum paketi meta verisini doğrudan tarayıcıda çeker.
+        </p>
+        <div class="ydisk-box">
+          <input class="ydisk-input" id="ydiskUrl" type="url" placeholder="https://disk.yandex.com.tr/d/..." />
+          <button class="btn btn-primary" onclick="connectYandexDisk()" data-tr="🔗 Yandex Disk'ten Canlı Çek" data-en="🔗 Fetch Live from Yandex Disk">🔗 Yandex Disk'ten Canlı Çek</button>
+        </div>
+        <div id="ydiskStatus" style="margin-top:10px;font-size:0.84rem;color:#6ee7b7;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>DeepPanda AI Next v2.1.4</strong> · Microsoft Store ID: <code>9ND83RZ2W84R</code> · YouTube: <a href="https://www.youtube.com/@Deep-Panda" target="_blank" rel="noopener">@Deep-Panda</a> · GitHub: <a href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-" target="_blank" rel="noopener">deeppandaa</a></p>
+      <p style="margin-top:6px;">100% Zero-Server Static Architecture · Compatible with Local Yandex Disk, Yandex Object Storage & GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script>
+    let LANG = "tr";
+    let ACTIVE_BAR_CAT = "accuracy";
+    let ACTIVE_CAP_FILTER = "all";
+
+    const MODELS = [
+      { id: "deeppanda", name: "DeepPanda Sovereign AI", color: "#10b981", active: true,  scores: [100, 100, 98, 99, 97, 100] },
+      { id: "gpt4o",     name: "OpenAI GPT-4o",          color: "#38bdf8", active: true,  scores: [15,  64,  85, 56, 10, 30] },
+      { id: "claude",    name: "Claude 3.7 Sonnet",      color: "#a855f7", active: true,  scores: [15,  70,  87, 60, 10, 28] },
+      { id: "gemini",    name: "Google Gemini Pro",      color: "#f59e0b", active: false, scores: [15,  62,  84, 54, 10, 36] },
+      { id: "rawlocal",  name: "Ham Yerel 7B LLM",       color: "#94a3b8", active: true,  scores: [95,  36,  44, 28, 68, 90] }
+    ];
+
+    const RADAR_AXES = {
+      tr: ["Gizlilik & Çevrimdışı", "Canlı _dp_selftest Kanıtı", "9-Dal Doktora Müh.", "Otonom ERP & 70 Araç", "8GB Çift-GPU Verimi", "0-Token Maliyet"],
+      en: ["Offline Privacy", "Live _dp_selftest Proof", "9-Discipline PhD Eng.", "Auto-ERP & 70 Tools", "8GB Dual-GPU Efficiency", "0-Token Cost"]
+    };
+
+    const BAR_BENCHMARKS = {
+      accuracy: [
+        { tr: "9 Anabilim Dalı Doktora Mühendislik Sınavı (26 Soru + Çözücü)", en: "9-Discipline PhD Engineering Qualifying Exam (26 Probes)", dp: 100, cloud: 86, local: 42, unit: "%" },
+        { tr: "11-Alan Kurumsal Yazılım, AI/MLOps, Saha & SAP Sınavı (22 Soru)", en: "11-Domain Enterprise, AI/MLOps, Field & SAP Exam (22 Probes)", dp: 100, cloud: 84, local: 46, unit: "%" },
+        { tr: "Otonom Çift-Kayıt (Borç==Alacak) ERP & Şema Migrasyon Kanıtı", en: "Autonomous Double-Entry ERP & Zero-Loss Schema Migration", dp: 100, cloud: 58, local: 24, unit: "%" },
+        { tr: "Çapraz Disiplin Sistem Sentezi (Reaktör+SCADA+ERP / ATM+TIG)", en: "Cross-Domain System Synthesis (Reactor+SCADA+ERP / ATM+TIG)", dp: 100, cloud: 61, local: 22, unit: "%" }
+      ],
+      privacy: [
+        { tr: "Veri Egemenliği & Sıfır Bulut Sızıntısı (KVKK Mod-10/97 DLP)", en: "Data Sovereignty & Zero Cloud Leakage (Offline Checksum DLP)", dp: 100, cloud: 12, local: 88, unit: "%" },
+        { tr: "Endüstriyel Saha Donanım & Protokol (SCADA/Modbus/OPC UA/Renode)", en: "Industrial Hardware & Protocols (SCADA/Modbus/OPC UA/Renode)", dp: 98, cloud: 20, local: 15, unit: "%" },
+        { tr: "Tedarik Zinciri Güvenliği (CycloneDX 1.5 SBOM + AB CRA + YARA)", en: "Supply-Chain Security (CycloneDX 1.5 SBOM + EU CRA + YARA)", dp: 100, cloud: 48, local: 18, unit: "%" }
+      ],
+      efficiency: [
+        { tr: "8 GB VRAM Altında Saf GDDR6 Eğitim/Çıkarım Sığma Skoru", en: "Pure GDDR6 Fit Score Under 8 GB Laptop VRAM Ceiling", dp: 97, cloud: 0, local: 70, unit: "%" },
+        { tr: "System-One 0-Token Karar Hızı Avantajı (Intel iGPU 0 MB RTX VRAM)", en: "System-One 0-Token Fast-Path Speed Advantage (Intel iGPU)", dp: 96, cloud: 34, local: 62, unit: "%" },
+        { tr: "3 Yıllık Kurumsal Toplam Sahip Olma Maliyeti (TCO) Avantajı", en: "3-Year Enterprise Total Cost of Ownership (TCO) Advantage", dp: 98, cloud: 25, local: 92, unit: "%" }
+      ]
+    };
+
+    const CAPABILITIES = [
+      { cat: "phd", cat_tr: "Doktora Mühendisliği", cat_en: "PhD Engineering", title_tr: "Matematik Mühendisliği (4 Tez)", title_en: "Mathematical Engineering (4 Theses)", desc_tr: "Brooks-Hughes SUPG Petrov-Galerkin yüksek Péclet FEM, Ön-Koşullu Eşlenik Gradyan (PCG), KKT Primal-Dual QP ve Itô SDE + Joseph Kalman filtresi.", desc_en: "SUPG Petrov-Galerkin high-Péclet FEM, Preconditioned Conjugate Gradient, KKT Primal-Dual QP & Itô Joseph-form Kalman filter.", proof: "Pe=50 | SUPG nodal err = 7.1e-17" },
+      { cat: "phd", cat_tr: "Doktora Mühendisliği", cat_en: "PhD Engineering", title_tr: "Kimya & Proses Mühendisliği (4 Tez)", title_en: "Chemical & Process Engineering (4 Theses)", desc_tr: "Peng-Robinson Kübik EoS fugasite + Rachford-Rice VLE flash, Robertson aşırı sert (10^9) örtük Jakobiyen kinetik, CSTR termal kaçak ve Thiele katalizör BVP.", desc_en: "Peng-Robinson fugacity + Rachford-Rice VLE flash, ultra-stiff Robertson implicit Jacobian kinetics, CSTR bifurcation & Thiele BVP.", proof: "VLE mass err = 0.00 | Robertson err = 2.2e-16" },
+      { cat: "phd", cat_tr: "Doktora Mühendisliği", cat_en: "PhD Engineering", title_tr: "Elektronik, RF & Güç Elektroniği (3 Tez)", title_en: "Electronics, RF & Power Electronics", desc_tr: "Nagel SPICE2 MNA matris damgalama + V_crit sönümlü Shockley diyot, 2.4 GHz Rollett K & Smith Abağı L-ağı empedans uyumu, Bode Lead + Buck konvertör.", desc_en: "SPICE2 MNA stamping + V_crit damped diode solver, 2.4 GHz Rollett K & Smith Chart L-match, Bode Lead & Buck averaging.", proof: "KCL err = 7.9e-13 A | |Gamma| = 1.5e-16" },
+      { cat: "phd", cat_tr: "Doktora Mühendisliği", cat_en: "PhD Engineering", title_tr: "Makine, Kontrol, İnşaat, Malzeme & Güç Şebekesi", title_en: "Mech, Control, Civil, Materials & Power Grid", desc_tr: "3B Cauchy von Mises + NTU, Ayrık Riccati LQR Lyapunov ispatı, Sismik %100 Etkin Kütle + Newmark-Beta, Fick erfc + K_IC ve AC Newton-Raphson yük akışı.", desc_en: "3D Cauchy von Mises, DARE LQR Lyapunov proof, Seismic Modal + Newmark-Beta, Fick erfc + K_IC & AC Newton-Raphson load flow.", proof: "Lyapunov err = 1.4e-13 | AC mis = 4.2e-15 pu" },
+      { cat: "erp", cat_tr: "Otonom ERP & Sentez", cat_en: "Autonomous ERP & Synthesis", title_tr: "4 Katmanlı 'Tarayıp Kur' Çift-Kayıt ERP", title_en: "4-Layer Autonomous Double-Entry ERP", desc_tr: "Martin Fowler & ERPNext kalıbıyla Cari, Stok, Sipariş durum makinesi, Borç==Alacak yevmiye defteri, negatif stok engeli ve veri kayıpsız ALTER TABLE migrasyonu.", desc_en: "Normalized PK/FK entities, order state machine, immutable Debit==Credit ledger, negative-stock guard & zero-loss schema migration.", proof: "Debit = Credit (0 variance) | WAL Migrated" },
+      { cat: "erp", cat_tr: "Otonom ERP & Sentez", cat_en: "Autonomous ERP & Synthesis", title_tr: "Otonom Doküman -> Markdown -> Qdrant + LoRA", title_en: "Auto Doc -> Markdown -> Qdrant + LoRA", desc_tr: "Resmî mühendislik dokümanlarını SSRF/Copyleft filtresiyle Markdown'a çevirir, Intel iGPU 768-boyutlu vektörlerle yerel Qdrant HNSW + RRF hafızasına ve LoRA/506M hattına işler.", desc_en: "Converts docs to clean Markdown, indexes 768-dim Intel iGPU vectors into embedded Qdrant HNSW+RRF, and builds LoRA + 506M datasets.", proof: "72 Qdrant HNSW Vectors | 0 MB RTX VRAM" },
+      { cat: "erp", cat_tr: "Otonom ERP & Sentez", cat_en: "Autonomous ERP & Synthesis", title_tr: "Çapraz Disiplin Sistem Sentezleyici", title_en: "Cross-Domain System Synthesizer", desc_tr: "Kimya reaktörü + SCADA PID + Çift-Kayıt Üretim ERP; Elektronik + TIG + ATM + Dispatch; System-One + SCD2 Lakehouse + PSI Drift + VANA1 SaaS sistemlerini birleştirir.", desc_en: "Fuses Reactor+SCADA+ERP, Electronics+TIG+ATM+Dispatch, and System-One+Lakehouse+PSI+VANA1 into unified executable systems.", proof: "3/3 Multi-Domain Systems Synthesized" },
+      { cat: "enterprise", cat_tr: "Kurumsal Yazılım & AI", cat_en: "Enterprise & AI/MLOps", title_tr: ".NET / T-SQL, FastAPI, PostgreSQL, dbt & BI", title_en: ".NET / T-SQL, FastAPI, PostgreSQL, dbt & BI", desc_tr: "ASP.NET Core EF Core AsNoTracking/RowVersion, T-SQL Keyset Seek & RCSI, Spider/BIRD Text-to-SQL CTE/Window, Kimball SCD Type 2, dbt testleri ve Power BI/Qlik.", desc_en: "EF Core RowVersion, T-SQL Keyset Seek & RCSI, Spider/BIRD Text-to-SQL, Kimball SCD2 Lakehouse, dbt gates & Power BI/Qlik.", proof: "22/22 Enterprise Polymath Exam = 100%" },
+      { cat: "field", cat_tr: "Endüstriyel Saha", cat_en: "Industrial Field", title_tr: "SCADA/PLC, Argon TIG Kaynağı & ATM Mutabakatı", title_en: "SCADA/PLC, Argon TIG Welding & ATM Audit", desc_tr: "STM32/ESP32/Opta IEC 61131-3 & Modbus RTU, PI Historian, MES OEE & SPC Cpk, EN 1011-1 Argon TIG ısı girdisi (kJ/mm) ve ATM kaset/reject/retract sıfır fark denklemi.", desc_en: "IEC 61131-3 & Modbus RTU, PI Historian, MES OEE & SPC Cpk, EN 1011-1 TIG heat input (kJ/mm) & ATM cassette reconciliation.", proof: "OEE = 90.0% | Cpk > 2.0 | ATM diff = 0" },
+      { cat: "security", cat_tr: "Güvenlik & Uyumluluk", cat_en: "Security & Compliance", title_tr: "VANA1 Ed25519, KVKK DLP, SBOM/CRA & OWASP LLM", title_en: "VANA1 Ed25519, KVKK DLP, SBOM/CRA & OWASP", desc_tr: "Çevrimdışı Ed25519 lisanslama, sabit-zamanlı JWT HS256, PBKDF2, TOCTOU SHA-256, Mod-10 TCKN / Mod-97 IBAN maskeleme, CycloneDX 1.5 SBOM ve OWASP LLM01/LLM06 kalkanı.", desc_en: "Offline Ed25519 licensing, constant-time JWT HS256, PBKDF2, TOCTOU SHA-256, checksum PII masking, CycloneDX 1.5 SBOM & OWASP LLM guard.", proof: "0 Secret Leaks | Hash-Chained Audit Log" }
+    ];
+
+    function renderRadarToggles() {
+      const box = document.getElementById("radarToggles");
+      box.innerHTML = "";
+      MODELS.forEach((m, idx) => {
+        const pill = document.createElement("button");
+        pill.className = "toggle-pill";
+        pill.style.opacity = m.active ? "1" : "0.42";
+        pill.style.borderColor = m.active ? m.color : "rgba(148,163,184,0.25)";
+        pill.innerHTML = `<span class="dot" style="background:${m.color}"></span>${m.name}`;
+        pill.onclick = () => { MODELS[idx].active = !MODELS[idx].active; renderRadarToggles(); drawRadar(); };
+        box.appendChild(pill);
+      });
+    }
+
+    function drawRadar() {
+      const svg = document.getElementById("radarSvg");
+      const cx = 230, cy = 200, maxR = 138;
+      const axes = RADAR_AXES[LANG];
+      const N = axes.length;
+      let html = "";
+
+      for (let ring = 20; ring <= 100; ring += 20) {
+        const r = (ring / 100) * maxR;
+        let pts = [];
+        for (let i = 0; i < N; i++) {
+          const ang = (Math.PI * 2 * i) / N - Math.PI / 2;
+          pts.push(`${(cx + r * Math.cos(ang)).toFixed(1)},${(cy + r * Math.sin(ang)).toFixed(1)}`);
+        }
+        html += `<polygon points="${pts.join(" ")}" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="1"/>`;
+      }
+
+      for (let i = 0; i < N; i++) {
+        const ang = (Math.PI * 2 * i) / N - Math.PI / 2;
+        const x2 = cx + maxR * Math.cos(ang);
+        const y2 = cy + maxR * Math.sin(ang);
+        const lx = cx + (maxR + 28) * Math.cos(ang);
+        const ly = cy + (maxR + 22) * Math.sin(ang);
+        const anchor = Math.abs(Math.cos(ang)) < 0.2 ? "middle" : (Math.cos(ang) > 0 ? "start" : "end");
+        html += `<line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="rgba(148,163,184,0.2)" />`;
+        html += `<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" fill="#cbd5e1" font-size="11.5" font-weight="700" text-anchor="${anchor}" dominant-baseline="middle">${axes[i]}</text>`;
+      }
+
+      MODELS.filter(m => m.active).forEach(m => {
+        let pts = [];
+        let circles = "";
+        for (let i = 0; i < N; i++) {
+          const ang = (Math.PI * 2 * i) / N - Math.PI / 2;
+          const r = (m.scores[i] / 100) * maxR;
+          const px = cx + r * Math.cos(ang);
+          const py = cy + r * Math.sin(ang);
+          pts.push(`${px.toFixed(1)},${py.toFixed(1)}`);
+          circles += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="3.8" fill="${m.color}" />`;
+        }
+        const fillOp = m.id === "deeppanda" ? "0.24" : "0.09";
+        const sw = m.id === "deeppanda" ? "3" : "1.8";
+        html += `<polygon points="${pts.join(" ")}" fill="${m.color}" fill-opacity="${fillOp}" stroke="${m.color}" stroke-width="${sw}" />${circles}`;
+      });
+
+      svg.innerHTML = html;
+    }
+
+    function setBarCategory(cat, btn) {
+      ACTIVE_BAR_CAT = cat;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      renderBars();
+    }
+
+    function renderBars() {
+      const box = document.getElementById("barsContainer");
+      const rows = BAR_BENCHMARKS[ACTIVE_BAR_CAT] || [];
+      box.innerHTML = rows.map(r => `
+        <div class="bar-group">
+          <div class="bar-title">
+            <span>${LANG === "tr" ? r.tr : r.en}</span>
+            <span style="color:#34d399;">🐼 ${r.dp}${r.unit}</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${r.dp}%;background:linear-gradient(90deg,#10b981,#38bdf8);"></div></div>
+          <div class="bar-track" style="height:7px;"><div class="bar-fill" style="width:${r.cloud}%;background:#a855f7;"></div></div>
+          <div class="bar-track" style="height:7px;"><div class="bar-fill" style="width:${r.local}%;background:#64748b;"></div></div>
+          <div class="bar-sub">
+            <span>🐼 DeepPanda: <strong>${r.dp}${r.unit}</strong></span>
+            <span>☁️ Cloud Frontier: ${r.cloud}${r.unit}</span>
+            <span>💻 Raw Local 7B: ${r.local}${r.unit}</span>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderCapabilities() {
+      const filters = [
+        { id: "all", tr: "Tümü (10)", en: "All (10)" },
+        { id: "phd", tr: "🎓 9-Dal Doktora Müh.", en: "🎓 9-Discipline PhD" },
+        { id: "erp", tr: "🏛️ Otonom ERP & Sentez", en: "🏛️ Auto-ERP & Synthesis" },
+        { id: "enterprise", tr: "💼 Kurumsal & AI/MLOps", en: "💼 Enterprise & MLOps" },
+        { id: "field", tr: "⚙️ SCADA, TIG & ATM Saha", en: "⚙️ SCADA, TIG & ATM" },
+        { id: "security", tr: "🛡️ Güvenlik & KVKK", en: "🛡️ Security & Privacy" }
+      ];
+      document.getElementById("capFilters").innerHTML = filters.map(f => `
+        <button class="tab-btn ${ACTIVE_CAP_FILTER === f.id ? 'active' : ''}" onclick="ACTIVE_CAP_FILTER='${f.id}';renderCapabilities()">
+          ${LANG === "tr" ? f.tr : f.en}
+        </button>
+      `).join("");
+
+      const items = CAPABILITIES.filter(c => ACTIVE_CAP_FILTER === "all" || c.cat === ACTIVE_CAP_FILTER);
+      document.getElementById("capGrid").innerHTML = items.map(c => `
+        <div class="cap-card">
+          <div class="cap-cat">${LANG === "tr" ? c.cat_tr : c.cat_en}</div>
+          <h3>${LANG === "tr" ? c.title_tr : c.title_en}</h3>
+          <p>${LANG === "tr" ? c.desc_tr : c.desc_en}</p>
+          <span class="proof-chip">✓ ${c.proof}</span>
+        </div>
+      `).join("");
+    }
+
+    function calcRoi() {
+      const team = parseInt(document.getElementById("teamSlider").value, 10);
+      const q = parseInt(document.getElementById("querySlider").value, 10);
+      document.getElementById("teamVal").textContent = team;
+      document.getElementById("queryVal").textContent = q;
+      const annualCloud = Math.round(team * (24 * 12 + (q * 260 * 0.014)));
+      const annualDp = team * 79;
+      const savings = Math.max(0, annualCloud - annualDp);
+      document.getElementById("cloudCostOut").textContent = "$" + annualCloud.toLocaleString("en-US");
+      document.getElementById("dpSavingsOut").textContent = "$" + savings.toLocaleString("en-US");
+    }
+
+    function escHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+    }
+
+    async function connectYandexDisk(autoUrl) {
+      const input = document.getElementById("ydiskUrl");
+      const status = document.getElementById("ydiskStatus");
+      const pubKey = (autoUrl || input.value || "").trim();
+      if (!pubKey) {
+        status.style.color = "#fbbf24";
+        status.textContent = LANG === "tr"
+          ? "Lütfen bir Yandex Disk genel paylaşım bağlantısı (https://disk.yandex.com.tr/d/...) girin."
+          : "Please enter a public Yandex Disk share URL (https://disk.yandex.com/d/...).";
+        return;
+      }
+      status.style.color = "#7dd3fc";
+      status.textContent = LANG === "tr" ? "Yandex Disk Cloud API sorgulanıyor..." : "Querying Yandex Disk Public Cloud API...";
+      try {
+        const api = "https://cloud-api.yandex.net/v1/disk/public/resources?public_key=" + encodeURIComponent(pubKey) + "&limit=50";
+        const resp = await fetch(api);
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        const meta = await resp.json();
+        const items = (meta._embedded && Array.isArray(meta._embedded.items)) ? meta._embedded.items : [];
+        const itemSummary = items.length
+          ? ` · [${items.map(it => escHtml(it.name)).slice(0, 6).join(", ")}]`
+          : "";
+        const dlPart = meta.file ? ` · <a href="${escHtml(meta.file)}" target="_blank" rel="noopener">⬇️ ${LANG === "tr" ? "Doğrudan İndir" : "Direct Download"}</a>` : "";
+
+        // If benchmarks.json exists inside the shared Yandex Disk folder, pull live JSON metrics!
+        let liveBadge = "";
+        const benchItem = items.find(it => it.name === "benchmarks.json");
+        if (benchItem) {
+          try {
+            const dlApi = "https://cloud-api.yandex.net/v1/disk/public/resources/download?public_key=" + encodeURIComponent(pubKey) + "&path=" + encodeURIComponent(benchItem.path || "/benchmarks.json");
+            const dlTicket = await (await fetch(dlApi)).json();
+            if (dlTicket && dlTicket.href) {
+              const liveBench = await (await fetch(dlTicket.href)).json();
+              if (liveBench && liveBench.graduation_exams) {
+                liveBadge = ` · <span style="color:#34d399;font-weight:700;">⚡ Live JSON: ${escHtml(liveBench.graduation_exams.total_passed)}/${escHtml(liveBench.graduation_exams.total_probes)} (${escHtml(liveBench.version || "v2.1.4")})</span>`;
+              }
+            }
+          } catch (_) {}
+        }
+
+        status.style.color = "#6ee7b7";
+        status.innerHTML = `✓ Yandex Disk ${LANG === "tr" ? "Bağlandı" : "Connected"}: <strong>${escHtml(meta.name || "DeepPanda-AI-Portal")}</strong> (${escHtml(meta.type || "dir")})${itemSummary}${liveBadge}${dlPart}`;
+      } catch (err) {
+        status.style.color = "#f87171";
+        status.textContent = (LANG === "tr" ? "Yandex Disk API yanıtı alınamadı: " : "Could not reach Yandex Disk resource: ") + err.message;
+      }
+    }
+
+    function toggleLang() {
+      LANG = LANG === "tr" ? "en" : "tr";
+      document.documentElement.lang = LANG;
+      document.querySelectorAll("[data-tr]").forEach(el => {
+        el.textContent = el.getAttribute("data-" + LANG);
+      });
+      drawRadar();
+      renderBars();
+      renderCapabilities();
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderRadarToggles();
+      drawRadar();
+      renderBars();
+      renderCapabilities();
+      calcRoi();
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("lang") === "en") toggleLang();
+      if (params.get("ydisk")) {
+        document.getElementById("ydiskUrl").value = params.get("ydisk");
+        connectYandexDisk(params.get("ydisk"));
+      }
+    });
+  </script>
+</body>
+</html>

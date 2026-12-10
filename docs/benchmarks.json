@@ -1,0 +1,35 @@
+{
+  "version": "2.1.4",
+  "updated_utc": "2026-12-10T18:45:00Z",
+  "models": {
+    "master_core": {
+      "name": "DeepPandaBrainCore (sovereign_500m)",
+      "parameters": 506010880,
+      "optimizer": "KahanBF16AdamW",
+      "vram_footprint_gb": 5.2
+    },
+    "dream_subcortex": {
+      "name": "DreamSubcortex (sovereign_pro)",
+      "parameters": 22715840,
+      "context_tokens": 3072,
+      "igpu_backend": "openvino:GPU.0 (FP16 IR)",
+      "rtx_vram_mb": 0.0,
+      "val_loss": 0.00078
+    }
+  },
+  "graduation_exams": {
+    "total_passed": 72,
+    "total_probes": 72,
+    "pass_rate_pct": 100.0,
+    "phd_9_disciplines": "26/26 (100%)",
+    "enterprise_11_domains": "22/22 (100%)",
+    "autonomous_double_entry_erp": "6/6 (100%)",
+    "cross_domain_synthesis": "6/6 (100%)",
+    "human_and_70_plugins": "12/12 (100%)"
+  },
+  "official_links": {
+    "microsoft_store": "https://apps.microsoft.com/detail/9ND83RZ2W84R",
+    "youtube_demo": "https://youtu.be/pIX2Qmj40WY",
+    "github_releases": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/latest"
+  }
+}

@@ -11,6 +11,14 @@
 [![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.3_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.3)
 [![Resmi VANA1 Lisans Satın Al](https://img.shields.io/badge/Gumroad-VANA1_Lisans_Satın_Al-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![YouTube 1080p Canlı Çalışma Demosu](https://img.shields.io/badge/YouTube-5:09_1080p_Canlı_Demo_İzle-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pIX2Qmj40WY)
+[![Canlı İnteraktif AI Kıyaslama & Yetenek Portalı](https://img.shields.io/badge/Canlı_Web_Portalı-AI_Karşılaştırma_Grafikleri_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
+
+---
+
+## 📊 Canlı İnteraktif Yapay Zekâ Karşılaştırma & Yetenek Portalı (`0-Sunucu` · Yandex Disk & HTTPS)
+
+- 🌐 **[Canlı İnteraktif Karşılaştırma & Yetenek Web Sayfasını Aç (`TR / EN`)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)** — DeepPanda Sovereign AI mimarisini **GPT-4o, Claude Sonnet, Gemini Pro ve Ham Yerel 7B LLM'lerle** 6 eksenli interaktif **SVG Radar Grafiği**, sekmeli başarı çubukları, **Bulut Maliyet/Tasarruf Hesaplayıcısı**, 10 kartlı **Yetenek Atlası** ve **Yandex Disk Canlı Cloud API (`?ydisk=`)** bağlayıcısıyla kıyaslayın.
+- ☁️ **[Sunucusuz Yandex Disk Web Paketi İndir (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Yandex Disk klasörünüzden hiçbir sunucuya ihtiyaç duymadan doğrudan açılan tek dosyalı interaktif portal + otomatik Yandex Disk Cloud API yayın betiği.
 
 ---
 
@@ -47,8 +55,8 @@
 >
 > - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`18,0 MB` · Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.sha256)** · **[`Tüm Sürümler (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
 >   - **Kurulum SHA-256 Özeti:** `3ec2c62dbe0ee4a68348d9b776a5e2c1529f2f8a5aa9ef2ba033427538c01dda`
-> - 🧠 **[`DeepPanda-Sovereign-500M-BrainPack.zip` İndir (`958,3 MB` · 506M Cortex + 22.72M Alt-Beyin)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(uygulama içindeki **`📥 Modeller`** sihirbazı tarafından ilk açılışta otomatik indirilir, SHA-256 ile doğrulanır ve kurulur!)*
->   - **BrainPack SHA-256 Özeti:** `c8f0e0144c85f87d37196fadae4d1be77f86d00d529fa1b86f5d712734192fbc`
+> - 🧠 **[`DeepPanda-Sovereign-500M-BrainPack.zip` İndir (`959,6 MB` · 72/72 Doktora + 11-Alan + Otonom ERP + Sentez Eğitilmiş 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(uygulama içindeki **`📥 Modeller`** sihirbazı tarafından ilk açılışta otomatik indirilir, SHA-256 ile doğrulanır ve kurulur!)*
+>   - **BrainPack SHA-256 Özeti:** `e179cc804afacf79c6f9a5c6672302602183d691083ab2386db32312e42d198c`
 
 ---
 
@@ -65,8 +73,12 @@ Her Gumroad yuvası **`Stok = 1` (`Quantity: 1`)** kilitli, yalnızca size özel
 
 ---
 
-## ⚡ `v2.1.3`, `v2.1.1` & `v2.1.0` Yenilikleri
+## ⚡ `v2.1.4 BrainPack`, `v2.1.3`, `v2.1.1` & `v2.1.0` Yenilikleri
 
+0. **`72 / 72 (%100)` Doktora Mühendisliği, 11-Alan Kurumsal/Saha, Otonom Çift-Kayıt ERP & Çapraz Disiplin Sistem Sentezi (`v2.1.4 BrainPack`):**
+   - **9 Anabilim Dalı Doktora Mühendislik Düşünme Modeli (`26/26`):** Matematik Müh., Kimya Müh. (ekzotermik CSTR + PID), Elektronik/RF (`Rollett K`, LNA, MNA SPICE), Makine/Termo-Akışkan, Kontrol/Robotik (`CARE` LQR + Kalman), Malzeme/Polimer, Endüstri/Yöneylem, Bilgisayar/Derleyici ve Biyomedikal/Sinyal çözücüleri (`_dp_selftest()` ile doğrulanmış).
+   - **11-Alan Kurumsal Yazılım, AI/MLOps, Güvenlik, Saha (SCADA, TIG Argon Kaynakçılığı, ATM İkmal) & SAP/CBAP (`22/22`)** + **Otonom 4 Katmanlı Çift-Kayıt (`Borç == Alacak`) ERP, Şema Migrasyonu & Canlı Doküman → Qdrant (`768-D iGPU`) → LoRA Boru Hattı (`6/6`)**.
+   - **Evrensel Çapraz Disiplin Sistem Sentezleyicisi (`6/6`):** Kimya Reaktörü + SCADA + Çift-Kayıt ERP, RF Elektronik + ATM Saha + TIG Kaynak + Dispatch ve AI Lakehouse + MLOps Drift + `VANA1` SaaS gibi farklı mühendislik ve finans disiplinlerini tek bir kendi kendini doğrulayan (`DP_SELFTEST_OK`) sistemde birleştirir.
 1. **İlk Kurulum `506M → 500B+` Dil Modeli Seçim & Otomatik Kurulum Sihirbazı (`v2.1.3`):** Temiz Windows 10/11 bilgisayarlarda ve VirtualBox sanal makinelerinde RAM, boş disk ve GPU donanımını otomatik algılar; tek tıkla **`DeepPanda Sovereign Cortex 506M + 22.72M Alt-Beyin`**, yönetici izni gerektirmeyen sessiz **Ollama** çalışma zamanı, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`** ve **`500B+` Dev Modelleri (`Qwen3-Coder 480B` & `DeepSeek-V3.1 671B`)** seçip indirmenizi sağlar. Ayrıca Microsoft Store çift tıklama (`Mutex` + canlı ilerleme ekranı) koruması ve `Otomatik` modda yerel `Sovereign Cortex` yedeklemesi içerir.
 2. **Canlı Çift Yönlü `🌐 TR | EN` Çoklu Dil Desteği (`v2.1.1`):** PySide6 Qt Masaüstü Kontrol Merkezi, İlk Kurulum & Model Sihirbazları, Web Studio Sohbet, 10 Stüdyolu Mühendislik Hub, Müşteri/Lisans Portalı ve PE Lab ekranlarının tamamında tek tıkla anında Türkçe ↔ İngilizce arayüz geçişi.
 3. **`System-One` Sıfır-Üretimli Olasılıksal Karar Kapısı & Öğrenen 64-Uzman Haritası (`v2.1.0`):** `POST /v1/systemone` ve `deeppanda_native_brain.system_one_decide` ile kod incelemesi, SCADA arızası ve sürüm kapısı kararlarını **`0` token üreterek** tek ileri geçişte (`openvino:GPU.0` + PMI olasılık kalibrasyonu) değerlendirir; kesin olasılık dağılımı ($\sum p_i = 1.0$), normalize Shannon entropisi, güven skoru ve **3 katmanlı bellek hiyerarşisine** (`16 Sıcak VRAM` → `32 Ilık 47.7 GB iGPU` → `16 Soğuk NVMe`) yerleşen 64-hücreli canlı ateşleme SVG haritası sunar.

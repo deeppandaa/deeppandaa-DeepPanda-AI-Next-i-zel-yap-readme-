@@ -11,6 +11,14 @@
 [![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.3_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.3)
 [![Buy Official VANA1 License](https://img.shields.io/badge/Gumroad-Buy_VANA1_License-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![Watch Full 1080p Demo on YouTube](https://img.shields.io/badge/YouTube-Watch_5m09s_1080p_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pIX2Qmj40WY)
+[![Live AI Benchmark & Capabilities Portal](https://img.shields.io/badge/Live_Web_Portal-AI_Benchmarks_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
+
+---
+
+## 📊 Live Interactive AI Benchmark Comparison & Capabilities Showcase (`0-Server` · Yandex Disk & HTTPS)
+
+- 🌐 **[Open Live Interactive AI Comparison & Capabilities Web Portal (`EN / TR`)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/?lang=en)** — Compare DeepPanda Sovereign AI against **GPT-4o, Claude Sonnet, Gemini Pro, and Raw Local 7B LLMs** across an interactive 6-axis **SVG Radar Chart**, filterable metric bars, **Team Cloud-vs-Local ROI Calculator**, 10-card **Capabilities Atlas**, and **Live Yandex Disk Public Cloud API (`?ydisk=`)** connector.
+- ☁️ **[Download Serverless Yandex Disk Portal Bundle (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Single-file zero-server interactive portal + automated Yandex Disk Cloud REST API publisher script.
 
 ---
 
@@ -47,8 +55,8 @@
 >
 > - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.0 MB` · Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
 >   - **Trial Setup SHA-256:** `3ec2c62dbe0ee4a68348d9b776a5e2c1529f2f8a5aa9ef2ba033427538c01dda`
-> - 🧠 **[Download `DeepPanda-Sovereign-500M-BrainPack.zip` (`958.3 MB` · 506M Cortex + 22.72M Subcortex)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(automatically downloaded, SHA-256 verified, and extracted by the built-in **`📥 Models`** wizard on first launch!)*
->   - **BrainPack SHA-256:** `c8f0e0144c85f87d37196fadae4d1be77f86d00d529fa1b86f5d712734192fbc`
+> - 🧠 **[Download `DeepPanda-Sovereign-500M-BrainPack.zip` (`959.6 MB` · 72/72 PhD + 11-Domain + Auto-ERP + Cross-Domain Synthesis Trained 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(automatically downloaded, SHA-256 verified, and extracted by the built-in **`📥 Models`** wizard on first launch!)*
+>   - **BrainPack SHA-256:** `e179cc804afacf79c6f9a5c6672302602183d691083ab2386db32312e42d198c`
 > - **How It Works:** Installs in user mode under `%LOCALAPPDATA%\Programs\DeepPanda` with zero UAC prompt. On a clean PC, the **AI Model Selection Wizard** opens automatically so you can 1-click install **Sovereign Cortex `506M`**, user-mode **Ollama**, and any model from **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** up to **`480B` (`Qwen3-Coder 480B`) & `671B` (`DeepSeek-V3.1 671B` / `500B+` class)**.
 
 ---
@@ -66,8 +74,12 @@ Every Gumroad slot delivers a **unique, single-stock (`Quantity: 1`) Ed25519-sig
 
 ---
 
-## ⚡ What's New in `v2.1.3`, `v2.1.1` & `v2.1.0`
+## ⚡ What's New in `v2.1.4 BrainPack`, `v2.1.3`, `v2.1.1` & `v2.1.0`
 
+0. **`72 / 72 (100%)` Doctoral Engineering, 11-Domain Enterprise/Field, Autonomous Double-Entry ERP & Cross-Domain System Synthesis (`v2.1.4 BrainPack`):**
+   - **9-Discipline Doctoral Engineering Thinking (`26/26`):** Mathematical, Chemical (exothermic CSTR + PID), Electronics/RF (`Rollett K`, LNA, MNA SPICE), Mechanical/Thermo-Fluids, Control/Robotics (`CARE` LQR + Kalman), Materials/Polymers, Industrial/OR, Systems/Compilers, and Biomedical/Signal solvers verified in `_dp_selftest()`.
+   - **11-Domain Enterprise Software, AI/MLOps, Security, Industrial Field (SCADA, TIG Argon Welding, ATM Replenishment) & SAP/CBAP (`22/22`)** + **Autonomous 4-Layer Double-Entry (`Debit == Credit`) ERP, Live Schema Migration & Autonomous Doc → Embedded Qdrant (`768-D iGPU`) → LoRA Harvester (`6/6`)**.
+   - **Universal Cross-Domain System Synthesizer (`6/6`):** Fuses Chemical Reactor + SCADA + Double-Entry ERP, RF Electronics + ATM Field + TIG Welding + Dispatch, and AI Lakehouse + MLOps Drift + `VANA1` SaaS into self-verifying (`DP_SELFTEST_OK`) production architectures.
 1. **First-Run `506M → 500B+` AI Model Selection & Auto-Installer Wizard (`v2.1.3`):** Automatically detects RAM, free disk, GPU, and local runtimes on clean Windows 10/11 PCs and VirtualBox VMs; offers 1-click presets and multi-select installation of **`DeepPanda Sovereign Cortex 506M + 22.72M Subcortex`**, silent zero-UAC **Ollama** runtime bootstrap, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`**, and **`500B+` Frontier (`Qwen3-Coder 480B` & `DeepSeek-V3.1 671B`)**, plus single-instance Microsoft Store bootstrap splash protection and automatic `Sovereign Cortex` fallback when `Auto` mode runs without external providers.
 2. **Live Bidirectional `🌐 EN | TR` Localization (`v2.1.1`):** Instant one-click English ↔ Turkish UI switching across the **PySide6 Qt Desktop Control Center**, **First-Run Setup & Model Wizards**, **Web Studio Chat**, **10-Studio Engineering Hub**, **Customer & License Portal**, and **PE & Clean-Room Lab**.
 3. **`System-One` Zero-Generation Probabilistic Decision Gate & 64-Expert Firing Atlas (`v2.1.0`):** Evaluates closed-world engineering decisions (`choice`, `boolean`/`noul`, `score`) over PR diffs, SCADA telemetry, security findings, and release gates via `POST /v1/systemone` in **one batched forward pass (`0` generated tokens)** on `openvino:GPU.0` with Contextual PMI Calibration, exact Boltzmann posteriors ($\sum p_i = 1.0$), normalized Shannon entropy, and calibrated confidence. Simultaneously learns an **`8 Layers × 8 Experts` (`64`-cell) firing atlas** across a 3-tier memory hierarchy (`16 Hot VRAM` → `32 Warm 47.7 GB iGPU` → `16 Cold NVMe`) with 1-step Markov **Router-Lookahead Prefetch** and live SVG visualization.

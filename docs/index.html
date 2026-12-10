@@ -163,7 +163,7 @@
     <div class="container nav">
       <div class="brand">
         <span>🐼 DeepPanda Sovereign AI</span>
-        <span class="brand-badge">v2.1.4 · Serverless</span>
+        <span class="brand-badge">v2.1.5 · Serverless</span>
       </div>
       <div class="nav-actions">
         <a class="btn" href="https://apps.microsoft.com/detail/9ND83RZ2W84R" target="_blank" rel="noopener">🛍️ Microsoft Store</a>
@@ -398,7 +398,7 @@
 
   <footer>
     <div class="container">
-      <p><strong>DeepPanda AI Next v2.1.4</strong> · Microsoft Store ID: <code>9ND83RZ2W84R</code> · YouTube: <a href="https://www.youtube.com/@Deep-Panda" target="_blank" rel="noopener">@Deep-Panda</a> · GitHub: <a href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-" target="_blank" rel="noopener">deeppandaa</a></p>
+      <p><strong>DeepPanda AI Next v2.1.5</strong> · Microsoft Store ID: <code>9ND83RZ2W84R</code> · Yandex Disk: <a href="https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg" target="_blank" rel="noopener">Canlı Paylaşım Klasörü</a> · YouTube: <a href="https://www.youtube.com/@Deep-Panda" target="_blank" rel="noopener">@Deep-Panda</a> · GitHub: <a href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-" target="_blank" rel="noopener">deeppandaa</a></p>
       <p style="margin-top:6px;">100% Zero-Server Static Architecture · Compatible with Local Yandex Disk, Yandex Object Storage & GitHub Pages.</p>
     </div>
   </footer>
@@ -713,9 +713,11 @@
       calcRoi();
       const params = new URLSearchParams(window.location.search);
       if (params.get("lang") === "en") toggleLang();
-      if (params.get("ydisk")) {
-        document.getElementById("ydiskUrl").value = params.get("ydisk");
-        connectYandexDisk(params.get("ydisk"));
+      const defaultYdisk = "https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg";
+      const targetYdisk = params.get("ydisk") || defaultYdisk;
+      document.getElementById("ydiskUrl").value = targetYdisk;
+      if (params.get("ydisk") || window.location.protocol.startsWith("http")) {
+        connectYandexDisk(targetYdisk);
       }
     });
   </script>

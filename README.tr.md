@@ -5,7 +5,7 @@
 </p>
 
 **Yerel-Öncelikli (*Local-First*) Otonom Yapay Zekâ, Yazılım Mühendisliği ve Endüstriyel Otomasyon Stüdyosu (Windows 10/11 x64)**  
-*İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Sihirbazı · 506.01M Sıfırdan Sovereign Cortex · `System-One` 0-Token Olasılık Kapısı & 64-Uzman Haritası · Heterojen Çift-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Havuz) · 70 Kilitli Çekirdek Eklenti (`542` Eylem) · Canlı `TR / EN` Çift Dilli Masaüstü Qt & Web Studio*
+*İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Sihirbazı · 506.01M Sıfırdan Sovereign Cortex · `System-One` 0-Token Olasılık Kapısı & 64-Uzman Haritası · Heterojen Çift-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Havuz) · 70 Kilitli Çekirdek Eklenti (`559` Eylem) · 14 Stüdyolu Mühendislik Üssü · Canlı `TR / EN` Çift Dilli Masaüstü Qt & Web Studio*
 
 [![Microsoft Store'dan İndir](https://img.shields.io/badge/Microsoft_Store-Yayında_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
 [![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.5_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.5)
@@ -26,11 +26,11 @@
 
 <p align="center">
   <a href="https://youtu.be/pIX2Qmj40WY">
-    <img src="assets/demo_video_poster_v213.png" alt="DeepPanda AI Next v2.1.3 — YouTube 1080p Canlı Çalışma Demosu" width="960" />
+    <img src="assets/demo_video_poster_v213.png" alt="DeepPanda AI Next — YouTube 1080p Canlı Çalışma Demosu (v2.1.3 üzerinde kaydedildi)" width="960" />
   </a>
 </p>
 
-- ▶️ **[YouTube Üzerinde Tam `5:09` Canlı Çalışma Demosunu İzle (`1080p` + Bölümler)](https://youtu.be/pIX2Qmj40WY)**
+- ▶️ **[YouTube Üzerinde Tam `5:09` Canlı Çalışma Demosunu İzle (`1080p` + Bölümler · `v2.1.3` üzerinde kaydedildi)](https://youtu.be/pIX2Qmj40WY)**
 - 📥 **[Doğrudan `.mp4` İndir — Tam Demo (`19,4 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Full-Demo-EN.mp4)** · **[`1:23` Kısa Fragman (`6,3 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Social-Highlight-EN.mp4)**
 
 ---
@@ -51,12 +51,13 @@
 
 > [!TIP]
 > ### ⬇️ Beta, 30 Günlük Deneme Sürümü & Sovereign `506M` BrainPack İndir (Windows 10/11 x64 · `v2.1.5` · `TR / EN`)
-> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.5`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 10 stüdyolu Mühendislik Hub, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN`** canlı dil değiştirici dahildir):
+> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.5`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 14 stüdyolu Mühendislik Üssü, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN`** canlı dil değiştirici dahildir):
 >
 > - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`18,2 MB` · Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.sha256)** · **[`Tüm Sürümler (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
 >   - **Kurulum SHA-256 Özeti:** `4507ec6e771e33e5d0e44955c47be2e12a49819a1972eed7007eb40d30b9479a`
 > - 🧠 **[`DeepPanda-Sovereign-500M-BrainPack.zip` İndir (`959,8 MB` · 80/80 Doktora + 11-Alan + Otonom ERP + Sentez + SystemCore v2 Eğitilmiş 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(uygulama içindeki **`📥 Modeller`** sihirbazı tarafından ilk açılışta otomatik indirilir, SHA-256 ile doğrulanır ve kurulur!)*
 >   - **BrainPack SHA-256 Özeti:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
+> - **Nasıl Çalışır:** Yönetici (`UAC`) istemi olmadan kullanıcı modunda `%LOCALAPPDATA%\Programs\DeepPanda` altına kurulur. Temiz bir bilgisayarda **Dil Modeli Seçim Sihirbazı** otomatik açılır; tek tıkla **Sovereign Cortex `506M`**, kullanıcı modu **Ollama** ve **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** yerel modellerden **`480B` (`Qwen3-Coder 480B`) ve `671B` (`DeepSeek-V3.1 671B` / `500B+` sınıfı)** modellere kadar kurulum yapabilirsiniz — `qwen3-coder:480b-cloud` ve `deepseek-v3.1:671b-cloud` **Ollama Cloud Bridge** üzerinden çalışır (~`0 MB` yerel disk; Ollama hesabıyla oturum gerekir), diğer tüm modeller tamamen çevrimdışı çalışır.
 
 ---
 
@@ -68,21 +69,79 @@ Her Gumroad yuvası **`Stok = 1` (`Quantity: 1`)** kilitli, yalnızca size özel
 | :--- | :--- | :--- | :--- | :--- |
 | **Aylık Lisans** | `30 Gün` | 2 Cihaz · 5.000 istek/ay | **$15** | **[Aylık Satın Al (`deeppanda-ai-monthly`)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** |
 | **1 Yıllık Lisans** | `365 Gün` | 5 Cihaz · 100.000 istek/ay | **$79** | **[1 Yıllık Satın Al (`deeppanda-ai-1year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** |
-| **2 Yıllık Lisans** | `730 Gün` | 10 Cihaz · Tam Stüdyo Erişimi | **$139** | **[2 Yıllık Satın Al (`deeppanda-ai-2year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** |
-| **3 Yıllık Lisans** | `1095 Gün` | 10 Cihaz · Tam Stüdyo Erişimi | **$189** | **[3 Yıllık Satın Al (`deeppanda-ai-3year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)** |
+| **2 Yıllık Lisans** | `730 Gün` | 10 Cihaz · 500.000 istek/ay · Tam Stüdyo Erişimi | **$139** | **[2 Yıllık Satın Al (`deeppanda-ai-2year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** |
+| **3 Yıllık Lisans** | `1095 Gün` | 10 Cihaz · 1.000.000 istek/ay · Tam Stüdyo Erişimi | **$189** | **[3 Yıllık Satın Al (`deeppanda-ai-3year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)** |
+
+Paketler yerel `VANA1` plan anahtarlarıyla eşleşir (`monthly`, `annual`, `biennial`/`2year`, `triennial`/`3year`; ayrıca `quarterly` ve `lifetime`). Daha önce verilmiş anahtarlar geçerliliğini korur (aynı Ed25519 kökü).
 
 ---
 
 ## ⚡ `v2.1.5 BrainPack`, `v2.1.3`, `v2.1.1` & `v2.1.0` Yenilikleri
 
-0. **`80 / 80 (%100)` Doktora Mühendisliği, 11-Alan Kurumsal/Saha, Otonom Çift-Kayıt ERP, Çapraz Sentez & SystemCore v2 Donanım/Seri Port/Çevrimdışı EXE (`v2.1.5 BrainPack`):**
-   - **9 Anabilim Dalı Doktora Mühendislik Düşünme Modeli (`26/26`):** Matematik Müh., Kimya Müh. (ekzotermik CSTR + PID), Elektronik/RF (`Rollett K`, LNA, MNA SPICE), Makine/Termo-Akışkan, Kontrol/Robotik (`CARE` LQR + Kalman), Malzeme/Polimer, Endüstri/Yöneylem, Bilgisayar/Derleyici ve Biyomedikal/Sinyal çözücüleri (`_dp_selftest()` ile doğrulanmış).
-   - **11-Alan Kurumsal Yazılım, AI/MLOps, Güvenlik, Saha (SCADA, TIG Argon Kaynakçılığı, ATM İkmal) & SAP/CBAP (`22/22`)** + **Otonom 4 Katmanlı Çift-Kayıt (`Borç == Alacak`) ERP, Şema Migrasyonu & Canlı Doküman → Qdrant (`768-D iGPU`, `161` Vektör) → LoRA Boru Hattı (`6/6`)**.
+0. **`80 / 80 (%100)` 6 Sınavlı Egemen Beyin Mezuniyeti — Doktora Mühendisliği, 11-Alan Kurumsal/Saha, Otonom Çift-Kayıt ERP, Çapraz Sentez, SystemCore v2 Donanım/Seri Port/Çevrimdışı EXE & Doğal Türkçe (`v2.1.5 BrainPack`):**
+   - **9 Anabilim Dalı Doktora Mühendislik Düşünme Modeli (`26/26`):** Matematik; Kimya (ekzotermik CSTR + PID); Elektronik/RF (`Rollett K`, LNA, MNA SPICE); Makine/Termo-Akışkan; Kontrol/Robotik (`DARE` LQR + Lyapunov); İnşaat/Sismik (`Newmark-Beta`); Malzeme (`Arrhenius-Fick` karbürizasyon + `Griffith-Irwin` $K_{IC}$); Güç Şebekesi (`Newton-Raphson` AC güç akışı); Bilgisayar/Sistem (`Erlang-C` kuyruk + `EDF/RMS` zamanlama + `Kripke` model denetimi) çözücüleri (`_dp_selftest()` ile doğrulanmış).
+   - **11-Alan Kurumsal Yazılım, AI/MLOps, Güvenlik, Saha (SCADA, TIG Argon Kaynakçılığı, ATM İkmal) & SAP/CBAP (`22/22`)** + **Otonom 4 Katmanlı Çift-Kayıt (`Borç == Alacak`) ERP, Şema Migrasyonu & Canlı Doküman → Gömülü Qdrant (`768-D iGPU`, `22` Doküman / `161` Vektör) → LoRA Boru Hattı (`6/6`)**.
    - **Evrensel Çapraz Disiplin Sistem Sentezleyicisi (`6/6`) & SystemCore v2 Donanım/Çevrimdışı EXE Paketi (`8/8`):** `psutil`-bağımsız Stdlib Telemetri, Windows Event Log `HealthController` kendi kendini iyileştirme döngüsü, çift yönlü `CRC-8` USB/COM Seri Port (`PySerial SEND_USB`), güvenli `shell=False` `EXEC_CMD`, düşük VRAM `Unsloth` 4-Bit `NF4` QLoRA → `GGUF` → `Ollama` ve çevrimdışı `PyInstaller` + `Inno Setup` tek parça `.exe` kurulum mimarisi.
-1. **İlk Kurulum `506M → 500B+` Dil Modeli Seçim & Otomatik Kurulum Sihirbazı (`v2.1.3`):** Temiz Windows 10/11 bilgisayarlarda ve VirtualBox sanal makinelerinde RAM, boş disk ve GPU donanımını otomatik algılar; tek tıkla **`DeepPanda Sovereign Cortex 506M + 22.72M Alt-Beyin`**, yönetici izni gerektirmeyen sessiz **Ollama** çalışma zamanı, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`** ve **`500B+` Dev Modelleri (`Qwen3-Coder 480B` & `DeepSeek-V3.1 671B`)** seçip indirmenizi sağlar. Ayrıca Microsoft Store çift tıklama (`Mutex` + canlı ilerleme ekranı) koruması ve `Otomatik` modda yerel `Sovereign Cortex` yedeklemesi içerir.
-2. **Canlı Çift Yönlü `🌐 TR | EN` Çoklu Dil Desteği (`v2.1.1`):** PySide6 Qt Masaüstü Kontrol Merkezi, İlk Kurulum & Model Sihirbazları, Web Studio Sohbet, 10 Stüdyolu Mühendislik Hub, Müşteri/Lisans Portalı ve PE Lab ekranlarının tamamında tek tıkla anında Türkçe ↔ İngilizce arayüz geçişi.
+   - **Gündelik Türkçe & 70-Eklenti Yönlendirme Sınavı (`12/12`):** doğal günlük Türkçe istekler 70 çekirdek eklenti arasında doğru araca yönlendirilir. Toplam: `26 + 22 + 6 + 6 + 8 + 12 = 80/80`.
+   - **Denetim sağlamlaştırması:** sıfır-LLM deterministik yedek niyet yönlendirme, onay kapılı doğal dil sentez önerileri (model kendi kendine onay veremez), sohbette ve `/v1/chat/completions` içinde gömülü Qdrant bilgi tabanı araması, 405 Web Studio araç formu ve 14 stüdyolu Mühendislik Üssü.
+1. **İlk Kurulum `506M → 500B+` Dil Modeli Seçim & Otomatik Kurulum Sihirbazı (`v2.1.3`):** Temiz Windows 10/11 bilgisayarlarda ve VirtualBox sanal makinelerinde RAM, boş disk ve GPU donanımını otomatik algılar; tek tıkla **`DeepPanda Sovereign Cortex 506M + 22.72M Alt-Beyin`**, yönetici izni gerektirmeyen sessiz **Ollama** çalışma zamanı, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`** ve **`500B+` Dev Modelleri (`Qwen3-Coder 480B` & `DeepSeek-V3.1 671B` — Ollama Cloud Bridge, ~`0 MB` yerel disk)** seçip indirmenizi sağlar. Ayrıca Microsoft Store çift tıklama (`Mutex` + canlı ilerleme ekranı) koruması ve `Otomatik` modda yerel `Sovereign Cortex` yedeklemesi içerir.
+2. **Canlı Çift Yönlü `🌐 TR | EN` Çoklu Dil Desteği (`v2.1.1`):** PySide6 Qt Masaüstü Kontrol Merkezi, İlk Kurulum & Model Sihirbazları, Web Studio Sohbet, 14 Stüdyolu Mühendislik Üssü, Müşteri/Lisans Portalı ve PE Lab ekranlarının tamamında tek tıkla anında Türkçe ↔ İngilizce arayüz geçişi.
 3. **`System-One` Sıfır-Üretimli Olasılıksal Karar Kapısı & Öğrenen 64-Uzman Haritası (`v2.1.0`):** `POST /v1/systemone` ve `deeppanda_native_brain.system_one_decide` ile kod incelemesi, SCADA arızası ve sürüm kapısı kararlarını **`0` token üreterek** tek ileri geçişte (`openvino:GPU.0` + PMI olasılık kalibrasyonu) değerlendirir; kesin olasılık dağılımı ($\sum p_i = 1.0$), normalize Shannon entropisi, güven skoru ve **3 katmanlı bellek hiyerarşisine** (`16 Sıcak VRAM` → `32 Ilık 47.7 GB iGPU` → `16 Soğuk NVMe`) yerleşen 64-hücreli canlı ateşleme SVG haritası sunar.
-4. **70 Kilitli Çekirdek Eklenti (`542` Eylem) & Heterojen Çift-GPU (`RTX + Intel iGPU 47.7 GB Havuz`):** Biçimsel Model Denetçisi (`formal_verifier` — Kripke BFS & Tarjan SCC), SRE Kaos & SLO (`chaos_resilience`), Sağlama Toplamlı KVKK/GDPR DLP (`privacy_dlp`), CycloneDX 1.5 SBOM & AB CRA (`sbom_compliance`), CIS/SLSA IaC Kalkanı (`iac_shield`), OpenAPI 3.1 SDK Forge (`api_forge`), SIMC PID Dijital İkiz & RUL (`digital_twin_sim`) ve Canlı NAMUR NE43 SCADA (`scada_studio`).
+4. **70 Kilitli Çekirdek Eklenti (`559` Eylem) & Heterojen Çift-GPU (`RTX + Intel iGPU 47.7 GB Havuz`):** Biçimsel Model Denetçisi (`formal_verifier` — Kripke BFS & Tarjan SCC), SRE Kaos & SLO (`chaos_resilience`), Sağlama Toplamlı KVKK/GDPR DLP (`privacy_dlp`), CycloneDX 1.5 SBOM & AB CRA (`sbom_compliance`), CIS/SLSA IaC Kalkanı (`iac_shield`), OpenAPI 3.1 SDK Forge (`api_forge`), SIMC PID Dijital İkiz & RUL (`digital_twin_sim`) ve Canlı NAMUR NE43 SCADA (`scada_studio`).
+
+---
+
+## 📊 Doğrulanmış Sistem Kıyaslamaları (`v2.1.5`)
+
+| Katman | Doğrulanmış Teknik Durum |
+| :--- | :--- |
+| **Yürütücü Yerel Sinir Çekirdeği (`sovereign_500m`)** | **506.010.880 parametre** · ByteLevel BPE (`vocab=8192`) · `28` katman · `d_model=1280` · `20Q:4KV` (5:1 GQA) · `RoPE` · `SwiGLU` · `BF16` (~`985 MB` VRAM) · `val_loss 0.022945` (CUDA) |
+| **İlk Kurulum Model Kataloğu (`📥 Modeller`)** | **10 Seçkin Model (`506M` → `671B`)** · Otomatik sıfır-UAC `OllamaSetup.exe` kurulumu · SHA-256 doğrulamalı `BrainPack` · `fast` / `rag-coder` / `tool-agent` uzman profilleri · `480B` / `671B` Ollama Cloud Bridge (~`0 MB` disk) |
+| **`System-One` & Heterojen Çift-GPU** | **`System-One` 0-Token Kapısı (`/v1/systemone`)** · **64 Hücreli Öğrenen Uzman Haritası + Router-Lookahead** · **`22.72M` `sovereign_pro` `DreamSubcortex`** (`8` katman · `3072` bağlam · `val_loss 0.000902` · Intel iGPU OpenVINO `GPU.0` FP16 IR, **`0 MB` dGPU VRAM**) + `768-D` iGPU Gömme + QuickSync |
+| **`80/80` 6 Sınavlı Egemen Beyin Mezuniyeti** | `PHD 26/26` (9 dal) · `ENT 22/22` (11 alan) · `ERP 6/6` · `SYN 6/6` · `SC2 8/8` · `HUMAN 12/12` |
+| **Gömülü Qdrant Mühendislik Bilgi Tabanı** | **`22` doküman · `161` vektör · `768-D`** · sohbet salt-okunur araçları, `/api/agent/stream` ve `/v1/chat/completions` üzerinden aranabilir |
+| **Kilitli Eklenti & Eylem Envanteri** | **70 kilitli çekirdek eklenti · 559 eylem** (`PluginGateway` RBAC + yalnız-yönetici ağır eylemler + kiracı izolasyonu) |
+| **Masaüstü (Qt) & Web Mühendislik Üssü (`TR / EN`)** | Web Studio **55 grupta 405 araç formu** · Qt Masaüstü **443 form** · **32 Katalog kartı** · Web **`/engineering-hub.html` (14 Stüdyo)** + **`/pe-lab.html`** · Canlı **`🌐 TR | EN`** dil desteği |
+| **Otomatik Kalite & Güvenlik Kapıları** | **pytest: 934 geçti, 2 atlandı (1.631 alt test)** · `diagnostics.scan` **0 hata / 0 uyarı** · Bandit **0 HIGH** · `pip-audit` **0 açık** · GitHub Actions CI **3/3 ✓** |
+| **Dağıtım & Lisanslama** | **[Microsoft Store (`9ND83RZ2W84R`)](https://apps.microsoft.com/detail/9ND83RZ2W84R)** · **`DeepPanda-Trial-Setup.exe`** · **[Gumroad VANA1 Mağazası](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **WinGet (`DeepPanda.DeepPandaAI` `2.1.5`)** · Ed25519 İmzalı Otomatik Güncelleyici |
+| **Sunucusuz Kıyaslama Portalı** | **[0-sunucu GitHub Pages portalı](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)** (Yandex Disk ile eşitlenir) · OpenAI uyumlu `/v1/chat/completions` + `/v1/systemone` |
+
+---
+
+## 🏗️ Üst Düzey Sistem Mimarisi (`v2.1.5`)
+
+```mermaid
+flowchart TD
+    User["Geliştirici / Mühendis (Windows 10/11 · TR / EN)"] --> Qt["PySide6 Qt Kontrol Merkezi (506M–500B+ Model Sihirbazı · 443 Form · TR/EN)"]
+    User --> Web["Web Studio, Mühendislik Üssü v2.1.5 (14 Stüdyo) & PE Lab (127.0.0.1 · TR/EN)"]
+    User --> Portal["Sunucusuz Kıyaslama Portalı (GitHub Pages + Yandex Disk)"]
+
+    Qt --> API["FastAPI Çekirdeği, /v1 OpenAI Köprüsü & /v1/systemone (CSRF · RBAC · Kiracı İzolasyonu)"]
+    Web --> API
+
+    API --> Cortex["1. Birincil dGPU (NVIDIA RTX): Sovereign Cortex 506.01M (28L GQA · BF16)"]
+    Cortex <-->|"System-One 0-Token Kapısı & 64-Uzman Haritası"| Dream["2. Yardımcı iGPU (Intel iGPU + 47.7 GB Havuz): DreamSubcortex 22.72M FP16 + 768D Vektörler + QuickSync"]
+    Cortex --> AutoEng["Otonom Mühendis & Biçimsel Doğrulayıcı (Kripke BFS · Tarjan SCC · unittest)"]
+    Cortex --> PhD["9-Dal Doktora (26/26) & 11-Alan Kurumsal (22/22) Akıl Yürütme"]
+    Cortex --> ERP["Otonom Çift-Kayıt ERP & Gömülü Qdrant 768-D (22 doküman / 161 vektör)"]
+    Cortex --> Synth["Çapraz Disiplin Sistem Sentezleyici (onay kapılı öneriler)"]
+    Cortex --> SC2["SystemCore v2: Donanım Telemetrisi, USB/COM Seri Port & Çevrimdışı EXE"]
+
+    API --> Gateway["Kilitli PluginGateway (70 Çekirdek Eklenti · 559 Eylem)"]
+    Gateway --> Industrial["SCADA NAMUR NE43, PID Dijital İkiz, ISO 10816-3 & RUL"]
+    Gateway --> DevSecOps["CycloneDX SBOM, AB CRA, CIS/SLSA IaC Kalkanı & OpenAPI 3.1 Forge"]
+    Gateway --> PrivacySRE["KVKK/GDPR Sağlama Toplamlı DLP, k-Anonimlik, SRE Kaos/SLO & Edge GGUF Planlayıcı"]
+    Gateway --> SecLab["Binary PE/ELF/Mach-O, YARA, Clean-Room, Görselden-Arayüze & AI FinOps"]
+```
+
+---
+
+## 🛡️ Güvenlik ve Gizlilik İlkeleri
+
+- **Varsayılan %100 Yerel Loopback Sınırı (`127.0.0.1`):** Tüm API, Web Studio, Mühendislik Üssü ve veritabanı servisleri yalnızca localhost'a bağlanır; bir bulut sağlayıcı çağrısını açıkça onaylamadığınız sürece (isteğe bağlı `privacy_dlp` ön-maskelemesiyle) hiçbir dosya veya istem bilgisayarınızdan çıkmaz.
+- **Zorunlu İnsan Onayı (Human-in-the-Loop):** Dosya yazma, silme, kabuk komutları, paket kurulumları, SBOM/rapor dışa aktarımları, güncelleme sahneleme ve harici MCP çağrıları **SHA-256 fark önizlemesi ve tek kullanımlık kullanıcı onayı** gerektirir; model çıktısı kendi kendine onay veremez.
+- **Değiştirilemez Çekirdek & Konteyner Sıkılaştırma:** `70` çekirdek eklentinin tamamı çalışma anında yazmaya karşı korumalıdır (`HTTP 422`); Docker profilleri `non-root` (`10001:10001`), `read_only: true`, `cap_drop: [ALL]` ve `no-new-privileges` ile çalışır.
+- **Şifreli Yedekler:** Yerel durum, çevrimiçi SQLite WAL anlık görüntüleri + `PBKDF2-HMAC-SHA256` (`600.000` iterasyon) + `AES-256-GCM` `.dpbak` arşivleriyle yedeklenir.
 
 ---
 

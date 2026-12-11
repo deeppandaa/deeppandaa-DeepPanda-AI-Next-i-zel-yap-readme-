@@ -102,7 +102,7 @@ Paketler yerel `VANA1` plan anahtarlarıyla eşleşir (`monthly`, `annual`, `bie
 | **Gömülü Qdrant Mühendislik Bilgi Tabanı** | **`22` doküman · `161` vektör · `768-D`** · sohbet salt-okunur araçları, `/api/agent/stream` ve `/v1/chat/completions` üzerinden aranabilir |
 | **Kilitli Eklenti & Eylem Envanteri** | **70 kilitli çekirdek eklenti · 559 eylem** (`PluginGateway` RBAC + yalnız-yönetici ağır eylemler + kiracı izolasyonu) |
 | **Masaüstü (Qt) & Web Mühendislik Üssü (`TR / EN`)** | Web Studio **55 grupta 405 araç formu** · Qt Masaüstü **443 form** · **32 Katalog kartı** · Web **`/engineering-hub.html` (14 Stüdyo)** + **`/pe-lab.html`** · Canlı **`🌐 TR | EN`** dil desteği |
-| **Otomatik Kalite & Güvenlik Kapıları** | **pytest: 934 geçti, 2 atlandı (1.631 alt test)** · `diagnostics.scan` **0 hata / 0 uyarı** · Bandit **0 HIGH** · `pip-audit` **0 açık** · GitHub Actions CI **3/3 ✓** |
+| **Otomatik Kalite & Güvenlik Kapıları** | **pytest: 942 geçti, 2 atlandı (1.631 alt test)** · `diagnostics.scan` **0 hata / 0 uyarı** · Bandit **0 HIGH** · `pip-audit` **0 açık** · GitHub Actions CI **3/3 ✓** |
 | **Dağıtım & Lisanslama** | **[Microsoft Store (`9ND83RZ2W84R`)](https://apps.microsoft.com/detail/9ND83RZ2W84R)** · **`DeepPanda-Trial-Setup.exe`** · **[Gumroad VANA1 Mağazası](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **WinGet (`DeepPanda.DeepPandaAI` `2.1.5`)** · Ed25519 İmzalı Otomatik Güncelleyici |
 | **Sunucusuz Kıyaslama Portalı** | **[0-sunucu GitHub Pages portalı](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)** (Yandex Disk ile eşitlenir) · OpenAI uyumlu `/v1/chat/completions` + `/v1/systemone` |
 

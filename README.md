@@ -106,7 +106,7 @@ Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, 
 | **Embedded Qdrant Engineering KB** | **`22` documents · `161` vectors · `768-D`** · searchable from chat read-only tools, `/api/agent/stream` and `/v1/chat/completions` |
 | **Locked Plugin & Action Inventory** | **70 locked core plugins · 559 actions** (`PluginGateway` RBAC + admin-only heavy actions + tenant isolation) |
 | **Desktop (Qt) & Web Engineering Hub (`EN / TR`)** | Web Studio **405 tool forms in 55 groups** · Qt Desktop **443 forms** · **32 Catalog cards** · Web **`/engineering-hub.html` (14 Studios)** + **`/pe-lab.html`** · Live **`🌐 EN | TR`** localization |
-| **Automated Quality & Security Gates** | **pytest: 934 passed, 2 skipped (1,631 subtests)** · `diagnostics.scan` **0 errors / 0 warnings** · Bandit **0 HIGH** · `pip-audit` **0 vulnerabilities** · GitHub Actions CI **3/3 ✓** |
+| **Automated Quality & Security Gates** | **pytest: 942 passed, 2 skipped (1,631 subtests)** · `diagnostics.scan` **0 errors / 0 warnings** · Bandit **0 HIGH** · `pip-audit` **0 vulnerabilities** · GitHub Actions CI **3/3 ✓** |
 | **Distribution & Licensing** | **[Microsoft Store (`9ND83RZ2W84R`)](https://apps.microsoft.com/detail/9ND83RZ2W84R)** · **`DeepPanda-Trial-Setup.exe`** · **[Gumroad VANA1 Storefront](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **WinGet (`DeepPanda.DeepPandaAI` `2.1.5`)** · Ed25519 Signed Auto-Updater |
 | **Serverless Benchmark Portal** | **[0-server GitHub Pages portal](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)** synced with Yandex Disk · OpenAI-compatible `/v1/chat/completions` + `/v1/systemone` |
 

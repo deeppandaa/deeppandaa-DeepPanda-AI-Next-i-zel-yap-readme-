@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.5`)
+# 🐼 DeepPanda AI Next (`v2.1.6`)
 
 <p align="center">
   <strong>🇬🇧 English (Current)</strong> · <a href="README.tr.md"><strong>🇹🇷 Türkçe Dokümantasyon</strong></a>
@@ -8,7 +8,7 @@
 *First-Run `506M → 500B+` AI Model Auto-Installer · 506.01M From-Scratch Sovereign Cortex · `System-One` 0-Token Probabilistic Decision Gate & 64-Expert Atlas · Heterogeneous Dual-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Pool) · 70 Locked Core Plugins (`559` Actions) · 14-Studio Engineering Hub · Live `EN / TR` Qt & Web Studio*
 
 [![Download on Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Published_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
-[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.5_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.5)
+[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.6_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.6)
 [![Buy Official VANA1 License](https://img.shields.io/badge/Gumroad-Buy_VANA1_License-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![Watch Full 1080p Demo on YouTube](https://img.shields.io/badge/YouTube-Watch_5m09s_1080p_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pIX2Qmj40WY)
 [![Live AI Benchmark & Capabilities Portal](https://img.shields.io/badge/Live_Web_Portal-AI_Benchmarks_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
@@ -18,7 +18,7 @@
 ## 📊 Live Interactive AI Benchmark Comparison & Capabilities Showcase (`0-Server` · Yandex Disk & HTTPS)
 
 - 🌐 **[Open Live Interactive AI Comparison & Capabilities Web Portal (`EN / TR`)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/?lang=en)** — Compare DeepPanda Sovereign AI against **GPT-4o, Claude Sonnet, Gemini Pro, and Raw Local 7B LLMs** across an interactive 6-axis **SVG Radar Chart**, filterable metric bars, **Team Cloud-vs-Local ROI Calculator**, 11-card **Capabilities Atlas**, and **Live Yandex Disk Public Cloud API (`?ydisk=`)** connector.
-- ☁️ **[Official Yandex Disk Public Share Folder (`DeepPanda-AI-Portal`)](https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg)** · **[Download Serverless Yandex Disk Portal Bundle (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Single-file zero-server interactive portal + automated Yandex Disk Cloud REST API publisher script.
+- ☁️ **[Official Yandex Disk Public Share Folder (`DeepPanda-AI-Portal`)](https://disk.yandex.com.tr/d/sq0NBiS1dJ-ctg)** · **[Download Serverless Yandex Disk Portal Bundle (`DeepPanda-YandexDisk-Serverless-Portal.zip`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.6/DeepPanda-YandexDisk-Serverless-Portal.zip)** — Single-file zero-server interactive portal + automated Yandex Disk Cloud REST API publisher script.
 
 ---
 
@@ -42,22 +42,22 @@
 > **This public repository** serves as the official **bilingual (`EN / TR`) architecture & documentation hub, early-access Beta channel, 30-day free trial center, and SHA-256 verified `506M` Sovereign BrainPack distribution mirror** for Microsoft Store customers, developers, and enterprise teams.
 >
 > - 🛍️ **Microsoft Store (Certified Stable Channel):** **[`DeepPanda AI — Microsoft Store (9ND83RZ2W84R)`](https://apps.microsoft.com/detail/9ND83RZ2W84R)**
-> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.5`)** below — no cloud account or Administrator (`UAC`) elevation required, with built-in **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard** and **`80/80` Synthesis Brain**.
+> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.6`)** below — no cloud account or Administrator (`UAC`) elevation required, with built-in **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard** and **`80/80` Synthesis Brain**.
 > - 🔑 **Official `VANA1` Offline Licenses (Instant Delivery on Gumroad):**
->   - **[Monthly License (30 Days · 2 PCs · $15)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** · **[1-Year License (365 Days · 5 PCs · $79)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **[2-Year License (730 Days · 10 PCs · $139)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** · **[3-Year License (1095 Days · 10 PCs · $189)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)**
+>   - **[Monthly License ($7.50+)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** · **[1-Year License ($25+)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **[2-Year License ($50+)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** · **[3-Year License (~~$189~~ $120+ · New Year Deal)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)**
 > - 🇹🇷 **Türkçe Kılavuz:** Ayrıntılı Türkçe teknik rehber için **[`README.tr.md`](README.tr.md)** sayfasına geçebilirsiniz.
 
 ---
 
 > [!TIP]
-> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.5` · `EN / TR`)
+> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.6` · `EN / TR`)
 > Experience the full PySide6 Qt Desktop Control Center, **First-Run `506M → 500B+` AI Model Auto-Installer**, 14-Studio Web Engineering Hub, `System-One` Decision Gate, and Heterogeneous Dual-GPU (`RTX + Intel iGPU`) co-processor locally for **30 days free** (one-click **`🌐 EN | TR`** live interface switcher built in):
 >
-> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.2 MB` · Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.5/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Trial Setup SHA-256:** `4507ec6e771e33e5d0e44955c47be2e12a49819a1972eed7007eb40d30b9479a`
+> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.4 MB` · Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.6/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.6/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
+>   - **Trial Setup SHA-256:** `eb7935ccb3d827acf4726b736b15d8f410366a62fe503f53e8cabc02f28d0b5e`
 > - 🧠 **[Download `DeepPanda-Sovereign-500M-BrainPack.zip` (`959.8 MB` · 80/80 PhD + 11-Domain + Auto-ERP + Cross-Synthesis + SystemCore v2 Trained 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(automatically downloaded, SHA-256 verified, and extracted by the built-in **`📥 Models`** wizard on first launch!)*
 >   - **BrainPack SHA-256:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
-> - **How It Works:** Installs in user mode under `%LOCALAPPDATA%\Programs\DeepPanda` with zero UAC prompt. On a clean PC, the **AI Model Selection Wizard** opens automatically so you can 1-click install **Sovereign Cortex `506M`**, user-mode **Ollama**, and any model from **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** up to **`480B` (`Qwen3-Coder 480B`) & `671B` (`DeepSeek-V3.1 671B` / `500B+` class)** — `qwen3-coder:480b-cloud` and `deepseek-v3.1:671b-cloud` run via the **Ollama Cloud Bridge** (~`0 MB` local disk; Ollama account sign-in required), all other models run fully offline.
+> - **How It Works:** Installs in user mode under `%LOCALAPPDATA%\Programs\DeepPanda` with zero UAC prompt. On a clean PC, the **AI Model Selection Wizard** opens automatically so you can 1-click install **Sovereign Cortex `506M`**, user-mode **Ollama**, and any model from **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** up to **`480B` (`Qwen3-Coder 480B`) & `671B` (`DeepSeek-V3.1 671B` / `500B+` class)** — cloud frontier tags (`deepseek-v4.1-flash:cloud`, `glm-5.4:cloud`, `nemotron-3-super:cloud`) run via the **Ollama Cloud Bridge** (~`0 MB` local disk; with automatic fallback if legacy aliases aren't found), while all `1.5B`–`70B` & `506M` models run 100% offline.
 
 ---
 
@@ -67,16 +67,26 @@ Every Gumroad slot delivers a **unique, single-stock (`Quantity: 1`) Ed25519-sig
 
 | Plan | Validity | Devices & Quota | Price (USD) | Instant Purchase Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **Monthly License** | `30 Days` | Up to 2 PCs · 5,000 req/mo | **$15** | **[Buy Monthly (`deeppanda-ai-monthly`)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** |
-| **1-Year License** | `365 Days` | Up to 5 PCs · 100,000 req/mo | **$79** | **[Buy 1-Year (`deeppanda-ai-1year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** |
-| **2-Year License** | `730 Days` | Up to 10 PCs · 500,000 req/mo · Full Studio Access | **$139** | **[Buy 2-Year (`deeppanda-ai-2year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** |
-| **3-Year License** | `1095 Days` | Up to 10 PCs · 1,000,000 req/mo · Full Studio Access | **$189** | **[Buy 3-Year (`deeppanda-ai-3year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)** |
+| **Monthly License** | `30 Days` | Up to 2 PCs · 5,000 req/mo | **$7.50+** *(Holiday Deal)* | **[Buy Monthly (`deeppanda-ai-monthly`)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** |
+| **1-Year License** | `365 Days` | Up to 5 PCs · 100,000 req/mo | **$25+** *(Holiday Deal)* | **[Buy 1-Year (`deeppanda-ai-1year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** |
+| **2-Year License** | `730 Days` | Up to 10 PCs · 500,000 req/mo · Full Studio Access | **$50+** *(Holiday Deal)* | **[Buy 2-Year (`deeppanda-ai-2year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-2year)** |
+| **3-Year License** | `1095 Days` | Up to 10 PCs · 1M req/mo · 50 Keys Stocked | ~~$189~~ **$120+** *(New Year Sale)* | **[Buy 3-Year (`deeppanda-ai-3year`)](https://emrekocak.gumroad.com/l/deeppanda-ai-3year)** |
 
 Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, `triennial`/`3year`; `quarterly` and `lifetime` also exist). Previously issued keys remain valid (same Ed25519 root).
 
 ---
 
-## ⚡ What's New in `v2.1.5 BrainPack`, `v2.1.3`, `v2.1.1` & `v2.1.0`
+## 🎄 New Year Sale & `v2.1.6` Upgrade Highlights
+
+<p align="center">
+  <a href="https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/?ydisk=https%3A%2F%2Fdisk.yandex.com.tr%2Fd%2Fsq0NBiS1dJ-ctg">
+    <img src="assets/DeepPanda-v216-NewYear-Banner.jpg" alt="DeepPanda AI Next v2.1.6 New Year Sale Banner" width="880" />
+  </a>
+</p>
+
+## ⚡ What's New in `v2.1.6`, `v2.1.5 BrainPack`, `v2.1.3`, `v2.1.1` & `v2.1.0`
+
+- **Mutant Hybrid (`deeppanda-mutant`) & Standalone `DeepPandaWorker.exe` (`v2.1.6`):** Hybrid reasoning + deterministic Hallucination & Evidence Gate, 16-pair file converter bridge (`JSON <-> CSV/TSV/MD/HTML`, `ZIP`), cross-file AST validation, windowed GUI PyInstaller `.exe` builds, readable approval previews, DNS-rebinding & HTTP security header hardening, live-verified cloud model fallbacks (`deepseek-v4.1-flash:cloud`, `glm-5.4:cloud`, `nemotron-3-super:cloud`), and in-app GitHub/Yandex update checking.
 
 0. **`80 / 80 (100%)` 6-Exam Sovereign Brain Mastery — Doctoral Engineering, 11-Domain Enterprise/Field, Autonomous Double-Entry ERP, Cross-Synthesis, SystemCore v2 Hardware/Serial/Offline EXE & Natural Turkish (`v2.1.5 BrainPack`):**
    - **9-Discipline Doctoral Engineering Thinking (`26/26`):** Mathematical; Chemical (exothermic CSTR + PID); Electronics/RF (`Rollett K`, LNA, MNA SPICE); Mechanical/Thermo-Fluids; Control/Robotics (`DARE` LQR + Lyapunov); Civil/Seismic (`Newmark-Beta`); Materials (`Arrhenius-Fick` carburization + `Griffith-Irwin` $K_{IC}$); Power Grid (`Newton-Raphson` AC power flow); and Computer/Systems (`Erlang-C` queueing + `EDF/RMS` scheduling + `Kripke` model checking) — solvers verified in `_dp_selftest()`.
@@ -84,7 +94,7 @@ Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, 
    - **Universal Cross-Domain System Synthesizer (`6/6`) & SystemCore v2 Hardware/Offline EXE Stack (`8/8`):** Zero-`psutil` Stdlib Telemetry, Windows Event Log Self-Healing `HealthController`, bidirectional `CRC-8` USB/COM Serial (`PySerial SEND_USB`), hardened `shell=False` `EXEC_CMD`, low-VRAM `Unsloth` 4-Bit `NF4` QLoRA → `GGUF` → `Ollama`, and air-gapped single-file `PyInstaller` + `Inno Setup` `.exe` installer forge.
    - **Human Colloquial Turkish & 70-Plugin Routing Exam (`12/12`):** natural everyday Turkish requests routed to the right tool across all 70 core plugins. Total: `26 + 22 + 6 + 6 + 8 + 12 = 80/80`.
    - **Audit hardening:** deterministic zero-LLM fallback intent routing, approval-gated natural-language synthesis proposals (the model can never self-approve), embedded Qdrant KB search in chat / `/v1/chat/completions`, 405 Web Studio tool forms, and a 14-studio Engineering Hub.
-1. **First-Run `506M → 500B+` AI Model Selection & Auto-Installer Wizard (`v2.1.3`):** Automatically detects RAM, free disk, GPU, and local runtimes on clean Windows 10/11 PCs and VirtualBox VMs; offers 1-click presets and multi-select installation of **`DeepPanda Sovereign Cortex 506M + 22.72M Subcortex`**, silent zero-UAC **Ollama** runtime bootstrap, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`**, and **`500B+` Frontier (`Qwen3-Coder 480B` & `DeepSeek-V3.1 671B` via Ollama Cloud Bridge, ~`0 MB` local disk)**, plus single-instance Microsoft Store bootstrap splash protection and automatic `Sovereign Cortex` fallback when `Auto` mode runs without external providers.
+1. **First-Run `506M → 500B+` AI Model Selection & Auto-Installer Wizard (`v2.1.3`):** Automatically detects RAM, free disk, GPU, and local runtimes on clean Windows 10/11 PCs and VirtualBox VMs; offers 1-click presets and multi-select installation of **`DeepPanda Sovereign Cortex 506M + 22.72M Subcortex`**, silent zero-UAC **Ollama** runtime bootstrap, **`Qwen 2.5 Coder 1.5B / 3B / 7B / 14B / 32B`**, **`DeepSeek-R1 8B`**, **`Llama 3.3 70B`**, and **`500B+` Frontier (`DeepSeek-V4.1-Flash Cloud`, `GLM-5.4 Cloud`, `NVIDIA Nemotron-3 Super Cloud`, ~`0 MB` local disk, with automatic fallback for legacy aliases)**, plus single-instance Microsoft Store bootstrap splash protection and automatic `Sovereign Cortex` fallback when `Auto` mode runs without external providers.
 2. **Live Bidirectional `🌐 EN | TR` Localization (`v2.1.1`):** Instant one-click English ↔ Turkish UI switching across the **PySide6 Qt Desktop Control Center**, **First-Run Setup & Model Wizards**, **Web Studio Chat**, **14-Studio Engineering Hub**, **Customer & License Portal**, and **PE & Clean-Room Lab**.
 3. **`System-One` Zero-Generation Probabilistic Decision Gate & 64-Expert Firing Atlas (`v2.1.0`):** Evaluates closed-world engineering decisions (`choice`, `boolean`/`noul`, `score`) over PR diffs, SCADA telemetry, security findings, and release gates via `POST /v1/systemone` in **one batched forward pass (`0` generated tokens)** on `openvino:GPU.0` with Contextual PMI Calibration, exact Boltzmann posteriors ($\sum p_i = 1.0$), normalized Shannon entropy, and calibrated confidence. Simultaneously learns an **`8 Layers × 8 Experts` (`64`-cell) firing atlas** across a 3-tier memory hierarchy (`16 Hot VRAM` → `32 Warm 47.7 GB iGPU` → `16 Cold NVMe`) with 1-step Markov **Router-Lookahead Prefetch** and live SVG visualization.
 4. **Heterogeneous Dual-GPU Co-Processor (`NVIDIA RTX + Intel iGPU 47.7 GB Shared Pool`) & 70 Locked Core Plugins (`559` Actions):**
@@ -95,29 +105,29 @@ Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, 
 
 ---
 
-## 📊 Verified System Benchmarks (`v2.1.5`)
+## 📊 Verified System Benchmarks (`v2.1.6`)
 
 | Layer | Verified Technical Status |
 | :--- | :--- |
 | **Executive Local Neural Core (`sovereign_500m`)** | **506,010,880 parameters** · ByteLevel BPE (`vocab=8192`) · `28` layers · `d_model=1280` · `20Q:4KV` (5:1 GQA) · `RoPE` · `SwiGLU` · `BF16` (~`985 MB` VRAM) |
-| **First-Run Model Catalog (`📥 Models`)** | **10 Curated Models (`506M` → `671B`)** · Auto zero-UAC `OllamaSetup.exe` bootstrap · SHA-256 verified `BrainPack` · `fast` / `rag-coder` / `tool-agent` specialist profiles |
+| **First-Run Model Catalog (`📥 Models`)** | **15 Live-Verified Models (`506M` → Cloud Frontier + Auto-Fallback)** · Auto zero-UAC `OllamaSetup.exe` bootstrap · SHA-256 verified `BrainPack` · `fast` / `rag-coder` / `tool-agent` specialist profiles |
 | **`System-One` & Heterogeneous Dual-GPU** | **`System-One` 0-Token Gate (`/v1/systemone`)** · **64-Cell Learned Expert Atlas + Router-Lookahead** · **`22.72M` `sovereign_pro` `DreamSubcortex`** (`8` layers · `3072` context · `val_loss 0.000902` · Intel iGPU OpenVINO `GPU.0` FP16 IR, **`0 MB` dGPU VRAM**) + `768-D` iGPU Embeddings + QuickSync |
 | **`80/80` 6-Exam Sovereign Brain Mastery** | `PHD 26/26` (9 disciplines) · `ENT 22/22` (11 domains) · `ERP 6/6` · `SYN 6/6` · `SC2 8/8` · `HUMAN 12/12` · Core `val_loss 0.022945` (CUDA) |
 | **Embedded Qdrant Engineering KB** | **`22` documents · `161` vectors · `768-D`** · searchable from chat read-only tools, `/api/agent/stream` and `/v1/chat/completions` |
 | **Locked Plugin & Action Inventory** | **70 locked core plugins · 559 actions** (`PluginGateway` RBAC + admin-only heavy actions + tenant isolation) |
 | **Desktop (Qt) & Web Engineering Hub (`EN / TR`)** | Web Studio **405 tool forms in 55 groups** · Qt Desktop **443 forms** · **32 Catalog cards** · Web **`/engineering-hub.html` (14 Studios)** + **`/pe-lab.html`** · Live **`🌐 EN | TR`** localization |
 | **Automated Quality & Security Gates** | **pytest: 942 passed, 2 skipped (1,631 subtests)** · `diagnostics.scan` **0 errors / 0 warnings** · Bandit **0 HIGH** · `pip-audit` **0 vulnerabilities** · GitHub Actions CI **3/3 ✓** |
-| **Distribution & Licensing** | **[Microsoft Store (`9ND83RZ2W84R`)](https://apps.microsoft.com/detail/9ND83RZ2W84R)** · **`DeepPanda-Trial-Setup.exe`** · **[Gumroad VANA1 Storefront](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **WinGet (`DeepPanda.DeepPandaAI` `2.1.5`)** · Ed25519 Signed Auto-Updater |
+| **Distribution & Licensing** | **[Microsoft Store (`9ND83RZ2W84R`)](https://apps.microsoft.com/detail/9ND83RZ2W84R)** · **`DeepPanda-Trial-Setup.exe`** · **[Gumroad VANA1 Storefront](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)** · **WinGet (`DeepPanda.DeepPandaAI` `2.1.6`)** · Ed25519 Signed Auto-Updater |
 | **Serverless Benchmark Portal** | **[0-server GitHub Pages portal](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)** synced with Yandex Disk · OpenAI-compatible `/v1/chat/completions` + `/v1/systemone` |
 
 ---
 
-## 🏗️ High-Level System Architecture (`v2.1.5`)
+## 🏗️ High-Level System Architecture (`v2.1.6`)
 
 ```mermaid
 flowchart TD
     User["Developer / Engineer (Windows 10/11 · EN / TR)"] --> Qt["PySide6 Qt Control Center (506M–500B+ Model Wizard · 443 Forms · EN/TR)"]
-    User --> Web["Web Studio, Engineering Hub v2.1.5 (14 Studios) & PE Lab (127.0.0.1 · EN/TR)"]
+    User --> Web["Web Studio, Engineering Hub v2.1.6 (14 Studios) & PE Lab (127.0.0.1 · EN/TR)"]
     User --> Portal["Serverless Benchmark Portal (GitHub Pages + Yandex Disk)"]
 
     Qt --> API["FastAPI Core, /v1 OpenAI Bridge & /v1/systemone (CSRF · RBAC · Tenant Isolation)"]

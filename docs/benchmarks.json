@@ -1,12 +1,19 @@
 {
-  "version": "v2.1.5",
-  "updated_utc": "2026-12-10T19:30:00Z",
+  "version": "v2.1.6",
+  "updated_utc": "2026-12-12T21:00:00Z",
+  "installer": {
+    "filename": "DeepPanda-Trial-Setup.exe",
+    "version": "2.1.6",
+    "size_bytes": 19291648,
+    "sha256": "EB7935CCB3D827ACF4726B736B15D8F410366A62FE503F53E8CABC02F28D0B5E"
+  },
   "models": {
     "master_core": {
       "name": "DeepPandaBrainCore (sovereign_500m)",
       "parameters": 506010880,
       "optimizer": "KahanBF16AdamW",
-      "vram_footprint_gb": 5.2
+      "vram_footprint_gb": 5.2,
+      "download_status": "HTTP 200 OK (1,006,457,596 B \u00b7 SHA-256 Verified)"
     },
     "dream_subcortex": {
       "name": "DreamSubcortex (sovereign_pro)",
@@ -14,8 +21,27 @@
       "context_tokens": 3072,
       "igpu_backend": "openvino:GPU.0 (FP16 IR)",
       "rtx_vram_mb": 0.0,
-      "val_loss": 0.0008
-    }
+      "val_loss": 0.0008,
+      "download_status": "Included in BrainPack (HTTP 200 OK)"
+    },
+    "verified_ollama_local": [
+      "qwen2.5-coder:1.5b",
+      "qwen2.5-coder:3b",
+      "qwen2.5-coder:7b",
+      "nomic-embed-text:latest",
+      "qwen2.5vl:3b",
+      "deepseek-coder:6.7b",
+      "gemma:7b",
+      "deepseek-r1:8b",
+      "qwen2.5-coder:14b",
+      "qwen2.5-coder:32b",
+      "llama3.3:70b"
+    ],
+    "verified_ollama_cloud": [
+      "deepseek-v4.1-flash:cloud",
+      "glm-5.4:cloud",
+      "nemotron-3-super:cloud"
+    ]
   },
   "graduation_exams": {
     "total_passed": 80,
@@ -30,7 +56,12 @@
   },
   "official_links": {
     "microsoft_store": "https://apps.microsoft.com/detail/9ND83RZ2W84R",
+    "gumroad_3year_sale": "https://emrekocak.gumroad.com/l/deeppanda-ai-3year",
+    "gumroad_2year": "https://emrekocak.gumroad.com/l/deeppanda-ai-2year",
+    "gumroad_1year": "https://emrekocak.gumroad.com/l/deeppanda-ai-1year",
+    "gumroad_monthly": "https://emrekocak.gumroad.com/l/deeppanda-ai-monthly",
     "youtube_demo": "https://youtu.be/pIX2Qmj40WY",
-    "github_releases": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/latest"
+    "github_releases": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.6",
+    "brainpack_zip": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip"
   }
 }

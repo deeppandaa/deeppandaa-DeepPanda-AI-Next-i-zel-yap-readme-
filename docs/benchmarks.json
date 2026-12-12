@@ -1,11 +1,11 @@
 {
   "version": "v2.1.6",
-  "updated_utc": "2026-12-12T21:00:00Z",
+  "updated_utc": "2026-12-12T22:47:00Z",
   "installer": {
     "filename": "DeepPanda-Trial-Setup.exe",
     "version": "2.1.6",
-    "size_bytes": 19291648,
-    "sha256": "EB7935CCB3D827ACF4726B736B15D8F410366A62FE503F53E8CABC02F28D0B5E"
+    "size_bytes": 19305472,
+    "sha256": "E7019ADE3CCEF2772075A536DEAE612C485D206113B918E35CF29993F0D2CCEC"
   },
   "models": {
     "master_core": {
@@ -62,6 +62,8 @@
     "gumroad_monthly": "https://emrekocak.gumroad.com/l/deeppanda-ai-monthly",
     "youtube_demo": "https://youtu.be/pIX2Qmj40WY",
     "github_releases": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.6",
+    "raw_benchmarks": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/tree/main/benchmarks",
+    "vanilla_vs_deeppanda": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/blob/main/benchmarks/vanilla_ollama_vs_deeppanda.md",
     "brainpack_zip": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip"
   }
 }

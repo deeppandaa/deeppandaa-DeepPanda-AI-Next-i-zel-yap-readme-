@@ -1,0 +1,136 @@
+{
+  "generated_utc": "2026-12-12T22:46:05Z",
+  "version": "v2.1.6",
+  "hardware": {
+    "os": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python": "3.12.10",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB"
+  },
+  "total": 11,
+  "passed": 11,
+  "domains": [
+    {
+      "unit_id": "ent_01_python_fastapi_cicd",
+      "domain_id": "python_backend",
+      "technologies": "Python 3.12, FastAPI, REST API, JSON, asyncio backpressure, Idempotency-Key, RFC 9457 Problem Details, GitHub Actions CI/CD",
+      "prompt": "fastapi rest idempotency token bucket ve rfc9457 hata zarfi motoru",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 75.55,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_01_python_fastapi_cicd:replay=True"
+    },
+    {
+      "unit_id": "ent_02_dotnet_ef_tsql",
+      "domain_id": "dotnet_mssql",
+      "technologies": ".NET 8 / ASP.NET Core Web API, Entity Framework Core, NHibernate, MS SQL Server, T-SQL, RCSI, Keyset Pagination, RowVersion",
+      "prompt": "tsql sargability denetcisi keyset sayfalama ve rowversion eszamanlilik motoru",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 58.17,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_02_dotnet_ef_tsql:rows=9:rv=2"
+    },
+    {
+      "unit_id": "ent_03_db_qdrant_redis_mapping",
+      "domain_id": "db_vector_memory",
+      "technologies": "PostgreSQL MVCC/JSONB, SQLite WAL/FTS5, Qdrant HNSW Vector Search, Redis Cache/Singleflight, Hybrid RRF, Data Mapping & Validation",
+      "prompt": "qdrant kosinus vektor fts hibrit rrf siralama ve data mapping dogrulayici",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 59.19,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_03_db_qdrant_redis_mapping:top=doc_exact_sku"
+    },
+    {
+      "unit_id": "ent_04_dwh_lakehouse_bi_dq",
+      "domain_id": "dwh_bi_quality",
+      "technologies": "Data Warehouse (Kimball Star/SCD2), Data Lake, Medallion Data Lakehouse, ETL/ELT, Data Quality Management, Power BI DAX, Qlik, Advanced MS Excel",
+      "prompt": "scd type 2 veri ambari boyutu ve kurumsal veri kalitesi dq motoru",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 61.98,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_04_dwh_lakehouse_bi_dq:scd_rows=2:dq=0.5"
+    },
+    {
+      "unit_id": "ent_05_ai_sovereign_rag_system_one",
+      "domain_id": "ai_llm_rag_agents",
+      "technologies": "506M Sovereign Cortex, DreamSubcortex, Ollama, llama.cpp, KTransformers MoE, LoRA/QLoRA, MCP, Cline/ACP, GPT/Gemini/Claude/DeepSeek/NIM, RAG, Multi-Agent, Guardrails, System-One 0-Token Gate",
+      "prompt": "system one shannon entropi karar kapisi ve rag halusinasyon kaynak dogrulayici",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 64.44,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_05_ai_sovereign_rag_system_one:H=0.245239:ground=1.0"
+    },
+    {
+      "unit_id": "ent_06_mlops_drift_governance",
+      "domain_id": "mlops_governance",
+      "technologies": "Production MLOps Pipelines, Model Versioning, Canary/Shadow Deployment, PSI Drift Monitoring, Governance Gates, LLM Evaluation & Observability",
+      "prompt": "mlops psi dagilim kaymasi drift dedektoru ve canary model yonetisim kapisi",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 77.65,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_06_mlops_drift_governance:psi_ok=0.00069:psi_drift=1.163908"
+    },
+    {
+      "unit_id": "ent_07_pyside6_nextjs_bilingual_ui",
+      "domain_id": "desktop_web_ui",
+      "technologies": "PySide6/Qt QThread & Signal-Slot, CustomTkinter, PowerShell, Next.js, React, TypeScript, Live Bilingual TR/EN i18n UI",
+      "prompt": "canli tr en cift dilli i18n katalog simetri denetcisi ve reaktif arayuz durum motoru",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 67.99,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_07_pyside6_nextjs_bilingual_ui:Sovereign-506M ready."
+    },
+    {
+      "unit_id": "ent_08_security_vana1_kvkk_sbom",
+      "domain_id": "security_compliance",
+      "technologies": "TLS 1.3, RBAC, JWT HS256, PBKDF2-SHA256, bcrypt, Ed25519 VANA1 Offline Licensing, HMAC-SHA256, TOCTOU SHA-256, KVKK/GDPR DLP, CycloneDX 1.5 SBOM, EU CRA, CIS/SLSA IaC, Phishing Analysis",
+      "prompt": "pbkdf2 sha256 sabit zamanli jwt hs256 hash zincirli denetim ve phishing analiz motoru",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 109.38,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_08_security_vana1_kvkk_sbom:chain_tip=ebba43c859e1"
+    },
+    {
+      "unit_id": "ent_09_packaging_store_docker_cloud",
+      "domain_id": "packaging_devops_cloud",
+      "technologies": "PyInstaller, Inno Setup, WinGet, Microsoft Store (MSIX), Gumroad, SHA-256 Installer/Rollback, Git, Docker, Docker Compose, Nginx, Azure, AWS, CI/CD",
+      "prompt": "sha256 imzali dagitim manifestosu ve atomik rollback surum yoneticisi",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 66.95,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_09_packaging_store_docker_cloud:ver=2.1.4.0"
+    },
+    {
+      "unit_id": "ent_10_industrial_scada_tig_atm",
+      "domain_id": "industrial_field_ops",
+      "technologies": "Python AST, Ruff, YARA, PE/ELF/Mach-O, Code Graph, SCADA/PLC, OPC UA, MQTT, PI Data Historian, Dispatch, MES OEE, SIMC PID/RUL, Medical Device Control, Electronics Faults, BIOS/WSL2/CUDA, Argon TIG Welding, SPC Cpk, ATM Maintenance",
+      "prompt": "mes oee spc cpk argon tig kaynak isi girdisi atm kaset mutabakati ve pe elf teshis motoru",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 63.5,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_10_industrial_scada_tig_atm:OEE=0.894:Cpk=2.55:ATM_diff=0"
+    },
+    {
+      "unit_id": "ent_11_erp_sap_cbap_utm",
+      "domain_id": "erp_ba_product",
+      "technologies": "SAP (PM, MM), Oracle, Microsoft Dynamics 365, IFS, Infor, SDLC, BPMN 2.0, UML, Visio, User Story, Use Case, Acceptance Criteria, CBAP, PMI-PBA, Agile/Scrum, Jira, Confluence, UTM Analytics, English Technical Docs",
+      "prompt": "sap mm pm yeniden siparis noktasi cbap rtm izlenebilirlik ve utm roas analiz motoru",
+      "ast_valid": true,
+      "signature_score": 1.0,
+      "sandbox_passed": true,
+      "elapsed_ms": 59.84,
+      "selftest_stdout": "DP_SELFTEST_OK:ent_11_erp_sap_cbap_utm:ROP=123:RTM=1.0:ROAS=4.74"
+    }
+  ]
+}

@@ -32,6 +32,7 @@
 </p>
 
 - ▶️ **[YouTube Üzerinde Tam `5:09` Canlı Çalışma Demosunu İzle (`1080p` + Bölümler · `v2.1.3` üzerinde kaydedildi)](https://youtu.be/pIX2Qmj40WY)**
+- 🔬 **[YouTube'da Kesintisiz `1x` Canlı Yerel Kanıtı İzle (`v2.1.7` · EN + RTX 4060 `nvidia-smi` + `0` Dış Ağ + `_dp_selftest()`)](https://youtu.be/ih8mgCPmYkc)** · **[Doğrudan `.mp4`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.7/DeepPanda-AI-v2.1.7-Live-1x-Proof-EN.mp4)**
 - 📥 **[Doğrudan `.mp4` İndir — Tam Demo (`19,4 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Full-Demo-EN.mp4)** · **[`1:23` Kısa Fragman (`6,3 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Social-Highlight-EN.mp4)**
 
 ---

@@ -32,6 +32,7 @@
 </p>
 
 - ▶️ **[Watch Full `5:09` Walkthrough on YouTube (`1080p` + Chapters · recorded on `v2.1.3`)](https://youtu.be/pIX2Qmj40WY)**
+- 🔬 **[Watch Unedited `1x` Live Localhost Proof on YouTube (`v2.1.7` · EN + RTX 4060 `nvidia-smi` + `0` External Sockets + `_dp_selftest()`)](https://youtu.be/ih8mgCPmYkc)** · **[Direct `.mp4`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.7/DeepPanda-AI-v2.1.7-Live-1x-Proof-EN.mp4)**
 - 📥 **[Direct `.mp4` Download — Full Demo (`19.4 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Full-Demo-EN.mp4)** · **[`1:23` Social Highlight Trailer (`6.3 MB`)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.3/DeepPanda-AI-v2.1.3-Social-Highlight-EN.mp4)**
 
 ---

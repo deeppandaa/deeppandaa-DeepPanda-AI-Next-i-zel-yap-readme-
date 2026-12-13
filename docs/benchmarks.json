@@ -4,8 +4,8 @@
   "installer": {
     "filename": "DeepPanda-Trial-Setup.exe",
     "version": "2.1.7",
-    "size_bytes": 19305984,
-    "sha256": "EC6034736F19FF3F2E818ADFFB986FF5B35AE721CDE452396ED131B385DAF101"
+    "size_bytes": 19316224,
+    "sha256": "8FF5AB6CF4F4DC76BB3BBC846733B5D9596F02723506B41C3346AC2CF719743A"
   },
   "models": {
     "master_core": {

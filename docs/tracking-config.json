@@ -1,0 +1,14 @@
+{
+  "ga4_measurement_id": "",
+  "google_ads_id": "",
+  "conversion_labels": {
+    "download": "",
+    "store_click": "",
+    "begin_checkout": "",
+    "purchase": ""
+  },
+  "default_utm_params": {
+    "source": "youtube",
+    "medium": "video_ad"
+  }
+}

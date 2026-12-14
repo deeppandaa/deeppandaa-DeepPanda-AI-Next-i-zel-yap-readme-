@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You — DeepPanda AI Activation &amp; Setup</title>
+  <style>
+    body {
+      margin: 0; font-family: 'Segoe UI', Inter, sans-serif;
+      background: #040813; color: #f8fafc; display: grid; place-items: center; min-height: 100vh; padding: 24px;
+    }
+    .card {
+      max-width: 680px; width: 100%; background: rgba(13, 21, 39, 0.92);
+      border: 1px solid rgba(16, 185, 129, 0.45); border-radius: 18px; padding: 32px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    h1 { color: #34d399; margin-top: 0; }
+    .btn {
+      display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 800;
+      text-decoration: none; margin-right: 10px; margin-top: 14px;
+    }
+    .btn-primary { background: linear-gradient(135deg, #10b981, #0ea5e9); color: #02121b; }
+    .btn-secondary { background: #1e293b; color: #f8fafc; border: 1px solid #334155; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>✓ Thank You for Choosing DeepPanda AI!</h1>
+    <p>Your offline <code>VANA1</code> / <code>.dplic</code> license is ready on your Gumroad receipt page.</p>
+    <ol>
+      <li>Download and run <strong>DeepPanda-Trial-Setup.exe</strong> (or install via Microsoft Store ID <code>9ND83RZ2W84R</code>).</li>
+      <li>Open <strong>Settings → Offline License</strong> inside DeepPanda Control Center.</li>
+      <li>Select your <code>.dplic</code> license file or paste your key to unlock Pro Offline mode.</li>
+    </ol>
+    <a class="btn btn-primary" href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.7/DeepPanda-Trial-Setup.exe">⬇️ Download Installer (.exe)</a>
+    <a class="btn btn-secondary" href="./index.html">← Back to Portal</a>
+  </div>
+
+  <script src="./dp-ads-tracker.js"></script>
+  <script>
+    window.addEventListener("load", () => {
+      const p = new URLSearchParams(window.location.search);
+      const val = parseFloat(p.get("value") || p.get("price") || "120");
+      const tx = p.get("sale_id") || p.get("tx") || "";
+      const plan = p.get("plan") || "deeppanda-ai-3year";
+      setTimeout(() => {
+        if (window.DeepPandaTracker) {
+          window.DeepPandaTracker.trackPurchase(val, tx, plan);
+        }
+      }, 350);
+    });
+  </script>
+</body>
+</html>

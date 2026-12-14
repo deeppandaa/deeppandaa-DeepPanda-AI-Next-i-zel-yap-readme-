@@ -4,8 +4,16 @@
   <strong>🇬🇧 English (Current)</strong> · <a href="README.tr.md"><strong>🇹🇷 Türkçe Dokümantasyon</strong></a>
 </p>
 
-**Local-First Autonomous AI, Software Engineering & Industrial Automation Studio (Windows 10/11 x64)**  
-*First-Run `506M → 500B+` AI Model Auto-Installer · 506.01M From-Scratch Sovereign Cortex · `System-One` 0-Token Probabilistic Decision Gate & 64-Expert Atlas · Heterogeneous Dual-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Pool) · 70 Locked Core Plugins (`559` Actions) · 14-Studio Engineering Hub · Live `EN / TR` Qt & Web Studio*
+**Cut Cloud AI Bills to $0/Month &amp; Keep Every File On-Premise — Built for White-Collar Teams, Blue-Collar Field Techs, Software Engineers &amp; SMBs (Windows 10/11 x64)**
+
+| Who Benefits | Real Daily Value Delivered |
+| :--- | :--- |
+| **👔 White-Collar &amp; Finance / HR / Legal** | Summarize confidential PDFs, contracts, and double-entry SQLite ERP ledgers in seconds without uploading company data to third-party clouds (zero KVKK/GDPR leak risk). |
+| **🛠️ Blue-Collar, SCADA &amp; Field IT Ops** | Pair with **[DeepPanda PXE Station (`9NHP5B91XSTR`)](https://apps.microsoft.com/detail/9NHP5B91XSTR)** to scan Windows `PCI/USB` hardware IDs, auto-match offline drivers, and ProxyDHCP/TFTP/HTTP network-boot PCs cleanly alongside SCADA `4-20 mA` &amp; USB/COM diagnostics. |
+| **💻 Software Engineers &amp; DevOps** | Eliminate LLM code hallucinations with AST + isolated `_dp_selftest()` verification (`||r|| < 1e-10`), `Dual-GPU (RTX + Intel iGPU 47.7 GB)` scheduling, and offline CycloneDX 1.5 SBOM + CRA compliance checks. |
+| **🏢 SMBs &amp; Business Owners (KOBİ)** | Replace recurring per-seat Cloud AI subscriptions with one local workstation license (`$7.50/mo`, `$25/yr`, `$50/2yr`, or `$120/3yr Pro`). |
+
+*First-Run `506M → 500B+` AI Model Auto-Installer · 506.01M From-Scratch Sovereign Cortex · `System-One` 0-Token Probabilistic Decision Gate · 70 Core Plugins (`559` Actions) · Live `TR / EN / AR (RTL)` Desktop &amp; Web Studio*
 
 [![Download on Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Published_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
 [![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.7_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.7)

@@ -4,8 +4,16 @@
   <a href="README.md"><strong>🇬🇧 English Documentation</strong></a> · <strong>🇹🇷 Türkçe (Geçerli)</strong>
 </p>
 
-**Yerel-Öncelikli (*Local-First*) Otonom Yapay Zekâ, Yazılım Mühendisliği ve Endüstriyel Otomasyon Stüdyosu (Windows 10/11 x64)**  
-*İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Sihirbazı · 506.01M Sıfırdan Sovereign Cortex · `System-One` 0-Token Olasılık Kapısı & 64-Uzman Haritası · Heterojen Çift-GPU (NVIDIA RTX + Intel iGPU 47.7 GB Havuz) · 70 Kilitli Çekirdek Eklenti (`559` Eylem) · 14 Stüdyolu Mühendislik Üssü · Canlı `TR / EN` Çift Dilli Masaüstü Qt & Web Studio*
+**Aylık Bulut Yapay Zekâ Faturalarını Sıfırlayın &amp; Şirket Verilerini Cihazda Tutun — Beyaz Yaka, Mavi Yaka / Saha Ekipleri, Yazılımcılar &amp; KOBİ'ler İçin (Windows 10/11 x64)**
+
+| Kimler İçin? | Sağladığı Somut Fayda |
+| :--- | :--- |
+| **👔 Beyaz Yaka (Finans, İK, Hukuk, Operasyon)** | Sözleşmeleri, PDF raporlarını, Excel verilerini ve çift-kayıt SQLite ERP defterlerini şirket dışına tek bayt veri çıkarmadan saniyeler içinde analiz edip raporlar (tam KVKK/GDPR güvenliği). |
+| **🛠️ Mavi Yaka, Bakım &amp; Saha IT Ekipleri** | **[DeepPanda PXE Station (`9NHP5B91XSTR`)](https://apps.microsoft.com/detail/9NHP5B91XSTR)** ile bozuk/internetsiz PC'lerin `PCI/USB` donanım kimliklerini tarar, eksik INF sürücüleri eşleştirir, mevcut modemi bozmadan ProxyDHCP/TFTP/HTTP ile ağdan kurulum yapar; SCADA `4-20 mA` ve USB/COM seri port arızalarını yerelde çözer. |
+| **💻 Yazılım Geliştiriciler &amp; DevOps** | Yerel modellerin uydurma kod sorununu AST + izole `_dp_selftest()` (`||r|| < 1e-10`) doğrulamasıyla bitirir; `Çift-GPU (RTX + Intel iGPU 47.7 GB)` zamanlama ve çevrimdışı CycloneDX SBOM / CRA güvenlik denetimi sunar. |
+| **🏢 KOBİ &amp; İşletme Sahipleri** | Kişi başı aylık pahalı bulut abonelikleri yerine tek kurulumla (`$7.50/ay`, `$25/yıl`, `$50/2 yıl` veya Yılbaşına özel `$120/3 yıl Pro`) yıllık binlerce dolar tasarruf sağlar. |
+
+*İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Sihirbazı · 506.01M Sıfırdan Sovereign Cortex · `System-One` 0-Token Olasılık Kapısı · 70 Çekirdek Eklenti (`559` Eylem) · Canlı `TR / EN / AR (RTL)` Masaüstü Qt &amp; Web Studio*
 
 [![Microsoft Store'dan İndir](https://img.shields.io/badge/Microsoft_Store-Yayında_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
 [![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.7_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.7)

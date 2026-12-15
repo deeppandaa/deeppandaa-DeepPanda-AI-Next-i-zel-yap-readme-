@@ -1,11 +1,11 @@
-{
+﻿{
   "version": "v2.1.9",
   "updated_utc": "2026-12-15T15:52:00Z",
   "installer": {
     "filename": "DeepPanda-Trial-Setup.exe",
     "version": "2.1.9",
     "size_bytes": 18113536,
-    "sha256": "D34F57BC3067223978CBE9FA7FFDF07BC42731E4E8BC62B49F41C596F5A8A20D"
+    "sha256": "BC9A29F249FF74330201595744E40E3ECA0BB40BE976DFF9DC8C15BA6FC61A70"
   },
   "models": {
     "master_core": {

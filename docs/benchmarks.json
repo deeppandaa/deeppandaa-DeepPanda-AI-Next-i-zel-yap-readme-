@@ -4,8 +4,8 @@
   "installer": {
     "filename": "DeepPanda-Trial-Setup.exe",
     "version": "2.1.9",
-    "size_bytes": 18113536,
-    "sha256": "BC9A29F249FF74330201595744E40E3ECA0BB40BE976DFF9DC8C15BA6FC61A70"
+    "size_bytes": 18124288,
+    "sha256": "0CC4BCF5128D470C86886980DD42BBABA6BC54BDE8A3ED69BC40ED5C341811FD"
   },
   "models": {
     "master_core": {
@@ -61,7 +61,7 @@
     "gumroad_1year": "https://emrekocak.gumroad.com/l/deeppanda-ai-1year",
     "gumroad_monthly": "https://emrekocak.gumroad.com/l/deeppanda-ai-monthly",
     "youtube_demo": "https://youtu.be/pIX2Qmj40WY",
-    "github_releases": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.7",
+    "github_releases": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.9",
     "raw_benchmarks": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/tree/main/benchmarks",
     "vanilla_vs_deeppanda": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/blob/main/benchmarks/vanilla_ollama_vs_deeppanda.md",
     "brainpack_zip": "https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip"

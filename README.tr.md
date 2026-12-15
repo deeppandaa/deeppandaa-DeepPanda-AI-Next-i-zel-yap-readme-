@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.8`)
+# 🐼 DeepPanda AI Next (`v2.1.9`)
 
 <p align="center">
   <a href="README.md"><strong>🇬🇧 English Documentation</strong></a> · <strong>🇹🇷 Türkçe (Geçerli)</strong>
@@ -16,7 +16,7 @@
 *İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Sihirbazı · 506.01M Sıfırdan Sovereign Cortex · `System-One` 0-Token Olasılık Kapısı · 70 Çekirdek Eklenti (`559` Eylem) · Canlı `TR / EN / AR (RTL)` Masaüstü Qt &amp; Web Studio*
 
 [![Microsoft Store'dan İndir](https://img.shields.io/badge/Microsoft_Store-Yayında_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
-[![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.8_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.8)
+[![Son Beta / Deneme Sürümü](https://img.shields.io/badge/Beta_%26_30_Gün_Deneme-v2.1.9_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.9)
 [![Resmi VANA1 Lisans Satın Al](https://img.shields.io/badge/Gumroad-VANA1_Lisans_Satın_Al-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![YouTube 1080p Canlı Çalışma Demosu](https://img.shields.io/badge/YouTube-18_Dk_Masterclass_İzle_(TR%2FEN)-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/KhrZlEaBu8k)
 [![Canlı İnteraktif AI Kıyaslama & Yetenek Portalı](https://img.shields.io/badge/Canlı_Web_Portalı-AI_Karşılaştırma_Grafikleri_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
@@ -55,7 +55,7 @@
 > **Bu herkese açık (`Public`) depo;** Microsoft Store kullanıcıları, geliştiriciler ve kurumlar için **çift dilli (`TR / EN`) ayrıntılı teknik mimari kılavuzu, erken erişim / Beta derlemeleri, 30 günlük ücretsiz deneme merkezi ve SHA-256 doğrulamalı `506M` Sovereign BrainPack indirme yansısı** olarak sunulmaktadır.
 >
 > - 🛍️ **Resmî Microsoft Store Sayfası (Kararlı Sürüm):** **[`DeepPanda AI — Microsoft Store (9ND83RZ2W84R)`](https://apps.microsoft.com/detail/9ND83RZ2W84R)**
-> - 🧪 **Erken Erişim Beta & 30 Günlük Deneme:** **Kurumsal Otomatik Port Çakışma Koruması**, **`Windows.Services.Store` Eklenti Lisanslama**, **İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Seçim Sihirbazı**, **`80/80` Sentez Beyni** ve eksiksiz **İngilizce/Türkçe yanıt yönlendirmesi (`HI` / `Hİ` dahil)** içeren en yeni **`v2.1.8` Kurulum Paketini (`DeepPanda-Trial-Setup.exe`)** aşağıdan indirebilirsiniz.
+> - 🧪 **Erken Erişim Beta & 30 Günlük Deneme:** **5 Aşamalı Cihaz Keşfi & Otonom `.EXE` Üretim Hattı**, **20 Maddelik Derleme Öncesi Kanarya Kapısı**, **Semantik QdrantKB RAG**, **Kurumsal Otomatik Port Çakışma Koruması**, **`Windows.Services.Store` Eklenti Lisanslama**, **İlk Kurulum `506M → 500B+` Otomatik Dil Modeli Seçim Sihirbazı** ve canlı `Gemini 3.5 Flash Lite` + `Qwen 2.5` yönlendirmesi içeren en yeni **`v2.1.9` Kurulum Paketini (`DeepPanda-Trial-Setup.exe`)** aşağıdan indirebilirsiniz.
 > - 🛰️ **YENİ — DeepPanda PXE Station (`Beta v1.0` · KOBİ, Bilgi İşlem & Saha Servisleri İçin):** Herhangi bir Windows bilgisayarı bulut sunucusu gerektirmeden yerel ağdan (`LAN`) işletim sistemi/sürücü yükleyen PXE dağıtım istasyonuna dönüştürün (`ProxyDHCP 67/4011 + TFTP 69 + HTTP Boot 8095`, WMI/PnP HWID donanım eşleştirme, Ed25519 + SHA-256 imzalı katalog, VirtualBox 7.2.14 doğrulamalı · Store ID **`9NHP5B91XSTR`** sertifikasyon sürecinde):
 >   - **[`DeepPanda-PXE-Station-Store.msix` İndir (`45.4 MB` · Beta v1.0)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/pxe-beta-v1.0/DeepPanda-PXE-Station-Store.msix)** · **[Taşınabilir `DeepPandaPXE.exe`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/pxe-beta-v1.0/DeepPandaPXE.exe)** · **[`SHA-256` & Sürüm Notları](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/pxe-beta-v1.0)**
 > - 🔑 **Resmî Çevrimdışı `VANA1` Lisans Paketleri (Gumroad Anında Teslimat):**
@@ -65,11 +65,11 @@
 ---
 
 > [!TIP]
-> ### ⬇️ Beta, 30 Günlük Deneme Sürümü & Sovereign `506M` BrainPack İndir (Windows 10/11 x64 · `v2.1.8` · `TR / EN / AR`)
-> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.8`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 14 stüdyolu Mühendislik Üssü, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN | AR`** canlı dil & kilidi değiştiricisi dahildir):
->
-> - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`18,5 MB` · `v2.1.8` Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.sha256)** · **[`Tüm Sürümler (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Kurulum SHA-256 Özeti:** `5928cf398bab6aca87bffb38726c19f376ab98ce09958bfec45905844ef731df`
+> ### ⬇️ Beta, 30 Günlük Deneme Sürümü & Sovereign `506M` BrainPack İndir (Windows 10/11 x64 · `v2.1.9` · `TR / EN / AR`)
+> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.9`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 14 stüdyolu Mühendislik Üssü, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN | AR`** canlı dil & kilidi değiştiricisi dahildir):
+
+> - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`18,1 MB` · `v2.1.9` Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.9/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.9/DeepPanda-Trial-Setup.sha256)** · **[`Tüm Sürümler (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
+>   - **Kurulum SHA-256 Özeti:** `d34f57bc3067223978cbe9fa7ffdf07bc42731e4e8bc62b49f41c596f5a8a20d`
 > - 🧠 **[`DeepPanda-Sovereign-500M-BrainPack.zip` İndir (`959,8 MB` · 80/80 Doktora + 11-Alan + Otonom ERP + Sentez + SystemCore v2 Eğitilmiş 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(uygulama içindeki **`📥 Modeller`** sihirbazı tarafından ilk açılışta otomatik indirilir, SHA-256 ile doğrulanır ve kurulur!)*
 >   - **BrainPack SHA-256 Özeti:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
 > - **Nasıl Çalışır:** Yönetici (`UAC`) istemi olmadan kullanıcı modunda `%LOCALAPPDATA%\Programs\DeepPanda` altına kurulur. Temiz bir bilgisayarda **Dil Modeli Seçim Sihirbazı** otomatik açılır; tek tıkla **Sovereign Cortex `506M`**, kullanıcı modu **Ollama** ve **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** yerel modellerden **`480B` (`Qwen3-Coder 480B`) ve `671B` (`DeepSeek-V3.1 671B` / `500B+` sınıfı)** modellere kadar kurulum yapabilirsiniz — `qwen3-coder:480b-cloud` ve `deepseek-v3.1:671b-cloud` **Ollama Cloud Bridge** üzerinden çalışır (~`0 MB` yerel disk; Ollama hesabıyla oturum gerekir), diğer tüm modeller tamamen çevrimdışı çalışır.
@@ -116,7 +116,7 @@ Paketler yerel `VANA1` plan anahtarlarıyla eşleşir (`monthly`, `annual`, `bie
 
 ---
 
-## 📊 Doğrulanmış Sistem Kıyaslamaları (`v2.1.8`)
+## 📊 Doğrulanmış Sistem Kıyaslamaları (`v2.1.9`)
 
 | Katman | Doğrulanmış Teknik Durum |
 | :--- | :--- |
@@ -133,12 +133,12 @@ Paketler yerel `VANA1` plan anahtarlarıyla eşleşir (`monthly`, `annual`, `bie
 
 ---
 
-## 🏗️ Üst Düzey Sistem Mimarisi (`v2.1.8`)
+## 🏗️ Üst Düzey Sistem Mimarisi (`v2.1.9`)
 
 ```mermaid
 flowchart TD
     User["Geliştirici / Mühendis (Windows 10/11 · TR / EN / AR)"] --> Qt["PySide6 Qt Kontrol Merkezi (506M–500B+ Model Sihirbazı · 443 Form · TR/EN/AR)"]
-    User --> Web["Web Studio, Mühendislik Üssü v2.1.8 (14 Stüdyo) & PE Lab (127.0.0.1:8787 · TR/EN/AR)"]
+    User --> Web["Web Studio, Mühendislik Üssü v2.1.9 (14 Stüdyo) & PE Lab (127.0.0.1:8787 · TR/EN/AR)"]
     User --> Portal["Sunucusuz Kıyaslama Portalı (GitHub Pages + Yandex Disk)"]
 
     Qt --> API["FastAPI Çekirdeği, /v1 OpenAI Köprüsü & /v1/systemone (CSRF · RBAC · Kiracı İzolasyonu)"]

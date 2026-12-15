@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.8`)
+# 🐼 DeepPanda AI Next (`v2.1.9`)
 
 <p align="center">
   <strong>🇬🇧 English (Current)</strong> · <a href="README.tr.md"><strong>🇹🇷 Türkçe Dokümantasyon</strong></a>
@@ -16,7 +16,7 @@
 *First-Run `506M → 500B+` AI Model Auto-Installer · 506.01M From-Scratch Sovereign Cortex · `System-One` 0-Token Probabilistic Decision Gate · 70 Core Plugins (`559` Actions) · Live `TR / EN / AR (RTL)` Desktop &amp; Web Studio*
 
 [![Download on Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Published_(9ND83RZ2W84R)-0078D4?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9ND83RZ2W84R)
-[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.8_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.8)
+[![Download Beta & 30-Day Trial](https://img.shields.io/badge/Beta_%26_30--Day_Trial-v2.1.9_(Windows_x64)-0284c7?style=for-the-badge&logo=windows)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/v2.1.9)
 [![Buy Official VANA1 License](https://img.shields.io/badge/Gumroad-Buy_VANA1_License-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![Watch Full 1080p Demo on YouTube](https://img.shields.io/badge/YouTube-Watch_18m_Masterclass_(EN%2FTR)-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/KhrZlEaBu8k)
 [![Live AI Benchmark & Capabilities Portal](https://img.shields.io/badge/Live_Web_Portal-AI_Benchmarks_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
@@ -55,7 +55,7 @@
 > **This public repository** serves as the official **bilingual (`EN / TR`) architecture & documentation hub, early-access Beta channel, 30-day free trial center, and SHA-256 verified `506M` Sovereign BrainPack distribution mirror** for Microsoft Store customers, developers, and enterprise teams.
 >
 > - 🛍️ **Microsoft Store (Certified Stable Channel):** **[`DeepPanda AI — Microsoft Store (9ND83RZ2W84R)`](https://apps.microsoft.com/detail/9ND83RZ2W84R)**
-> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.8`)** below — includes **Enterprise Dynamic Port Conflict Avoidance**, **`Windows.Services.Store` Add-on Licensing**, **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard**, **`80/80` Synthesis Brain**, and full English/Turkish auto-reply routing (`HI` / `Hİ` included).
+> - 🧪 **Early-Access Beta & 30-Day Offline Trial:** Download **`DeepPanda-Trial-Setup.exe` (`v2.1.9`)** below — includes **5-Stage Device Discovery & Self-Correcting `.EXE` Pipeline**, **20-Item Pre-Build Release Canary Gate**, **Semantic QdrantKB RAG**, **Enterprise Dynamic Port Conflict Avoidance**, **`Windows.Services.Store` Add-on Licensing**, **First-Run `506M → 500B+` Language Model Selection & Auto-Installer Wizard**, **`80/80` Synthesis Brain**, and live `Gemini 3.5 Flash Lite` + `Qwen 2.5` routing.
 > - 🛰️ **NEW — DeepPanda PXE Station (`Beta v1.0` · For Businesses, IT Ops & Field Service):** Turn any Windows laptop into a zero-cloud LAN network OS/driver deployment server (`ProxyDHCP 67/4011 + TFTP 69 + HTTP Boot 8095`, WMI/PnP HWID matching, Ed25519 + SHA-256 catalog, VirtualBox 7.2.14 verified · Store ID **`9NHP5B91XSTR`** in certification):
 >   - **[Download `DeepPanda-PXE-Station-Store.msix` (`45.4 MB` · Beta v1.0)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/pxe-beta-v1.0/DeepPanda-PXE-Station-Store.msix)** · **[Portable `DeepPandaPXE.exe`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/pxe-beta-v1.0/DeepPandaPXE.exe)** · **[`SHA-256` & Release Notes](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/tag/pxe-beta-v1.0)**
 > - 🔑 **Official `VANA1` Offline Licenses (Instant Delivery on Gumroad):**
@@ -65,11 +65,11 @@
 ---
 
 > [!TIP]
-> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.8` · `EN / TR / AR`)
+> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.9` · `EN / TR / AR`)
 > Experience the full PySide6 Qt Desktop Control Center, **First-Run `506M → 500B+` AI Model Auto-Installer**, 14-Studio Web Engineering Hub, `System-One` Decision Gate, and Heterogeneous Dual-GPU (`RTX + Intel iGPU`) co-processor locally for **30 days free** (one-click **`🌐 EN | TR | AR`** live interface + language-lock switcher built in):
->
-> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.5 MB` · `v2.1.8` Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Trial Setup SHA-256:** `5928cf398bab6aca87bffb38726c19f376ab98ce09958bfec45905844ef731df`
+
+> - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.1 MB` · `v2.1.9` Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.9/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.9/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
+>   - **Trial Setup SHA-256:** `d34f57bc3067223978cbe9fa7ffdf07bc42731e4e8bc62b49f41c596f5a8a20d`
 > - 🧠 **[Download `DeepPanda-Sovereign-500M-BrainPack.zip` (`959.8 MB` · 80/80 PhD + 11-Domain + Auto-ERP + Cross-Synthesis + SystemCore v2 Trained 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(automatically downloaded, SHA-256 verified, and extracted by the built-in **`📥 Models`** wizard on first launch!)*
 >   - **BrainPack SHA-256:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
 > - **How It Works:** Installs in user mode under `%LOCALAPPDATA%\Programs\DeepPanda` with zero UAC prompt. On a clean PC, the **AI Model Selection Wizard** opens automatically so you can 1-click install **Sovereign Cortex `506M`**, user-mode **Ollama**, and any model from **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** up to **`480B` (`Qwen3-Coder 480B`) & `671B` (`DeepSeek-V3.1 671B` / `500B+` class)** — cloud frontier tags (`deepseek-v4.1-flash:cloud`, `glm-5.4:cloud`, `nemotron-3-super:cloud`) run via the **Ollama Cloud Bridge** (~`0 MB` local disk; with automatic fallback if legacy aliases aren't found), while all `1.5B`–`70B` & `506M` models run 100% offline.
@@ -120,7 +120,7 @@ Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, 
 
 ---
 
-## 📊 Verified System Benchmarks (`v2.1.8`)
+## 📊 Verified System Benchmarks (`v2.1.9`)
 
 | Layer | Verified Technical Status |
 | :--- | :--- |
@@ -137,12 +137,12 @@ Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, 
 
 ---
 
-## 🏗️ High-Level System Architecture (`v2.1.8`)
+## 🏗️ High-Level System Architecture (`v2.1.9`)
 
 ```mermaid
 flowchart TD
     User["Developer / Engineer (Windows 10/11 · EN / TR / AR)"] --> Qt["PySide6 Qt Control Center (506M–500B+ Model Wizard · 443 Forms · EN/TR/AR)"]
-    User --> Web["Web Studio, Engineering Hub v2.1.8 (14 Studios) & PE Lab (127.0.0.1:8787 · EN/TR/AR)"]
+    User --> Web["Web Studio, Engineering Hub v2.1.9 (14 Studios) & PE Lab (127.0.0.1:8787 · EN/TR/AR)"]
     User --> Portal["Serverless Benchmark Portal (GitHub Pages + Yandex Disk)"]
 
     Qt --> API["FastAPI Core, /v1 OpenAI Bridge & /v1/systemone (CSRF · RBAC · Tenant Isolation)"]

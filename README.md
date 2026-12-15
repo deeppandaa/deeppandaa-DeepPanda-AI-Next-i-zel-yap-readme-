@@ -20,6 +20,8 @@
 [![Buy Official VANA1 License](https://img.shields.io/badge/Gumroad-Buy_VANA1_License-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![Watch Full 1080p Demo on YouTube](https://img.shields.io/badge/YouTube-Watch_18m_Masterclass_(EN%2FTR)-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/KhrZlEaBu8k)
 [![Live AI Benchmark & Capabilities Portal](https://img.shields.io/badge/Live_Web_Portal-AI_Benchmarks_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
+[![Request Custom Enterprise Agent](https://img.shields.io/badge/Enterprise-Request_Custom_Agent-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emrekocak42@gmail.com?subject=Custom%20DeepPanda%20AI%20Plugin%20%2F%20Enterprise%20Agent%20Request&body=Company%20Name%3A%20%0AUse%20Case%20(ERP%20%2F%20RAG%20%2F%20PXE%20%2F%20SCADA)%3A%20%0ATeam%20Size%20%2F%20PCs%3A%20%0ANotes%3A%20)
+[![Sponsor or Donate](https://img.shields.io/badge/Donate-Support_DeepPanda_AI-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/#support-donate)
 
 ---
 
@@ -161,6 +163,21 @@ flowchart TD
     Gateway --> PrivacySRE["GDPR/KVKK Checksum DLP, k-Anonymity, SRE Chaos/SLO & Edge GGUF Planner"]
     Gateway --> SecLab["Binary PE/ELF/Mach-O, YARA, Clean-Room, Vision-to-UI & AI FinOps"]
 ```
+
+---
+
+## 🏢 Custom Enterprise Plugins & ❤️ Support / Donate
+
+> [!NOTE]
+> ### Build a Custom Private AI Agent for Your Company (1-Click Pre-Filled Email)
+> Need a dedicated **offline AI plugin, private ERP/SQL connector, air-gapped Qdrant RAG assistant, or custom PXE fleet deployment profile** tailored to your organization?
+>
+> - **[✉️ Request Custom Enterprise Agent (Opens Pre-Filled Email to `emrekocak42@gmail.com`)](mailto:emrekocak42@gmail.com?subject=Custom%20DeepPanda%20AI%20Plugin%20%2F%20Enterprise%20Agent%20Request&body=Company%20Name%3A%20%0AUse%20Case%20(ERP%20%2F%20RAG%20%2F%20PXE%20%2F%20SCADA)%3A%20%0ATeam%20Size%20%2F%20PCs%3A%20%0ADeployment%20Preference%20(100%25%20Offline%20%2F%20Hybrid)%3A%20%0ANotes%3A%20)**
+> - Or use the interactive **Custom Agent Builder** on our **[Live Portal (`#custom-enterprise-agent`)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/#custom-enterprise-agent)**.
+>
+> ### ❤️ Sponsor & Donate to Independent Local-First AI
+> If DeepPanda AI or PXE Station saves your team time and cloud API bills, you can support ongoing offline Sovereign BrainPack releases and hardware verification:
+> - **[☕ Community Support / Tip via Gumroad (`$7.50+`)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** · **[❤️ GitHub Sponsor & Portal Donate Section](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/#support-donate)** · **[🤝 Direct Sponsorship Email](mailto:emrekocak42@gmail.com?subject=DeepPanda%20AI%20Sponsorship%20%2F%20Donation)**
 
 ---
 

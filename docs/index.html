@@ -318,6 +318,8 @@
         <a class="btn btn-primary" id="topTrialBtn" href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.exe" target="_blank" rel="noopener">⬇️ Free 30-Day Setup (v2.1.8)</a>
         <a class="btn" href="https://apps.microsoft.com/detail/9ND83RZ2W84R" target="_blank" rel="noopener">🪟 MS Store: DeepPanda AI</a>
         <a class="btn" href="https://apps.microsoft.com/detail/9NHP5B91XSTR" target="_blank" rel="noopener">📡 PXE Station (New)</a>
+        <a class="btn" href="#custom-enterprise-agent">🏢 Custom Agent</a>
+        <a class="btn" href="#support-donate">❤️ Donate</a>
         <a class="btn btn-gold" href="https://emrekocak.gumroad.com/l/deeppanda-ai-3year" target="_blank" rel="noopener">🎁 Claim Holiday Deal</a>
       </div>
     </div>
@@ -711,6 +713,58 @@
         <div id="ydiskFiles" class="live-files"></div>
       </div>
     </section>
+
+    <!-- ENTERPRISE CUSTOM PLUGIN & AGENT REQUEST (PRE-FILLED EMAIL) -->
+    <section id="custom-enterprise-agent">
+      <div class="card" style="border-color: rgba(56,189,248,0.45); background: linear-gradient(135deg, rgba(14,165,233,0.10), rgba(16,185,129,0.06));">
+        <h2>🏢 Custom Enterprise Plugins &amp; Private AI Agents (B2B / KOBİ)</h2>
+        <p style="color:var(--muted);font-size:0.94rem;margin-top:6px;">
+          Need a tailored <strong>offline AI agent, private ERP/SQL connector, custom hardware/SCADA plugin, or automated PXE deployment workflow</strong> built specifically for your company — with zero cloud dependency? Send us a 1-click pre-filled request directly by email.
+        </p>
+        <div class="cap-grid" style="margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;">
+          <div>
+            <label for="agentCompany" style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:4px;">Company / Team Name (Şirket / Ekip)</label>
+            <input id="agentCompany" class="ydisk-input" style="width:100%;" type="text" placeholder="e.g. Acme Industrial / ABC Lojistik" />
+          </div>
+          <div>
+            <label for="agentScope" style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:4px;">Custom Agent / Plugin Scope</label>
+            <select id="agentScope" class="ydisk-input" style="width:100%;">
+              <option value="Custom ERP / SQL / Accounting Plugin">Custom ERP / SQL / Accounting Plugin</option>
+              <option value="Private Air-Gapped Document & Qdrant RAG Agent">Private Air-Gapped Document &amp; Qdrant RAG Agent</option>
+              <option value="PXE Fleet Provisioning & Driver/ISO Automation">PXE Fleet Provisioning &amp; Driver/ISO Automation</option>
+              <option value="SCADA / USB Serial / Engineering Solver Integration">SCADA / USB Serial / Engineering Solver Integration</option>
+              <option value="Sovereign 506M / Local Model Fine-Tuning">Sovereign 506M / Local Model Fine-Tuning</option>
+            </select>
+          </div>
+          <div>
+            <label for="agentSeats" style="display:block;font-size:0.8rem;color:var(--muted);margin-bottom:4px;">Workstations / Target Environment</label>
+            <input id="agentSeats" class="ydisk-input" style="width:100%;" type="text" placeholder="e.g. 25 Windows PCs · Air-gapped LAN" />
+          </div>
+        </div>
+        <div class="cta-row" style="margin-top:16px;">
+          <button type="button" class="btn btn-primary" onclick="openCustomAgentEmail()">✉️ Open Pre-Filled Email Composer</button>
+          <a class="btn" href="mailto:emrekocak42@gmail.com?subject=Custom%20DeepPanda%20AI%20Plugin%20%2F%20Enterprise%20Agent%20Request&body=Company%20Name%3A%20%0AUse%20Case%20(ERP%20%2F%20RAG%20%2F%20PXE%20%2F%20SCADA)%3A%20%0ATeam%20Size%20%2F%20PCs%3A%20%0ADeployment%20Preference%20(100%25%20Offline%20%2F%20Hybrid)%3A%20%0ANotes%3A%20">📧 Direct Mail: emrekocak42@gmail.com</a>
+        </div>
+        <p style="font-size:0.8rem;color:var(--muted);margin-top:8px;">
+          Direct target: <code>emrekocak42@gmail.com</code> · Includes custom AST-verified workflows, signed <code>VANA1</code> / <code>.dplic</code> enterprise licensing, and zero cloud lock-in.
+        </p>
+      </div>
+    </section>
+
+    <!-- SUPPORT & DONATE SECTION -->
+    <section id="support-donate">
+      <div class="card" style="border-color: rgba(236,72,153,0.4); background: linear-gradient(135deg, rgba(236,72,153,0.08), rgba(56,189,248,0.06));">
+        <h2>❤️ Support &amp; Donate (Independent Local-First AI)</h2>
+        <p style="color:var(--muted);font-size:0.93rem;margin-top:6px;">
+          DeepPanda AI Next and PXE Station ship free base editions with zero forced cloud subscriptions. Every contribution directly funds offline Sovereign BrainPack checkpoints, local GPU &amp; VirtualBox regression testing, and open documentation benchmarks.
+        </p>
+        <div class="cta-row" style="margin-top:14px;">
+          <a class="btn btn-gold" href="https://emrekocak.gumroad.com/l/deeppanda-ai-monthly" target="_blank" rel="noopener">☕ Support / Tip via Gumroad ($7.50+)</a>
+          <a class="btn" href="https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-" target="_blank" rel="noopener">⭐ Star &amp; Sponsor on GitHub</a>
+          <a class="btn" href="mailto:emrekocak42@gmail.com?subject=DeepPanda%20AI%20Sponsorship%20%2F%20Donation&body=Hi%20Emre%2C%0AI%20would%20like%20to%20support%20or%20sponsor%20DeepPanda%20AI%20development.%0ADetails%3A%20">🤝 Direct Sponsor Inquiry (Email)</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
@@ -1096,6 +1150,27 @@
         status.style.color = "#f87171";
         status.textContent = "Could not reach Yandex Disk resource: " + err.message;
       }
+    }
+
+    function openCustomAgentEmail() {
+      const company = (document.getElementById("agentCompany")?.value || "").trim() || "[Company Name]";
+      const scope = (document.getElementById("agentScope")?.value || "Custom ERP / SQL / Accounting Plugin").trim();
+      const seats = (document.getElementById("agentSeats")?.value || "").trim() || "[PC Count / Environment]";
+      const subject = `Custom DeepPanda AI Plugin / Agent Request - ${company}`;
+      const body = [
+        `Hello Emre / DeepPanda Team,`,
+        ``,
+        `We would like to request a custom plugin / offline AI agent build:`,
+        `- Company / Team: ${company}`,
+        `- Requested Scope: ${scope}`,
+        `- Workstations / Environment: ${seats}`,
+        `- Preferred Mode: 100% Air-Gapped / Local-First`,
+        ``,
+        `Additional Requirements:`,
+        ``
+      ].join("\n");
+      const mailto = `mailto:emrekocak42@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailto;
     }
 
     window.addEventListener("DOMContentLoaded", () => {

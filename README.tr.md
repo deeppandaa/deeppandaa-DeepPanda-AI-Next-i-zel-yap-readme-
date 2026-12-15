@@ -20,6 +20,8 @@
 [![Resmi VANA1 Lisans Satın Al](https://img.shields.io/badge/Gumroad-VANA1_Lisans_Satın_Al-ff90e8?style=for-the-badge&logo=gumroad&logoColor=000)](https://emrekocak.gumroad.com/l/deeppanda-ai-1year)
 [![YouTube 1080p Canlı Çalışma Demosu](https://img.shields.io/badge/YouTube-18_Dk_Masterclass_İzle_(TR%2FEN)-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/KhrZlEaBu8k)
 [![Canlı İnteraktif AI Kıyaslama & Yetenek Portalı](https://img.shields.io/badge/Canlı_Web_Portalı-AI_Karşılaştırma_Grafikleri_%26_Yandex_Disk-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/)
+[![Şirketlere Özel Eklenti ve Ajan Talebi](https://img.shields.io/badge/Kurumsal-Özel_Eklenti_%26_Ajan_İste-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emrekocak42@gmail.com?subject=%C5%9Eirket%20%C4%B0%C3%A7in%20%C3%96zel%20DeepPanda%20AI%20Eklenti%20%2F%20Ajan%20Talebi&body=%C5%9Eirket%20Ad%C4%B1%3A%20%0A%C4%B0htiya%C3%A7%20(ERP%20%2F%20RAG%20%2F%20PXE%20%2F%20SCADA)%3A%20%0ABilgisayar%20%2F%20Kullan%C4%B1c%C4%B1%20Say%C4%B1s%C4%B1%3A%20%0ANotlar%3A%20)
+[![Bağış ve Destek](https://img.shields.io/badge/Bağış-DeepPanda_AI_Destekle-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/#support-donate)
 
 ---
 
@@ -156,6 +158,21 @@ flowchart TD
     Gateway --> PrivacySRE["KVKK/GDPR Sağlama Toplamlı DLP, k-Anonimlik, SRE Kaos/SLO & Edge GGUF Planlayıcı"]
     Gateway --> SecLab["Binary PE/ELF/Mach-O, YARA, Clean-Room, Görselden-Arayüze & AI FinOps"]
 ```
+
+---
+
+## 🏢 Şirketlere Özel Eklenti / Ajan Talebi & ❤️ Bağış Alanı
+
+> [!NOTE]
+> ### Şirketinize Özel Çevrimdışı Eklenti veya Yapay Zekâ Ajanı Yaptırın (Tek Tık Hazır E-Posta)
+> Verilerinizi buluta çıkarmadan çalışan **özel ERP/SQL eklentisi, kurumsal doküman RAG ajanı, SCADA/donanım entegrasyonu veya PXE toplu kurulum akışı** için doğrudan hazır e-posta şablonuyla bize ulaşabilirsiniz:
+>
+> - **[✉️ Hazır E-Posta Penceresini Aç (`emrekocak42@gmail.com`)](mailto:emrekocak42@gmail.com?subject=%C5%9Eirket%20%C4%B0%C3%A7in%20%C3%96zel%20DeepPanda%20AI%20Eklenti%20%2F%20Ajan%20Talebi&body=%C5%9Eirket%20Ad%C4%B1%3A%20%0A%C4%B0htiya%C3%A7%20(ERP%20%2F%20RAG%20%2F%20PXE%20%2F%20SCADA)%3A%20%0ABilgisayar%20%2F%20Kullan%C4%B1c%C4%B1%20Say%C4%B1s%C4%B1%3A%20%0A%C3%87al%C4%B1%C5%9Fma%20Tercihi%20(%25100%20%C3%87evrimd%C4%B1%C5%9F%C4%B1%20%2F%20Hibrit)%3A%20%0ANotlar%3A%20)**
+> - Veya interaktif form için **[Canlı Web Portalı — Özel Ajan Bölümü (`#custom-enterprise-agent`)](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/#custom-enterprise-agent)** sayfasını açabilirsiniz.
+>
+> ### ❤️ Bağımsız Geliştirmeye Destek Olun (Bağış & Sponsorluk)
+> DeepPanda AI ve PXE Station projelerinin ücretsiz sürümlerini, çevrimdışı `506M` Sovereign BrainPack eğitimlerini ve donanım testlerini desteklemek isterseniz:
+> - **[☕ Gumroad Üzerinden Destek / Bağış (`$7.50+`)](https://emrekocak.gumroad.com/l/deeppanda-ai-monthly)** · **[❤️ GitHub Sponsor & Bağış Sayfası](https://deeppandaa.github.io/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/#support-donate)** · **[🤝 Sponsorluk İletişimi (E-Posta)](mailto:emrekocak42@gmail.com?subject=DeepPanda%20AI%20Sponsorluk%20%2F%20Ba%C4%9F%C4%B1%C5%9F)**
 
 ---
 

@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.6`)
+# 🐼 DeepPanda AI Next (`v2.1.8`)
 
 <p align="center">
   <strong>🇬🇧 English (Current)</strong> · <a href="README.tr.md"><strong>🇹🇷 Türkçe Dokümantasyon</strong></a>
@@ -65,11 +65,11 @@
 ---
 
 > [!TIP]
-> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.6` · `EN / TR`)
-> Experience the full PySide6 Qt Desktop Control Center, **First-Run `506M → 500B+` AI Model Auto-Installer**, 14-Studio Web Engineering Hub, `System-One` Decision Gate, and Heterogeneous Dual-GPU (`RTX + Intel iGPU`) co-processor locally for **30 days free** (one-click **`🌐 EN | TR`** live interface switcher built in):
+> ### ⬇️ Download Beta, 30-Day Free Trial & Sovereign `506M` BrainPack (Windows 10/11 x64 · `v2.1.8` · `EN / TR / AR`)
+> Experience the full PySide6 Qt Desktop Control Center, **First-Run `506M → 500B+` AI Model Auto-Installer**, 14-Studio Web Engineering Hub, `System-One` Decision Gate, and Heterogeneous Dual-GPU (`RTX + Intel iGPU`) co-processor locally for **30 days free** (one-click **`🌐 EN | TR | AR`** live interface + language-lock switcher built in):
 >
 > - 📦 **[Download `DeepPanda-Trial-Setup.exe` (`18.5 MB` · `v2.1.8` Direct Download)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.sha256)** · **[`All Releases`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Trial Setup SHA-256:** `584e31509d4036a98de0a84fa8a97ed67b08c48ff655bc40daf7d76a24491c3e`
+>   - **Trial Setup SHA-256:** `5928cf398bab6aca87bffb38726c19f376ab98ce09958bfec45905844ef731df`
 > - 🧠 **[Download `DeepPanda-Sovereign-500M-BrainPack.zip` (`959.8 MB` · 80/80 PhD + 11-Domain + Auto-ERP + Cross-Synthesis + SystemCore v2 Trained 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Checksum`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(automatically downloaded, SHA-256 verified, and extracted by the built-in **`📥 Models`** wizard on first launch!)*
 >   - **BrainPack SHA-256:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
 > - **How It Works:** Installs in user mode under `%LOCALAPPDATA%\Programs\DeepPanda` with zero UAC prompt. On a clean PC, the **AI Model Selection Wizard** opens automatically so you can 1-click install **Sovereign Cortex `506M`**, user-mode **Ollama**, and any model from **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** up to **`480B` (`Qwen3-Coder 480B`) & `671B` (`DeepSeek-V3.1 671B` / `500B+` class)** — cloud frontier tags (`deepseek-v4.1-flash:cloud`, `glm-5.4:cloud`, `nemotron-3-super:cloud`) run via the **Ollama Cloud Bridge** (~`0 MB` local disk; with automatic fallback if legacy aliases aren't found), while all `1.5B`–`70B` & `506M` models run 100% offline.
@@ -120,7 +120,7 @@ Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, 
 
 ---
 
-## 📊 Verified System Benchmarks (`v2.1.6`)
+## 📊 Verified System Benchmarks (`v2.1.8`)
 
 | Layer | Verified Technical Status |
 | :--- | :--- |
@@ -137,12 +137,12 @@ Plans map to native `VANA1` plan keys (`monthly`, `annual`, `biennial`/`2year`, 
 
 ---
 
-## 🏗️ High-Level System Architecture (`v2.1.6`)
+## 🏗️ High-Level System Architecture (`v2.1.8`)
 
 ```mermaid
 flowchart TD
-    User["Developer / Engineer (Windows 10/11 · EN / TR)"] --> Qt["PySide6 Qt Control Center (506M–500B+ Model Wizard · 443 Forms · EN/TR)"]
-    User --> Web["Web Studio, Engineering Hub v2.1.6 (14 Studios) & PE Lab (127.0.0.1 · EN/TR)"]
+    User["Developer / Engineer (Windows 10/11 · EN / TR / AR)"] --> Qt["PySide6 Qt Control Center (506M–500B+ Model Wizard · 443 Forms · EN/TR/AR)"]
+    User --> Web["Web Studio, Engineering Hub v2.1.8 (14 Studios) & PE Lab (127.0.0.1:8787 · EN/TR/AR)"]
     User --> Portal["Serverless Benchmark Portal (GitHub Pages + Yandex Disk)"]
 
     Qt --> API["FastAPI Core, /v1 OpenAI Bridge & /v1/systemone (CSRF · RBAC · Tenant Isolation)"]
@@ -187,6 +187,15 @@ flowchart TD
 - **Mandatory Human-in-the-Loop Approvals:** File writes, deletions, shell commands, package installs, SBOM/report exports, update staging, and external MCP calls require a **SHA-256 diff preview and single-use user approval**.
 - **Immutable Core & Container Hardening:** All `70` core plugins are write-protected at runtime (`HTTP 422`); Docker profiles run `non-root` (`10001:10001`), `read_only: true`, `cap_drop: [ALL]`, and `no-new-privileges`.
 - **Encrypted Backups:** Local state is backed up via online SQLite WAL snapshots + `PBKDF2-HMAC-SHA256` (`600,000` iterations) + `AES-256-GCM` `.dpbak` archives.
+
+---
+
+## 🛠️ Troubleshooting (Install, Ports, Models & Upgrades)
+
+- **Port Conflicts (`8787` / `8788` / `11434` / `6333`):** Launchers automatically scan `8787–8837` (Standalone) and `8788` (Docker) and rebind cleanly when another local service holds the default port.
+- **Model Catalog Appears Empty After Reboot / External Drive Reconnect:** `run-web.ps1` and the model registry automatically scan `C:`–`Z:` and `%LOCALAPPDATA%\DeepPanda\models_location.json` (`F:\DeepPanda Agentic Al\models\ollama`, etc.) and rebind empty Ollama instances cleanly.
+- **8 GB VRAM & Context Scaling:** CPU tasks (`watch`, `dos`, `rag`, isolated translation) run strictly on CPU (`cpu_light`) with `0 MB` GPU load; heavy `506M` extended-context (`2048`) training automatically offloads AdamW state to System RAM (`offload_optimizer_to_ram`).
+- **Preserving Settings During Upgrades:** `DeepPanda-Setup.exe` and MSIX updates preserve persistent settings (`config.json`, `ai_routing_policy.json`, `models_location.json`, `cloud-providers.json`, `native_brain_location.json`) under `%LOCALAPPDATA%\DeepPanda` while cleanly resetting volatile `runtime_state.json` on startup.
 
 ---
 

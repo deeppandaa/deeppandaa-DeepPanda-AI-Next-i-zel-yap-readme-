@@ -1,4 +1,4 @@
-# 🐼 DeepPanda AI Next (`v2.1.6`)
+# 🐼 DeepPanda AI Next (`v2.1.8`)
 
 <p align="center">
   <a href="README.md"><strong>🇬🇧 English Documentation</strong></a> · <strong>🇹🇷 Türkçe (Geçerli)</strong>
@@ -65,11 +65,11 @@
 ---
 
 > [!TIP]
-> ### ⬇️ Beta, 30 Günlük Deneme Sürümü & Sovereign `506M` BrainPack İndir (Windows 10/11 x64 · `v2.1.6` · `TR / EN`)
-> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.6`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 14 stüdyolu Mühendislik Üssü, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN`** canlı dil değiştirici dahildir):
+> ### ⬇️ Beta, 30 Günlük Deneme Sürümü & Sovereign `506M` BrainPack İndir (Windows 10/11 x64 · `v2.1.8` · `TR / EN / AR`)
+> Herhangi bir bulut hesabı veya yönetici yetkisi (`UAC`) gerekmeden **DeepPanda AI Next `v2.1.8`** masaüstü Qt Kontrol Merkezi, **İlk Kurulum `506M → 500B+` Dil Modeli Sihirbazı**, 14 stüdyolu Mühendislik Üssü, `System-One` olasılıksal karar kapısı ve Heterojen Çift-GPU (`RTX + Intel iGPU`) ortamını kendi bilgisayarınızda **30 gün boyunca ücretsiz** deneyebilirsiniz (tek tıkla **`🌐 TR | EN | AR`** canlı dil & kilidi değiştiricisi dahildir):
 >
 > - 📦 **[`DeepPanda-Trial-Setup.exe` İndir (`18,5 MB` · `v2.1.8` Doğrudan İndirme)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.exe)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.8/DeepPanda-Trial-Setup.sha256)** · **[`Tüm Sürümler (Releases)`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases)**
->   - **Kurulum SHA-256 Özeti:** `584e31509d4036a98de0a84fa8a97ed67b08c48ff655bc40daf7d76a24491c3e`
+>   - **Kurulum SHA-256 Özeti:** `5928cf398bab6aca87bffb38726c19f376ab98ce09958bfec45905844ef731df`
 > - 🧠 **[`DeepPanda-Sovereign-500M-BrainPack.zip` İndir (`959,8 MB` · 80/80 Doktora + 11-Alan + Otonom ERP + Sentez + SystemCore v2 Eğitilmiş 506M + 22.72M)](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.zip)** · **[`SHA-256 Dosyası`](https://github.com/deeppandaa/deeppandaa-DeepPanda-AI-Next-i-zel-yap-readme-/releases/download/v2.1.2/DeepPanda-Sovereign-500M-BrainPack.sha256)** *(uygulama içindeki **`📥 Modeller`** sihirbazı tarafından ilk açılışta otomatik indirilir, SHA-256 ile doğrulanır ve kurulur!)*
 >   - **BrainPack SHA-256 Özeti:** `7499edbef1bc4789ea2baaeed0c52139efc09319ab550e04dc35da892f1db301`
 > - **Nasıl Çalışır:** Yönetici (`UAC`) istemi olmadan kullanıcı modunda `%LOCALAPPDATA%\Programs\DeepPanda` altına kurulur. Temiz bir bilgisayarda **Dil Modeli Seçim Sihirbazı** otomatik açılır; tek tıkla **Sovereign Cortex `506M`**, kullanıcı modu **Ollama** ve **`1.5B` / `3B` / `7B` / `14B` / `32B` / `70B`** yerel modellerden **`480B` (`Qwen3-Coder 480B`) ve `671B` (`DeepSeek-V3.1 671B` / `500B+` sınıfı)** modellere kadar kurulum yapabilirsiniz — `qwen3-coder:480b-cloud` ve `deepseek-v3.1:671b-cloud` **Ollama Cloud Bridge** üzerinden çalışır (~`0 MB` yerel disk; Ollama hesabıyla oturum gerekir), diğer tüm modeller tamamen çevrimdışı çalışır.
@@ -116,7 +116,7 @@ Paketler yerel `VANA1` plan anahtarlarıyla eşleşir (`monthly`, `annual`, `bie
 
 ---
 
-## 📊 Doğrulanmış Sistem Kıyaslamaları (`v2.1.6`)
+## 📊 Doğrulanmış Sistem Kıyaslamaları (`v2.1.8`)
 
 | Katman | Doğrulanmış Teknik Durum |
 | :--- | :--- |
@@ -133,12 +133,12 @@ Paketler yerel `VANA1` plan anahtarlarıyla eşleşir (`monthly`, `annual`, `bie
 
 ---
 
-## 🏗️ Üst Düzey Sistem Mimarisi (`v2.1.6`)
+## 🏗️ Üst Düzey Sistem Mimarisi (`v2.1.8`)
 
 ```mermaid
 flowchart TD
-    User["Geliştirici / Mühendis (Windows 10/11 · TR / EN)"] --> Qt["PySide6 Qt Kontrol Merkezi (506M–500B+ Model Sihirbazı · 443 Form · TR/EN)"]
-    User --> Web["Web Studio, Mühendislik Üssü v2.1.6 (14 Stüdyo) & PE Lab (127.0.0.1 · TR/EN)"]
+    User["Geliştirici / Mühendis (Windows 10/11 · TR / EN / AR)"] --> Qt["PySide6 Qt Kontrol Merkezi (506M–500B+ Model Sihirbazı · 443 Form · TR/EN/AR)"]
+    User --> Web["Web Studio, Mühendislik Üssü v2.1.8 (14 Stüdyo) & PE Lab (127.0.0.1:8787 · TR/EN/AR)"]
     User --> Portal["Sunucusuz Kıyaslama Portalı (GitHub Pages + Yandex Disk)"]
 
     Qt --> API["FastAPI Çekirdeği, /v1 OpenAI Köprüsü & /v1/systemone (CSRF · RBAC · Kiracı İzolasyonu)"]
@@ -182,6 +182,15 @@ flowchart TD
 - **Zorunlu İnsan Onayı (Human-in-the-Loop):** Dosya yazma, silme, kabuk komutları, paket kurulumları, SBOM/rapor dışa aktarımları, güncelleme sahneleme ve harici MCP çağrıları **SHA-256 fark önizlemesi ve tek kullanımlık kullanıcı onayı** gerektirir; model çıktısı kendi kendine onay veremez.
 - **Değiştirilemez Çekirdek & Konteyner Sıkılaştırma:** `70` çekirdek eklentinin tamamı çalışma anında yazmaya karşı korumalıdır (`HTTP 422`); Docker profilleri `non-root` (`10001:10001`), `read_only: true`, `cap_drop: [ALL]` ve `no-new-privileges` ile çalışır.
 - **Şifreli Yedekler:** Yerel durum, çevrimiçi SQLite WAL anlık görüntüleri + `PBKDF2-HMAC-SHA256` (`600.000` iterasyon) + `AES-256-GCM` `.dpbak` arşivleriyle yedeklenir.
+
+---
+
+## 🛠️ Sorun Giderme (Kurulum, Portlar, Modeller & Güncellemeler)
+
+- **Port Çakışması (`8787` / `8788` / `11434` / `6333`):** Başlatıcılar `8787–8837` (Standalone) ve `8788` (Docker) aralığını otomatik tarar; başka servis portu tutuyorsa boş porta geçer.
+- **Harici Disk / Yeniden Başlatma Sonrası Boş Model Listesi:** `run-web.ps1` ve model kataloğu `C:`–`Z:` sürücülerini ve `%LOCALAPPDATA%\DeepPanda\models_location.json` ayarını (`F:\DeepPanda Agentic Al\models\ollama`) otomatik algılayıp boş Ollama sürecini yeniden bağlar.
+- **8 GB VRAM & Bağlam Sınırları:** CPU görevleri (`watch`, `dos`, `rag`, izole çeviri) GPU yükü olmadan `cpu_light` şeridinde çalışır; `506M` `2048` bağlamlı eğitimlerde optimizer durumu otomatik olarak System RAM'e taşınır (`offload_optimizer_to_ram`).
+- **Yükseltme Sırasında Ayarların Korunması:** `DeepPanda-Setup.exe` ve Store güncellemeleri `%LOCALAPPDATA%\DeepPanda` altındaki kalıcı ayarları (`config.json`, `ai_routing_policy.json`, `models_location.json`, `cloud-providers.json`, `native_brain_location.json`) korur; açılışta yalnızca `runtime_state.json` temiz (`idle`) duruma çekilir.
 
 ---
 

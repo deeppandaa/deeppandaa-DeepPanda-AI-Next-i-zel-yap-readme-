@@ -1,5 +1,21 @@
 # 🐼 DeepPanda AI Next (`v2.1.9`)
 
+
+
+
+
+
+
+++++!!! Projede Projede köklü değişiklik yapıldığı için dağıtım ve lisans lama durdurulmuştur !!!++++
+
+
+
+
+
+
+
+
+
 <p align="center">
   <a href="README.md"><strong>🇬🇧 English Documentation</strong></a> · <strong>🇹🇷 Türkçe (Geçerli)</strong>
 </p>
